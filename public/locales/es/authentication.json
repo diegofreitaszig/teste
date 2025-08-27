@@ -1,0 +1,150 @@
+{
+  "login": {
+    "sessionExpired": "Tu sesión ha expirado. Por favor, inicia sesión de nuevo.",
+    "title": "Inicia sesión en tu cuenta",
+    "text": "Conéctate para acceder al panel de Tickets.",
+    "invalidToken": "El código es incorrecto.", 
+    "expiredToken": "El código ha expirado. Reenvíalo e inténtalo de nuevo.",
+    "placeholder": {
+      "email": "Ingresa tu correo electrónico",
+      "password": "Escribe tu contraseña"
+    },
+    "resendToken": "Reenviar código",
+    "alert": {
+      "tooManyRequests": "Demasiados intentos de inicio de sesión. Por favor, inténtelo de nuevo más tarde.",
+      "resendToken": "¡Código reenviado! Si no lo encuentras, revisa la carpeta de spam."
+    },
+    "notFound": "Usuario o contraseña no encontrados",
+    "forgottenPassword": "Olvidé mi contraseña",
+    "noAccount": "¿No tienes una cuenta?",
+    "navLink": "Regístrate",
+    "button": "Continuar",
+    "needHelp": "¿Necesitas ayuda?",
+    "talkToUs": "Háblanos",
+    "enter": "Entrar",
+    "twoFactorTitle": "Enviamos un código a tu correo electrónico",
+    "twoFactorText": "Introduce el código de 6 dígitos que enviamos a tu correo electrónico abajo",
+    "back": "Volver",
+    "forgot": {
+      "title": "Restablece tu contraseña",
+      "text": "Te enviaremos un correo con las instrucciones para cambiar tu contraseña.",      
+      "alert": {
+        "notFound": "Usuario no encontrado.",
+        "emailSent": "Correo electrónico enviado para la recuperación de acceso."
+      },
+      "button": "Enviar",
+      "navLink": "Iniciar sesión en la plataforma"
+    },
+    "emailValidation": "Incluya un \"@\" en la dirección de correo electrónico. A \"{{email}}\" le falta un \"@\"."
+  },
+  "register": {
+    "title": "Regístrate",
+    "text": "Ingresa tus datos y crea tu cuenta en el panel de Tickets.",
+    "input": {
+      "label": {
+        "firstName": "Nombre",
+        "lastName": "Apellido",
+        "email": "Correo electrónico",
+        "birthday": "Fecha de nacimiento",
+        "phone": "Teléfono",
+        "language": "Idioma predeterminado",
+        "password": "Contraseña",
+        "confirmPassword": "Confirma la contraseña"
+      },
+      "placeholder": {
+        "firstName": "Escribe tu nombre",
+        "lastName": "Escribe tu apellido",
+        "email": "Ingresa tu correo electrónico",
+        "birthday": "Fecha de nacimiento",
+        "phone": "Escribe el número",
+        "password": "Escribe la contraseña",
+        "confirmPassword": "Escribe la contraseña nuevamente"
+      }
+    },
+    "validationErrors": {
+      "email": {
+        "invalid": "El correo electrónico informado debe ser válido.",
+        "required": "El correo electrónico es obligatorio."
+      },
+      "birthdate": "La fecha es obligatoria.",
+      "phone": {
+        "invalid": "Por favor, ingresa un número válido.",
+        "required": "El número de teléfono es obligatorio."
+      },
+      "firstName": {
+        "required": "El nombre es obligatorio.",
+        "minLength": "Debe contener al menos un carácter",
+        "maxLength": "El nombre no puede contener más de 200 caracteres",
+        "pattern": "El nombre no debe contener caracteres especiales"
+      },
+      "lastName": {
+        "required": "El apellido es obligatorio.",
+        "pattern": "El apellido no debe contener caracteres especiales"
+      },
+      "password": {
+        "required": "La contraseña es obligatoria.",
+        "minLength": "La contraseña debe tener al menos 6 caracteres",
+        "matches": "La contraseña no cumple con los requisitos.",
+        "pattern": "Sin secuencia de números ej. 123 etc.."
+      },
+      "confirmPassword": {
+        "required": "La confirmación de contraseña es obligatoria",
+        "matches": "Las contraseñas deben coincidir"
+      }
+    },
+    "requirements": {
+      "date": "La fecha no puede ser mayor que la fecha actual.",
+      "title": "Tu contraseña debe contener:",
+      "minLength": "Al menos 6 caracteres",
+      "upperCase": "Letras mayúsculas",
+      "lowerCase": "Letras minúsculas",
+      "number": "Al menos un número",
+      "special": "Al menos un carácter especial",
+      "sequence": "Sin secuencia de números ej. 123 etc.."
+    },
+    "toast": {
+      "success": "¡Usuario creado con éxito!"
+    },
+    "button": {
+      "register": "Avanzar"
+    }
+  },
+  "complete": {
+    "title": "Hola, {{username}}! Completa tu registro",
+    "text": "¡Ya tienes un registro en nuestra plataforma! Para habilitarte como organizador de eventos, solo te pedimos que nos proporciones algunos detalles más para configurar tu cuenta, es rápido :)",
+    "label": {
+      "document": "CPF (Identificación brasileña)",
+      "address": "Dirección",
+      "number": "Número",
+      "complement": "Complemento"
+    },
+    "placeholder": {
+      "document": "Introduce tu CPF",
+      "address": "Buscar dirección",
+      "number": "Número",
+      "complement": "Complemento"
+    },
+    "terms": {
+      "textStart": "Al registrarme, estoy de acuerdo con los",
+      "link": "Términos y Condiciones y Política de Privacidad",
+      "textFinish": "de la plataforma."
+    },
+    "document": {
+      "valid": "CPF válido",
+      "invalid": "Este CPF es incorrecto o ya está en uso en la plataforma"
+    },
+    "error": {
+      "invalidNumber": "Por favor, introduce el número",
+      "uncheckedTerms": "Debes aceptar antes de continuar"
+    },
+    "toast": {
+      "loginSuccess": "¡Usuario creado con éxito!",
+      "documentInvalid": "Introduce un CPF válido",
+      "loginError": "¡El CPF debe ser único y válido!"
+    },
+    "button": "Continuar"
+  },
+  "emailSent": "¡Correo enviado!",
+  "ifExists": "Si existe una cuenta con el correo proporcionado <strong>{{email}}</strong>, siga las instrucciones de recuperación de contraseña enviadas a él.",
+  "inCase": "Si no lo recibe en unos minutos, recuerde revisar su carpeta de spam."
+}

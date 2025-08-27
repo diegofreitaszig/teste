@@ -1,0 +1,32 @@
+.drawer-header {
+  display: flex;
+  padding: 16px;
+  justify-content: space-between;
+  align-items: center;
+  align-self: stretch;
+
+  color: #171719;
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 150%;
+
+  border-bottom: 1px solid #d3d2d9;
+
+  button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+
+    svg {
+      path {
+        stroke: #171719;
+      }
+    }
+  }
+}
+
+.remove-side-padding {
+  padding: 16px 0;
+}

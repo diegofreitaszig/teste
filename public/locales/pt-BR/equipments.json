@@ -1,0 +1,33 @@
+{
+  "myEquipments": {
+    "title": "Meus Equipamentos",
+    "header-btn-text": "Adicionar dispositivo",
+    "used": "Utilizadas",
+    "active-licenses": "Licenças ativas",
+    "available-licenses": "Acompanhe a quantidade de licenças disponíveis.",
+    "expired-license": "Licença expirada",
+    "inactive-license": "Licença inativa",
+    "equipment-status": "Status dos equipamentos",
+    "devices-table": {
+      "type": "Tipo",
+      "last-modifications": "Últimas modificações",
+      "patrimony": "Patrimônio",
+      "sku": "SKU"
+    },
+    "results-per-page": "Resultados por Página:",
+    "exhibitings": "Exibindo {{from}} de {{to}}",
+    "page": "Página {{page}} de {{pages}}",
+    "user-with-no-licenses": "Este usuário não possui licenças!",
+    "contact-support": "Entre em contato com nosso suporte para adquirir sua licença",
+    "modalToken": {
+      "title": "Cadastro de dispositivos",
+      "register-content": "Para cadastrar um novo dispositivo, você deve clicar em gerar token de ativação e digitar o token gerado no dispositivo que deseja ativar. Caso o tempo expire, será necessário gerar um novo token.",
+      "generate-token": "Gerar token de ativação",
+      "deletedCode": "Código deletado",
+      "successRegistered": "Dispositivo registrado com sucesso!",
+      "myDevices": "Meus dispositivos"
+    },
+    "active": "Ativo",
+    "inactive": "Inativo"
+  }
+}

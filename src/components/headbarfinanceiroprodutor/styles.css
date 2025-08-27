@@ -1,0 +1,32 @@
+#navigationheader {
+  width: 100%;
+  height: 2.5rem;
+  padding-bottom: 10px;
+  background: #fff;
+}
+
+#navigationheader > .menu {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+#navigationheader > .menu > ul > li > a, #navigationheader > .menu > ul > li > .nav-link {
+  font-size: 14px;
+  color: #4f6c7c;
+}
+
+#navigationheader > .menu > ul > li > a.ativo, #navigationheader > .menu > ul > li > .nav-link.ativo {
+  font-size: 14px;
+  color: #8f44dc;
+  border-bottom: 3px solid #3f25a8;
+}
+
+#navigationheader > .menu > ul > li > a.create, #navigationheader > .menu > ul > li > .nav-link.create {
+  font-size: 14px;
+  color: #20c4f4;
+  border-bottom: 3px solid #20c4f4;
+}
+/* #navigationheader > .menu > ul > li.ativo {
+  border-bottom: 2px solid #3f25a8;
+} */

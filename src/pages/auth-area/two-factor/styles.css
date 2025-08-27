@@ -1,0 +1,53 @@
+.two-factor-buttons {
+    gap: 8px;
+}
+
+.otp-input-login {
+    box-shadow: 0px 4px 16px 0px #00000014;
+    border-radius: 8px;
+    color: #171719;
+    margin: 8px;
+}
+
+.otp-input-login:focus-visible {
+    outline-color: #0050C3;
+}
+
+.text-error-two-factor {
+    font-family: Lato;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 18px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: #F53C5A;
+}
+
+.button-resend-code {
+    font-family: Lato;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 21px;
+    text-align: left;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    background-color: transparent;
+    border: none;
+    color: var(--primary-color-pure)
+}
+
+.button-resend-code:hover {
+    color: var(--primary-color-light);
+}
+
+.button-resend-code[disabled] {
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    text-decoration: none;
+    background-color: transparent;
+    border: none;
+    color: var(--primary-color-light);
+}

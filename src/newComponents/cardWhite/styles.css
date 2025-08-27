@@ -1,0 +1,67 @@
+.totalizer-transfer-card {
+  height: auto;
+  border-radius: 8px;
+  display: flex;
+  gap: 6px;
+  justify-content: left;
+  flex-direction: column;
+  background-color: white;
+  padding: 16px 20px 16px 20px;
+  border: 1px solid #EDF2F9;
+}
+.totalizer-transfer-card-value {
+  font-family: "Lato";
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 20px;
+  text-align: left;
+  color: #12263f;
+  text-align: left;
+}
+
+.primary-color-value{
+  color: #1C70E9;
+}
+
+.totalizer-transfer-card-title {
+  color: #12263f;
+  font-family: "Lato";
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+}
+
+.custom-card-subtitle {
+  font-family: "Lato";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 19.6px;
+  text-align: left;
+  color: #767380;
+}
+
+.first-skeleton {
+  width: 50% !important;
+}
+
+@media (max-width: 768px) {
+  .totalizer-transfer-card {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+  }
+  .totalizer-transfer-card-value {
+    text-align: center;
+  }
+  .totalizer-transfer-card-title {
+    text-align: center;
+  }
+
+  .custom-card-subtitle {
+    text-align: center;
+  }
+  .first-skeleton {
+    width: 100% !important;
+  }
+}

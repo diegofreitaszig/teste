@@ -1,0 +1,42 @@
+.user-img-organization {
+  width: 60px;
+  height: 60px;
+  border-radius: 200px;
+  background-size: cover;
+  flex: none;
+  border: 3px solid;
+}
+
+.tip-trust-level {
+  width: 240px;
+  background-color: #12263f;
+  color: #95aac9;
+  text-align: left;
+  border-radius: 6px;
+  padding: 0.8rem 0.95rem;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  margin-left: -180px;
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 0.75rem;
+  font-weight: normal;
+  white-space: normal;
+}
+
+.cep-info {
+  color: #2C7BE5;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  margin-top: 1.6rem;
+}
+
+@media (max-width: 767px) {
+  .cep-info {
+    margin-top: 0;
+  }
+}

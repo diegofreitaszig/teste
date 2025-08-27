@@ -1,0 +1,51 @@
+.sponsors-container {
+  padding: 1.25rem;
+  gap: 1rem;
+  display: grid;
+}
+.sponsors-logo-container {
+  width: 3.9375rem;
+  height: 3.9375rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.25rem;
+  background: #d9d9d9;
+  background-size: cover;
+}
+.sponsors-logo-button-container {
+  color: #95aac9;
+  font-feature-settings: "clig" off, "liga" off;
+  font-family: Roboto;
+  font-size: 0.8125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.00938rem;
+  display: flex;
+  gap: 0.5rem;
+  flex-direction: column;
+}
+.sponsors-logo-button-content {
+  width: 10.875rem;
+}
+.sponsor-label-input {
+  color: rgba(110, 132, 163, 0.68) !important;
+  font-feature-settings: "clig" off, "liga" off !important;
+  font-family: Roboto !important;
+  font-size: 0.75rem !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  line-height: 0.75rem !important;
+  letter-spacing: 0.00938rem !important;
+}
+.sponsor-input-container {
+  gap: 0.25rem;
+}
+.add-sponsor-button-container {
+  padding: 1rem 0 0 0;
+}
+
+.add-sponsor-button-content {
+  width: 6.5625rem;
+}

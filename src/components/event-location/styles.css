@@ -1,0 +1,14 @@
+.cep-info {
+    color: #2C7BE5;
+    font-size: 14px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    margin-top: 1.6rem;
+}
+
+@media (max-width: 767px) {
+    .cep-info {
+        margin-top: 0;
+    }
+}

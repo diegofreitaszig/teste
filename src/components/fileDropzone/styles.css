@@ -1,0 +1,129 @@
+.img-group {
+  border-radius: 0.25rem;
+  border: 1px dashed #5b4299;
+}
+.dropzone-wrapper {
+  position: relative;
+}
+
+.dropzone-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  align-self: stretch;
+  font-weight: bolder;
+  gap: 0.5rem;
+  padding: 1.5rem 1.25rem;
+}
+
+.icon-container {
+  background-color: #e6eef9;
+  height: 44px;
+  width: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  align-self: center;
+}
+
+@media (max-width: 768px) {
+    .dropzone-banner {
+        height: 10rem;
+    }
+
+    .dropzone-thumb {
+        height: 0;
+        padding-bottom: 80%;
+        padding-top: 2rem;
+        padding-right: 2rem;
+        padding-left: 2rem;
+    }
+
+    .dropzone-thumb .img-preview {
+        margin-top: 70%;
+    }
+
+    .thumb {
+        padding-top: 100%;
+    }
+  .dropzone-banner {
+    height: 10rem;
+  }
+  .dropzone-thumb {
+    height: 0;
+    padding-bottom: 80%;
+    padding-top: 2rem;
+    padding-right: 2rem;
+    padding-left: 2rem;
+  }
+  .dropzone-thumb .img-preview {
+    margin-top: 70%;
+  }
+  .thumb {
+    padding-top: 100%;
+  }
+}
+
+@media (max-width: 425px) {}
+
+.dropcard {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.dropcard-button {
+  border: none;
+  background-color: white;
+  color: black;
+}
+
+.dropcard-buttons {
+  display: flex;
+  flex-direction: row;
+}
+
+.dropcard-content {
+  display: flex;
+  flex-direction: row;
+}
+
+.dropcard-title {
+  font-weight: bold;
+  color: #3a3940;
+}
+
+.dropcard-size {
+  color: #525059;
+}
+
+.dropcard .icon-container {
+  margin-right: 2rem;
+}
+
+.title-completition p {
+  color: #1c70e9;
+  font-weight: 400;
+  line-height: 1.125rem;
+  font-size: 0.75rem;
+}
+.title-completition {
+  margin-top: -0.5rem;
+}
+.title-completition p {
+  margin: 0;
+  color: #1c70e9;
+  font-weight: 400;
+  line-height: 1.125rem;
+  font-size: 0.75rem;
+}
+
+.title-completition .file-type {
+  margin-top: 0.5rem;
+  color: #767380;
+  line-height: 1.125rem;
+  font-weight: 400;
+  font-size: 0.75rem;
+}

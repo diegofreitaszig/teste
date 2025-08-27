@@ -1,0 +1,19 @@
+#venda-detalhe form {
+    height: auto;
+}
+
+.custom-confirm-button-outline {
+    border: 1px solid #0050C3 !important;
+    font-weight: 700 !important;
+    color: #0050C3 !important;
+}
+
+.custom-confirm-button-outline:active {
+    background-color: rgba(14, 54, 163, 0.3) !important;
+}
+
+.info-user {
+    font-size: 14px;
+    font-weight: 400;
+    color: #6E84A3;
+}

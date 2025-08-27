@@ -1,0 +1,47 @@
+{
+  "paymentMethods": {
+    "paymentBillet": "Payment Billet",
+    "paymentCard": "Credit Card",
+    "cash": "Cash",
+    "pix": "PIX",
+    "picpay": "PicPay",
+    "debit": "Debit Card"
+  },
+  "orderStatusNames": {
+    "partiallyRefunded": "Partially Refunded",
+    "canceled": "Canceled",
+    "chargedBack": "Chargeback",
+    "dispute": "Dispute",
+    "discarded": "Discarded",
+    "internalError": "Internal Error",
+    "refunded": "Refunded",
+    "expired": "Expired",
+    "failed": "Failed",
+    "finished": "Finished",
+    "fraud": "Fraud",
+    "pending": "Pending",
+    "refundProcessing": "Refund Processing",
+    "waitingRefundSystem": "Waiting for refund system",
+    "held": "Held",
+    "reversed": "Reversed",
+    "fraudSuspect": "Fraud Suspect",
+    "analysis": "Under Analysis",
+    "new": "New",
+    "authorized": "Authorized",
+    "pendingRetry": "Pending Retry"
+  },
+  "antifraudStatus": {
+    "approved": "Approved",
+    "pending": "Awaiting Review",
+    "declined": "Declined",
+    "not_authorized": "Not Authorized",
+    "canceled": "Canceled",
+    "fraud": "Confirmed Fraud",
+    "not_analyzed": "Not Analyzed"
+  },
+  "antifraudRecommendation": {
+    "approve": "Approve",
+    "review": "Review",
+    "decline": "Decline"
+  }
+}

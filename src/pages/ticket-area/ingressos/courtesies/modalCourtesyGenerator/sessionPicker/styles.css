@@ -1,0 +1,43 @@
+.calendar-icon {
+  position: absolute;
+  top: 48px;
+  left: 28px;
+}
+
+.with-icon {
+  padding-left: 42px !important;
+}
+
+.form-control[readonly] {
+  background-color: transparent;
+  opacity: 1;
+  cursor: pointer;
+}
+
+.session-picker-position {
+  left: 288px;
+  top: 84px;
+}
+
+.date-picker-position {
+  top: 84px;
+}
+
+.desktop {
+  display: none;
+  @media screen and (min-width: 576px) {
+    display: block;
+  }
+}
+
+.mobile {
+  display: block;
+
+  .session-picker {
+    left: initial;
+  }
+
+  @media screen and (min-width: 576px) {
+    display: none;
+  }
+}

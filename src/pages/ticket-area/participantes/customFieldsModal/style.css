@@ -1,0 +1,76 @@
+.input {
+  border: 1px solid hsl(0, 0%, 80%);
+  border-radius: 4px;
+}
+
+.custom-button{
+  text-decoration: none !important;
+  background-color: transparent !important;
+  border: none !important;
+  color: #0050C3 !important;
+}
+
+.col-4 {
+  padding-right: 0px !important;
+}
+
+.modal-header-text {
+  color: #2f2e33;
+  font-family: Lato;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%;
+}
+
+.label-input {
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 21px;
+  letter-spacing: 0px;
+  text-align: left;
+  color: #525059;
+}
+
+.characters-remaining {
+  font-family: Lato;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 14px;
+  letter-spacing: 0px;
+  text-align: right;
+  color: #767380;
+}
+
+.checkbox-label {
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  letter-spacing: 0px;
+  text-align: left;
+  color: #3a3940;
+}
+
+.checkbox-setup {
+  width: 0.8rem !important;
+  height: 0.8rem !important;
+}
+
+.submit-button-container {
+  height: 280px;
+}
+.close-area {
+  position: relative;
+}
+.close-btn {
+  position: absolute;
+  right: -1.6rem;
+  top: 0.6rem;
+}
+@media screen and (max-width: 768px) {
+  .submit-button-container {
+    height: 355px;
+  }
+}

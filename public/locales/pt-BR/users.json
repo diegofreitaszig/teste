@@ -1,0 +1,114 @@
+{
+  "header": {
+    "title": "Usuários",
+    "text": "Gerencie os usuários cadastrados no sistema.",
+    "btnText": "Criar usuário"
+  },
+  "searchBar": {
+    "placeholder": "Pesquise pelo Nome, CPF, Telefone ou e-mail",
+    "btnText": "Pesquisar"
+  },
+  "table": {
+    "name": "Nome",
+    "email": "Email",
+    "status": "Status",
+    "actions": "Ações",
+    "active": "Ativo",
+    "deactivated": "Desativado",
+    "user": "Usuário",
+    "editButton": {
+      "tooltip": "Editar"
+    },
+    "userStatusUpdated": "Usuário {{status}} com sucesso!",
+    "passReset": {
+      "tooltip": "Resetar Senha",
+      "confirmModal": {
+        "title": "Enviar e-mail de redefinição de senha?",
+        "text": "Ao confirmar, será enviado um link com a redefinição da senha para o e-mail",
+        "confirm": "Enviar e-mail",
+        "deny": "Cancelar",
+        "success": "Senha encaminhada para o email do usuário!",
+        "error": "Erro"
+      }
+    },
+    "emptyState": "Não encontramos resultado para essa busca"
+  },
+  "pagination": {
+    "perPage": "Resultados por Página:",
+    "showing": "Exibindo {{perPage}} de {{total}}",
+    "page": "Página {{firstPage}} de {{lastPage}}"
+  },
+  "loading": "aguarde...",
+  "modal": {
+    "edit": {
+      "title": "Editar usuário",
+      "buttonText": "Salvar"
+    },
+    "create": {
+      "title": "Cadastrar usuário",
+      "buttonText": "Cadastrar"
+    },
+    "firstStep": {
+      "title": "1. Campos obrigatórios",
+      "email": {
+        "label": "E-mail",
+        "placeholder": "exemplo@seuemail.com.br",
+        "tip": "Será enviado um e-mail com instruções de criação da senha para o endereço informado."
+      },
+      "name": "Nome",
+      "lastName": "Sobrenome",
+      "gender": "Gênero",
+      "generateQrCode": "Gerar QRcode",
+      "recovery": {
+        "mainText": "Enviar redefinição de senha",
+        "loadingText": "Enviando..."
+      },
+      "genderSelector": {
+        "placeholder": "Selecione",
+        "feminine": "Feminino",
+        "masculine": "Masculino",
+        "nonBinary": "Não-Binário",
+        "notInform": "Não informado"
+      }
+    },
+    "secondStep": {
+      "title": "2. Dados Opcionais",
+      "document": "CPF ou CNPJ",
+      "phone": "Telefone",
+      "zipcode": "CEP",
+      "street": "Rua",
+      "number": "Número",
+      "neighborhood": "Bairro",
+      "secondeAddressLine": "Complemento",
+      "city": "Cidade",
+      "state": "Estado"
+    },
+    "thirdStep": {
+      "title": "3. Dados de risco",
+      "forceThreeDs": "Próxima compra com 3DS"
+    },
+    "recovery": {
+      "title": "Enviar redefinição de senha para o novo e-mail informado?",
+      "text": "Para enviar o link com a redefinição da senha para o novo e-mail inserido {{email}}, é necessário primeiro salvar as alterações feitas na página. O que deseja fazer?",
+      "confirmBtn": "Salvar alterações e enviar",
+      "cancelBtn": "Cancelar"
+    }
+  },
+  "container": {
+    "error": {
+      "requiredFields": "Preencha os campos básicos obrigatórios",
+      "invalid": "{{method}} inválido!",
+      "generic": "Aconteceu um erro. Por favor, tente novamente.",
+      "internal": "Ocorreu um erro interno, por favor tente novamente",
+      "mailTaken": "Email já cadastrado em outro usuário",
+      "passwordConfirm": "Os campos de senhas precisam ser iguais!",
+      "register": "Usuário não cadastrado, favor verificar o formulário",
+      "oops": "Ops!"
+    },
+    "success": {
+      "mailSent": "E-mail com a redefinição de senha enviado com sucesso!",
+      "edit": "Usuário editado com sucesso!",
+      "create": "Usuário cadastrado com sucesso!"
+    }
+  }
+}

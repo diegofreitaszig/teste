@@ -1,0 +1,848 @@
+{
+  "passports": {
+    "alert": {
+      "title": "Error {{error}}!",
+      "error": "No se pudieron cargar los grupos, intenta de nuevo."
+    },
+    "header": {
+      "title": "Pasaportes / Grupos",
+      "text": "Detallando pasaportes / grupos de entradas disponibles.",
+      "button": "Crear Pasaporte / Grupo"
+    },
+    "loading": "¡Por favor espera! Estamos cargando los datos del evento...",
+    "total": "Cantidad Total:"
+  },
+  "dashboard": {
+    "title": "Panel",
+    "subtitle": "Esta es la página principal de tus ventas de boletos.",
+    "noSales": "No se realizaron ventas",
+    "notInformed": "No informada",
+    "cards": {
+      "totalSold": {
+        "title": "Ventas totales",
+        "producerReceipt": "Pagos a través de la plataforma",
+        "moneyReceipt": "Pagos en efectivo",
+        "tooltip": "Suma de las ventas transaccionadas a través de la plataforma + ventas en efectivo, descontando ya las comisiones de la compra."
+      },
+      "average": {
+        "title": "Precio Promedio del Ticket",
+        "buyingAverage": "Precio promedio de boletos de compras confirmadas (No considera cortesías)"
+      },
+      "emittedTickets": {
+        "title": "Boletos emitidos",
+        "sold_zero": "Ningún ticket vendido",
+        "sold": "{{count}} ticket vendido",
+        "sold_other": "{{count}} tickets vendidos",
+        "courtesy_zero": "ninguna cortesía emitida",
+        "courtesy": "{{count}} cortesía emitida",
+        "courtesy_other": "{{count}} cortesías emitidas"
+      },
+      "pendingTickets": {
+        "title": "Tickets pendientes",
+        "description": "Total de tickets en el carrito, esperando pago o análisis por parte del equipo de fraude"
+      },
+      "available": {
+        "title": "Disponible para transferir",
+        "preApproved": "Todas las solicitudes de transferencia pasan por una revisión interna.",
+        "tooltip": "Se calcula a partir del total neto menos el valor retenido y el valor de las transferencias. El plazo para el pago de transferencias es de hasta dos días hábiles.",
+        "negativeAvailableSubtitle": "Ha excedido el valor disponible en {{availableAmount}}",
+        "zeroAvailableSubtitle": "No hay valores disponibles para solicitar transferencias."
+      }
+    },
+    "salesByTicket": {
+      "title": "Ventas por ticket",
+      "tooltip": {
+        "title": "Ventas por ticket",
+        "description": "Suma del valor de los boletos vendidos en el evento."
+      },
+      "salesTotal": "Total en ventas",
+      "ticketsTotal": "Total en tickets",
+      "absorvedFees": "Tarifas absorbidas"
+    },
+    "salesByOrigin": {
+      "title": "Ventas por origen"
+    },
+    "defaultsOriginRecepits": {
+      "title": "Ventas en línea",
+      "type": "En línea"
+    }
+  },
+  "configuration": {
+    "header": {
+      "title": "Entradas",
+      "text": "Crea, configura y gestiona las entradas pagadas y gratuitas de tu evento.",
+      "button-text": "Crear Sector"
+    },
+    "loading": "Por favor espera. Estamos cargando los datos del evento",
+    "alert": {
+      "title": "Error: {{error}}!",
+      "error-lots": "Incapaz de cargar Lotes, por favor intenta de nuevo.",
+      "error-tickets": "Incapaz de cargar entradas, por favor intenta de nuevo."
+    },
+    "total": "Cantidad Total",
+    "lots": {
+      "turningLots": "Lotes viram automaticamente",
+      "attention": "¡Atención!",
+      "error": "No se pudieron cargar los lotes, por favor intenta de nuevo."
+    }
+  },
+  "promoters": {
+    "ticketsCheckins": "entradas / check-ins",
+    "courtesyCheckins": "cortesías / check-ins",
+    "importingPromoters": "Importación de Promotores / Anunciantes",
+    "sendSheet": "Enviar hoja de cálculo",
+    "cancel": "Cancelar",
+    "sheetWarn": "¡Atención! ¡La hoja de cálculo debe tener los campos exactos para realizar la importación!",
+    "payAttentionWarn": "¡Atención! Por favor, observe la hoja de cálculo, posiblemente esté fuera del estándar.",
+    "sureDeleteWarning": "¿Estás seguro/a de que deseas eliminar Promotor / Divulgador? Todo lo vinculado a él será eliminado.",
+    "clickHere": "CLIC AQUÍ",
+    "toDownload": "para descargar la hoja de cálculo de ejemplo",
+    "copyLinkSuccess": "¡Enlace copiado con éxito!",
+    "copyLinkError": "¡Error al copiar el enlace!",
+    "successCreate": "¡Comisionado(s) creado(s) con éxito!",
+    "deletedCommissioner": "¡Comisionado eliminado!",
+    "notPossibleDeleteWarn": "No es posible eliminar al comisionado. Hay datos vinculados a él.",
+    "title": "Promotores / Divulgadores",
+    "subtitle": "Detalle de datos y ventas de Promotores / Divulgadores.",
+    "importPromoters": "Importar Promotores / Divulgadores",
+    "createPromoter": "Crear Promotor / Divulgador",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "discount": "Descuento",
+    "view": "Visualización",
+    "actions": "Acciones",
+    "editPromoter": "Editar Promotor / Divulgador",
+    "copyPromoterLink": "Copiar enlace del Promotor / Divulgador",
+    "deletePromoter": "Eliminar Promotor / Divulgador",
+    "noPromoterFound": "Ningún Promotor / Divulgador encontrado.",
+    "registeredCommissioner": "¡Comisionado registrado con éxito!",
+    "noDiscountApplied": "Ningún descuento aplicado",
+    "errorMessage": {
+      "code": "Inserte un código",
+      "first_name": "Inserte un nombre",
+      "email": "Inserte un correo electrónico",
+      "invalidEmail": "Inserte un correo electrónico válido"
+    },
+    "edit": "Editar",
+    "register": "Registrar",
+    "promoterAdvertiser": "Promotor / Divulgador",
+    "exampleMail": "ejemplo@ejemplo.com.br",
+    "code": "Código",
+    "discounts": "Descuentos",
+    "cashSale": "¿Habilitar venta en efectivo en línea?",
+    "availableQuantity": "Cantidad disponible",
+    "save": "Guardar",
+    "unlimited": "ilimitado",
+    "loading": "Cargando...",
+    "comissioners": "comisionados",
+    "none": "Ninguno",
+    "eventLink": "Enlace del evento",
+    "organizationLink": "Enlace de la organización",
+    "error": "Ocurrió un error al registrar el comisionado."
+  },
+  "promotionalCode": {
+    "actions": "Acciones",
+    "all": "Todo",
+    "status": "Status",
+    "statusCol": {
+      "ativo": "activo",
+      "expirado": "expirado",
+      "esgotado": "agotado",
+      "aguardando": "esperando"
+    },
+    "deleteDiscountButton": "Eliminar código",
+    "cancelButton": "Cancelar",
+    "deleteDiscountTitle": "Eliminar código promocional",
+    "deleteDiscountText": "Al confirmar, el código {{code}}  será eliminado de forma permanente, por lo que esta acción no se puede deshacer. ¿Aún deseas eliminar el código?",
+    "editPromotionalCode": "",
+    "linkComissioned": "Promotores de Enlaces",
+    "newPromotionalCode": "Crear código promocional",
+    "promoCode": "codigo promocional",
+    "subtitle": "Detallar y crear códigos promocionales.",
+    "title": "Códigos promocionales",
+    "type": "Tipo",
+    "usedQuantity": "Cantidad usada",
+    "discount": "Descuento",
+    "emptyTable": {
+      "title": "Aún no hay nada por aquí",
+      "text": "Acompaña aquí para ver los primeros acciones registradas en el panel.",
+      "button": "Crear código promocional"
+    },
+    "modalCodeComissarios": {
+      "success": "¡Cambios guardados con éxito!",
+      "linkSuccess": "¡Código vinculado a todos los promotores!",
+      "linkDiscount": "Vincular descuento al Promotor",
+      "linkAll": "Asociar todos",
+      "link": "Guardar"
+    },
+    "actionDropdown": {
+      "edit": "Editar",
+      "delete": "Eliminar",
+      "apply": "Ver evento con código aplicado",
+      "link": "Vincular a Promoter",
+      "deleteHelperText": "Este código no se puede eliminar porque ya ha sido o está siendo utilizado en alguna venta."
+    },
+    "codeManagerDrawer": {
+      "editTitle": "Editar código promocional",
+      "createTitle": "Crear código promocional",
+      "editButton": "Guardar cambios",
+      "createButton": "Crear código",
+      "deleteButton": "Eliminar",
+      "deleteButtonHelperText": "Este código no se puede eliminar porque ya ha sido o está siendo utilizado en alguna venta.",
+      "promoCodeForm": {
+        "allTickets": "Todas las entradas",
+        "specificTickets": "Entradas específicas",
+        "allSessions": "Todas las sesiones",
+        "specificSessions": "Sesiones específicas",
+        "code": "Código promocional",
+        "codePlaceholder": "Ingrese el código (Ej. cupón10)",
+        "discount": "Descuento",
+        "discountPlaceholder": "Valor del descuento",
+        "startDate": "Fecha de inicio",
+        "endDate": "Fecha de finalización",
+        "amount": "Cantidad disponible",
+        "amountPlaceholder": "Ingrese la cantidad",
+        "unlimited": "Ilimitado",
+        "applyDiscountToAllSessions": "¿A qué sesiones se aplica el descuento?",
+        "applyDiscountToTickets": "¿A qué entradas se aplica el descuento?",
+        "selectTickets": "Seleccione las entradas",
+        "errors": {
+          "amount": {
+            "required": "La cantidad es obligatoria",
+            "min": "La cantidad mínima es 1",
+            "typeError": "Ingrese un número válido",
+            "integer": "Ingrese un número entero"
+          },
+          "code": {
+            "required": "El código promocional es obligatorio",
+            "min": "El código debe tener al menos 2 caracteres"
+          },
+          "discount_type": {
+            "required": "El tipo de descuento es obligatorio"
+          },
+          "discount_value": {
+            "required": "El valor es obligatorio",
+            "discount-range": "El valor del descuento debe ser un número válido"
+          },
+          "end_date": {
+            "required": "La fecha de finalización es obligatoria",
+            "min": "La fecha de finalización debe ser posterior a la fecha de inicio",
+            "typeError": "Fecha inválida"
+          },
+          "start_date": {
+            "required": "La fecha de inicio es obligatoria",
+            "typeError": "Fecha inválida"
+          },
+          "types": {
+            "min": "Seleccione al menos una entrada"
+          },
+          "discountTickets": {
+            "required": "Seleccione a qué entradas se aplicará el descuento"
+          },
+          "applyDiscountToSession": {
+            "min": "Seleccione al menos una sesión"
+          },
+          "applyDiscountToAllSessions": {
+            "required": "Seleccione a qué sesiones se aplicará el descuento"
+          }
+        },
+        "sessionsAlert": "Los códigos promocionales creados son válidos para todas las sesiones de tu evento"
+      },
+      "advancedSettings": {
+        "title": "Configuraciones avanzadas",
+        "applyDiscountToAll": "Aplicar descuento solo a tarjetas elegibles",
+        "applyDiscountToAllDescription": "Actívelo para aplicar automáticamente el cupón a las tarjetas que cumplan con los criterios configurados.",
+        "binTitle": "Ingrese los BINs separados por comas o saltos de línea",
+        "binTooltip": "Si el BIN de la tarjeta coincide con uno de los listados a continuación, se aplicará el cupón.",
+        "binPlaceholder": "Ej.: 5538086, 556789, 550923...",
+        "errors": {
+          "bin_codes": {
+            "required": "Es necesario seleccionar al menos un código BIN",
+            "min": "Es necesario seleccionar al menos un código BIN",
+            "undefined": "Cada código BIN debe ser un número de 6 o 7 dígitos"
+          }
+        }
+      },
+      "alerts": {
+        "editSuccess": "El código {{code}} se ha actualizado con éxito!",
+        "createSuccess": "El código {{code}} se ha creado con éxito!"
+      }
+    },
+    "alerts": {
+      "deleteSuccessTitle": "El código promocional ha sido eliminado",
+      "deleteSuccessText": "El código {{code}} ha sido eliminado de la lista."
+    }
+  },
+  "sortSectors": {
+    "sortingError": "Se produjo un error al intentar ordenar los sectores.",
+    "sortingSuccess": "¡Sectores ordenados exitosamente!",
+    "subtitle": "Aquí se define el orden de los sectores en el sitio web de ventas.",
+    "title": "Ordenar sectores",
+    "comissioners": "comisionados"
+  },
+  "sales": {
+    "detailedExtract": {
+      "subtitle": "Lista detallada de compras en el evento.",
+      "title": "Extracto detallado",
+      "notFoundRoute": "Ruta no encontrada",
+      "loadingEventSales": "Estamos cargando ventas para tu evento :)",
+      "searchByBuyerCodeMail": "Búsqueda por comprador, código o correo electrónico",
+      "searchByStatus": "Buscar por estado",
+      "selectStatus": "Seleccionar estado",
+      "searchByPaymentType": "Buscar por tipo de pago",
+      "selectPaymentType": "Seleccione tipo de pago",
+      "orderCode": "Cód. Pedido",
+      "date": "Fecha",
+      "buyer": "Comprador",
+      "status": "Estado",
+      "paymentType": "Forma de pago",
+      "value": "Valor",
+      "paymentBillet": "Billete de pago",
+      "cash": "Dinero",
+      "creditCard": "Tarjeta de crédito",
+      "courtesy": "Cortesía",
+      "transactionInformation": "Información de la transacción",
+      "ticketUpdated": "Boleto actualizado exitosamente!",
+      "surePartialRefund": "¿Está seguro de que desea reembolsar parcialmente esta venta?",
+      "ticketUpdateError": "Error al actualizar el ticket",
+      "sureRefund": "¿Está seguro de que desea reembolsar el valor de {{refundValue}} de esta venta?",
+      "inputPassword": "Ingrese su contraseña a continuación para continuar:",
+      "password": "Contraseña de acceso",
+      "setClientRefundValue": "Introduzca el importe que se debe reembolsar al cliente:",
+      "cantUndoThisAction": "¡No podrás recuperar esta acción una vez procesada!",
+      "refundYes": "¡Sí, pago inverso!",
+      "reverseYes": "¡Sí, pago inverso!",
+      "attention": "Atención",
+      "errorReversingSale": "Se produjo un error al realizar la reversión. \nInténtalo de nuevo.",
+      "reverseSuccess": "¡Venta revertida con el operador!",
+      "invalidInformedValue": "El valor ingresado no es válido",
+      "valueShouldBeGreaterThanZero": "El valor ingresado debe ser mayor que 0",
+      "valueShouldBeLessThanTotal": "El valor ingresado debe ser menor que el precio total de compra.",
+      "passwordRequired": "Debes ingresar tu contraseña para completar la acción",
+      "resendTickets": "Reenviar boletos",
+      "transactionId": "ID de transacción",
+      "chargeId": "ID de facturación.",
+      "origin": "Origen",
+      "discount": "Descuento",
+      "notApplied": "No aplicado",
+      "taxes": "Honorarios",
+      "total": "Total",
+      "dateHour": "Fecha y hora",
+      "promoterId": "ID del promotor",
+      "promoterName": "Nombre del promotor",
+      "dontHaveIt": "No tiene",
+      "card": "Tarjeta",
+      "buyerInformation": "Información del comprador",
+      "name": "Nombre",
+      "phone": "Teléfono",
+      "instagram": "Instagram",
+      "email": "Correo electrónico",
+      "facebook": "Facebook",
+      "twitter": "X (Twitter)",
+      "fraudAnalysisInformation": "Información de análisis de fraude",
+      "seeMore": "Acceder a los detalles del análisis",
+      "recommendation": "Recomendación",
+      "score": "Puntaje",
+      "code": "Código",
+      "ticket": "Boleto",
+      "checkin": "Registrado",
+      "actions": "Acciones",
+      "orderTickets": "Entradas de compra",
+      "seat": "Asiento",
+      "group": "Grupo",
+      "notCheckedIn": "No realizado",
+      "processing": "Procesando...",
+      "totalRefund": "Reembolso completo",
+      "noTaxesRefund": "Reembolso sin comisiones",
+      "partialRefund": "Reembolso parcial",
+      "cancelSale": "Cancelar venta",
+      "lastName": "Apellido",
+      "resendSuccess": "¡El boleto se reenvió exitosamente!",
+      "notProvided": "No especificado",
+      "feeSituation": {
+        "passThrough": "Traspasada",
+        "absorbed": "Absorbida"
+      },
+      "refundInfo": {
+        "title": "Información de reembolso",
+        "requestedBy": "Solicitada por",
+        "origin": "Valor original",
+        "refundDate": "Fecha de reembolso",
+        "notProvided": "No especificado",
+        "BACKOFFICE": "Backoffice",
+        "CLIENT": "Cliente",
+        "ADMIN": "Admin",
+        "pos": "PDV",
+        "site": "Site",
+        "app": "App",
+        "panel": "Painel",
+        "zigapp": "App"
+      }
+    }
+  },
+  "courtesies": {
+    "alert": {
+      "warningTitle": "¡Atención!",
+      "successTitle": "¡Éxito!",
+      "send": {
+        "warningText": "¿Deseas enviar esta cortesía?",
+        "successText": "Cortesías enviadas con éxito a tu correo electrónico.",
+        "ok": "Ok"
+      },
+      "update": {
+        "warningText": "¿Quieres cambiar el estado de esta cortesía?",
+        "successText": "Cortesía actualizada con éxito.",
+        "ok": "Ok"
+      }
+    },
+    "options": {
+      "send": "Enviar",
+      "download": "Descargar",
+      "activate": "Activar",
+      "deactivate": "Desactivar"
+    },
+    "header": {
+      "title": "Cortesías",
+      "text": "Aquí están todas las cortesías generadas para el evento.",
+      "button": "Crear cortesías"
+    },
+    "loading": "Espere",
+    "placeholders": {
+      "sectors": "Todos los sectores",
+      "nickname": "Buscar por nombre de referencia, del participante o correo electrónico.",
+      "attendeeName": "Nombre del asistente",
+      "email": "Correo electrónico del destinatario"
+    },
+    "sectors": {
+      "Todas": "Todos los sectores",
+      "Geral": "General",
+      "Camarote": "Camarote"
+    },
+    "sessionFilter": {
+      "all": "Todas las sesiones",
+      "selected": "Seleccionada"
+    },
+    "filterButton": {
+      "apply": "aplicar filtros",
+      "clear": "limpiar filtros"
+    },
+    "columns": {
+      "status": "Estado",
+      "attendeeName": "Nombre del asistente",
+      "email": "Correo electrónico del destinatario",
+      "sector": "Sector",
+      "quantity": "Cantidad",
+      "generatedAt": "Generado en",
+      "code": "Código",
+      "description": "Descripción",
+      "generatedBy": "Generado por",
+      "printedAt": "Impreso en",
+      "identifier": "Identificador",
+      "actions": "Acciones",
+      "session": "Sesión"
+    },
+    "status": {
+      "active": "Activa",
+      "inactive": "Inactiva"
+    },
+    "emptyData": "No se generaron cortesías.",
+    "modalGenerator": {
+      "alert": {
+        "submit": {
+          "title": "Atención: tus cortesías serán procesadas y enviadas",
+          "text": "Esto puede tomar algo de tiempo dependiendo del número de contactos importados. Tus cortesías serán enviadas automáticamente a los participantes listados después del procesamiento. Esta es una acción irreversible.",
+          "confirmButton": "Procesar y enviar"
+        },
+        "ongoing": {
+          "title": "La creación de cortesías está en curso",
+          "text": "Recibirás una notificación por correo electrónico cuando tus cortesías hayan sido generadas, y los participantes también serán informados. Si no puedes encontrar el correo, por favor revisa tu carpeta de spam.",
+          "confirmButtonText": "Finalizar"
+        },
+        "isDirty": {
+          "title": "Al continuar, perderás la información ingresada",
+          "textCourtesyForm": "Puedes volver a escribir, pero perderás lo que has ingresado hasta ahora. ¿Deseas continuar?",
+          "textCourtesyUpload": "Puedes volver a adjuntar, pero perderás el archivo que ya has adjuntado. ¿Deseas continuar?",
+          "confirmButton": "Confirmar sin guardar",
+          "cancelButton": "Volver a la edición"
+        }
+      },
+      "title": "Crear Cortesías",
+      "modalTypeButton": {
+        "insert": "Insertar manualmente",
+        "import": "Importar hoja de cálculo"
+      }
+    },
+    "modalForm": {
+      "title": "Cortesía",
+      "label": {
+        "name": "Nombre",
+        "lastName": "Apellido",
+        "sector": "Sector",
+        "quantity": "Cantidad",
+        "email": "Correo electrónico para envío",
+        "description": "Descripción (control interno)",
+        "syncToPromoter": "Vincular cortesía al promotor",
+        "syncToPromoterTooltip": "Cuando se vincule, la cortesía aparecerá en el informe del promotor, incluidos los check-ins relacionados con ella.",
+        "session": "¿Para qué sesión?"
+      },
+      "placeholder": {
+        "sector": "Seleccione el sector",
+        "quantity": "Cantidad",
+        "email": "Ingrese la dirección de correo electrónico",
+        "description": "Escriba aquí la descripción",
+        "name": "Ingrese el nombre",
+        "lastName": "Ingrese el apellido",
+        "syncToPromoter": "Seleccione el promotor",
+        "session": "Selecciona una sesión"
+      },
+      "validation": {
+        "amount": {
+          "number": "Por favor, ingrese un número válido.",
+          "integer": "Por favor, ingrese un número entero.",
+          "required": "La cantidad es obligatoria",
+          "min": "La cantidad mínima permitida es {{number}}",
+          "max": "La cantidad máxima permitida es {{number}}"
+        },
+        "eventSector": "El sector es obligatorio.",
+        "email": {
+          "required": "El correo electrónico es obligatorio.",
+          "email": "Por favor, ingrese un correo electrónico válido."
+        },
+        "sectorDisabled": "Necesitas seleccionar una sesión primero."
+      },
+      "alert": {
+        "submit": {
+          "title": "Tus cortesías serán generadas y enviadas",
+          "text": "Al continuar, tus cortesías serán creadas y enviadas a los correos indicados en el paso anterior.",
+          "confirmButton": "Confirmar y enviar",
+          "cancelButton": "Volver"
+        },
+        "processing": "Procesando",
+        "loading": {
+          "title": "Cargando",
+          "text": "Esto puede tomar unos momentos"
+        },
+        "post": {
+          "successSingle": "cortesía generada con éxito!",
+          "successMultiple": "cortesías generadas con éxito!",
+          "text": "Guía a quienes las recibieron para acceder a nuestro sitio web o aplicación, iniciar sesión con el mismo correo electrónico proporcionado para crear la cortesía y verificar el boleto en la pestaña “Mis Entradas”."
+        },
+        "addMoreCourtesies": "Agregar más cortesías",
+        "submitButton": "Generar cortesías"
+      },
+      "datepicker": {
+        "sessions": "Sesiones del día"
+      }
+    },
+    "courtesyUploader": {
+      "section": {
+        "first": {
+          "title": "1. Descarga la hoja de cálculo modelo.",
+          "text": "Llena la hoja de cálculo con la información de las cortesías."
+        },
+        "second": {
+          "title": "2. Importa el archivo",
+          "text": "Rellene la hoja de cálculo con los datos de las cortesías, guarde el archivo y cárguelo en el campo de abajo."
+        }
+      },
+      "downloadButton": "Descargar hoja de cálculo",
+      "dropzoneTitle": "Importar hoja de cálculo rellenada",
+      "submitButton": "Generar cortesías"
+    }
+  },
+  "nominalTransfers": {
+    "status": {
+      "completed": "COMPLETADO",
+      "waiting": "ESPERANDO",
+      "canceled": "CANCELADO",
+      "expired": "CADUCADO"
+    },
+    "of": "de",
+    "en": "Resultados por página",
+    "page": "Página",
+    "header": {
+      "title": "Transferencias Nominales",
+      "subtitle": "Vea y gestione los boletos que fueron transferidos entre los participantes."
+    },
+    "subheader": {
+      "transfers": "Transferencias realizadas",
+      "configuration": "Configuraciones"
+    },
+    "columns": {
+      "ticketCode": "CÓDIGO DE BOLETO",
+      "originalOwner": "PROPIETARIO ORIGINAL",
+      "orderNumber": "NÚMERO DE ORDEN",
+      "sender": "ENVIADO POR",
+      "receiver": "RECIBIDO POR",
+      "receivedOn": "RECIBIDO EL",
+      "ticketType": "TIPO DE BOLETO",
+      "status": "ESTADO"
+    },
+    "emptyList": "No hay datos para mostrar",
+    "exportButton": "Exportar lista",
+    "searchPlaceholder": "Buscar por correo electrónico, pedido o código de billete",
+    "detailsDrawer": {
+      "header": "Detalles de la transferencia",
+      "cards": {
+        "seat": "Asiento",
+        "sector": "Sector",
+        "session": "Sesión",
+        "price": "Precio"
+      },
+      "ownerSection": {
+        "sentBy": "Enviado por",
+        "receivedBy": "Recibido por",
+        "headerBuyer": "Participante comprador",
+        "name": "Nombre",
+        "email": "Correo electrónico",
+        "phone": "Teléfono",
+        "receivedOn": "Recibido el",
+        "transferedOn": "Transferido el",
+        "completedOn": "Realizada en"
+      }
+    },
+    "modal": {
+      "title": "Cancelar transferencia",
+      "content": "Al cancelar la transferencia, ",
+      "contentStrong": "el boleto regresa al último titular ",
+      "contentTwo": "y sólo será posible cambiar la titularidad nuevamente al repetir el proceso de transferencia. Esta acción es irreversible.",
+      "button": {
+        "cancel": "Cerrar",
+        "confirm": "Cancelar transferencia"
+      },
+      "toast": "Transferencia Cancelada"
+    },
+    "configuration": {
+      "title": "Permitir la transferencia de entradas",
+      "text": "Activar para que los participantes puedan transferirse entradas entre sí.",
+      "enabled": "Activo",
+      "disabled": "Inactivo",
+      "courtesyTitle": "Permitir transferencia de servicios",
+      "courtesyText": "Habilítelo para que los asistentes puedan transferir entradas de 'cortesía' entre sí.",
+      "passportTitle": "Permitir transferencia de pasaporte",
+      "passportText": "Actívelo para que los participantes puedan transferir entradas tipo 'pasaporte' entre sí.",
+      "tooltipSwitch": "Active 'Permitir transferencia de entradas' para habilitar esta opción.",
+      "edit": "Editar"
+    }
+  },
+  "financialStatement": {
+    "byTypeTooltip": "Porcentaje de ventas que representa cada tipo de entrada en las ventas totales.",
+    "bySectorTooltip": "Porcentaje de ventas que representa cada sector y tipo de entrada en las ventas totales.",
+    "onlineWithdrawTooltip": "Valor cobrado después del cierre del evento por retiro del saldo de ventas en línea para cuentas no registradas en contrato.",
+    "POSWithdrawTooltip": "Importe cobrado después del cierre del evento por el retiro del saldo de ventas físicas (PDV) a cuentas no registradas en contrato.",
+    "onlineCourtesyTooltip": "Valor cobrado después del cierre del evento relacionado con la emisión de cortesías en línea.",
+    "posCreditTaxTooltip": "Porcentaje del total de transacciones realizadas mediante crédito en POS. Cobrado después del cierre del evento.",
+    "posDebitTaxTooltip": "Porcentaje del total de transacciones realizadas mediante débito en POS. Cobrado después del cierre del evento.",
+    "posPixTaxTooltip": "Porcentaje del total de transacciones realizadas mediante PIX en POS. Cobrado después del cierre del evento.",
+    "ticketPrintTooltip": "Valor calculado por entrada impresa en el punto de venta. Cobrado después del cierre del evento.",
+    "courtesyPrintTooltip": "Valor monetario calculado por cortesía impresa en el punto de venta. Cobrado después del cierre del evento.",
+    "canceledTicketPrintTooltip": "Valor monetario calculado por entrada cancelada en el punto de venta. Cobrado después del cierre del evento.",
+    "onlineAnticipationTooltip": "Tarifa de anticipación para recibir ventas a través de tarjeta de crédito o PicPay para ventas en línea.",
+    "posAnticipationTooltip": "Tarifa de anticipación para recibir ventas a través de tarjeta de crédito o PicPay para ventas en POS (máquina de tarjeta).",
+    "onlineCashTooltip": "Cantidad por entrada en efectivo emitida en línea. Cobrada cuando se cierra el evento.",
+    "anticipationCost": "Costo de Anticipación",
+    "anticipationValue": "Valor Anticipado",
+    "taxOrCost": "Tasa o Costo",
+    "totalDiscount": "Descuento Total",
+    "otherCosts": "Costos",
+    "eventExpenses": "Gastos del Evento",
+    "posAnticipation": "Anticipación (POS)",
+    "onlineAnticipation": "Anticipación (Online)",
+    "withdraw": "Retiro",
+    "forThirdPartyOnline": "Para Terceros (Online)",
+    "forThirdPartyPDV": "Para Terceros (POS)",
+    "onlineCourtesy": "Cortesía Online",
+    "onlineCashTicketSale": "Venta de Entradas en Efectivo en Línea (Comisionistas)",
+    "posCredit": "Crédito (POS)",
+    "posDebit": "Débito (POS)",
+    "posPix": "PIX (POS)",
+    "paymentTax": "Impuestos de Pago",
+    "ticketEmission": "Emisión de Entradas",
+    "ticketPrinting": "Impresión de Entradas",
+    "courtesyPrinting": "Impresión de Cortesía",
+    "canceledTicketPrinting": "Impresión de Entradas Canceladas",
+    "fileName": "informe financiero",
+    "title": "Informe Financiero",
+    "subtitle": "Siga el informe de cierre financiero de su evento.",
+    "recordExpense": "Registrar Gasto",
+    "export": "Exportar",
+    "sales": "Ventas",
+    "transfers": "Transferencias",
+    "deductions": "Deducciones",
+    "costsTotal": "Valor total de costos",
+    "costsTotalTooltip": "Suma de los costos de anticipación + otros costos",
+    "totalDeductionsTooltip": "Suma de los costos totales + gastos totales",
+    "otherExpenses": "Valor total de otros gastos",
+    "totalDeductions": "Valor total de deducciones",
+    "recordedExpenses": "GASTOS REGISTRADOS",
+    "quantity": "Cantidad",
+    "unitValue": "Valor Unitario",
+    "totalValue": "Valor Total",
+    "totalValueTransfersCompleted": "Total de Transferencias Completadas",
+    "totalValueTransfersPending": "Valor Total Pendiente de Recibir",
+    "totalWithdrawalAvailable": "Saldo Disponible para Retirar",
+    "transfersCompleted": "Transferencias Completadas",
+    "identification": "Finalidad del traspaso",
+    "identificationTooltip": "Tipo de tarifa a la que se refiere la transferencia",
+    "requester": "Solicitante",
+    "beneficiary": "Beneficiario",
+    "requestDate": "Solicitado en",
+    "paymentDate": "Pagado en",
+    "receivedValue": "Valor Recibido",
+    "totalSalesRevenue": "Ingresos Totales por Ventas",
+    "ticketsEmitted": "Boletos Emitidos",
+    "checkin": "Check-In",
+    "tkm": "Ticket Promedio por Pedido",
+    "totalOrders": "Total de Pedidos",
+    "totalValueOfTicketsSold": "Valor Total de Boletos Vendidos (excluyendo tarifas)",
+    "totalNumberOfTicketsSoldToolTip": "Número Total de Boletos Vendidos (incluyendo cortesías)",
+    "checkinToolTip": "Porcentaje de Boletos Validados en la Entrada",
+    "tkmToolTip": "Ticket promedio",
+    "totalOrdersToolTip": "Total de Pedidos Vendidos",
+    "serviceFeeRebateToolTip": "Cantidad deducida de nuestra Tarifa de Conveniencia de Ventas en Línea y devuelta a su empresa",
+    "processingFeeRebateToolTip": "Cantidad deducida de nuestra Tarifa de Procesamiento de Ventas en Línea y devuelta a su empresa",
+    "otherRevenues": "Otros Ingresos",
+    "serviceFeeRebate": "Reembolso (Tarifa de Conveniencia)",
+    "processingFeeRebate": "Reembolso (Tarifa de Procesamiento)",
+    "ordersByLot": "Pedidos por Lote",
+    "lot": "Lote",
+    "total": "Total",
+    "qty": "Cantidad",
+    "sold": "Vendidos",
+    "participation": "Participación",
+    "ordersBySector": "Pedidos por Sector",
+    "courtesies": "Cortesías",
+    "sector": "Sector",
+    "ordersByPaymentMethod": "Pedidos por Método de Pago",
+    "paymentMethod": "Método de Pago",
+    "ordersByPaymentMethodOrigin": "Pedidos por Método de Pago por Origen",
+    "paymentMethodOrigin": "Método de Pago / Origen",
+    "noData": "No hay datos para mostrar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "expenseModal": {
+      "headerTitle": "Registrar gasto",
+      "modalTitle": "Información del gasto",
+      "expenseName": "Nombre de identificación",
+      "expenseQuantity": "Cantidad",
+      "expenseValue": "Valor unitario",
+      "expenseAmount": "Monto",
+      "expenseDescription": "Descripción (opcional)",
+      "expenseCancel": "Cancelar",
+      "expenseRecord": "Registrar",
+      "expenseEdit": "Editar",
+      "placeholder": {
+        "expenseName": "Identifica el registro",
+        "expenseQuantity": "Ingrese la cantidad",
+        "expenseDescription": "Describe el gasto para facilitar la comprensión."
+      },
+      "expenseSucceeded": "¡Gasto registrado exitosamente!",
+      "expenseEdited": "¡Gasto editado exitosamente!",
+      "expenseEditError": "Se produjo un error al editar el gasto.",
+      "expenseError": "Se produjo un error al registrar el gasto.",
+      "name": {
+        "min": "El nombre de identificación debe tener al menos 3 caracteres.",
+        "max": "Se alcanzó el máximo de caracteres.",
+        "required": "El nombre de identificación es obligatorio."
+      },
+      "quantity": {
+        "min": "La cantidad mínima es 1.",
+        "required": "La cantidad es obligatoria."
+      },
+      "value": {
+        "required": "El valor unitario es obligatorio."
+      }
+    },
+    "modal": {
+      "title": "¿Estás seguro de que quieres eliminar este registro?",
+      "content": "Esta acción es irreversible y eliminará permanentemente la información asociada a este registro.",
+      "confirmButton": "Eliminar",
+      "cancelButton": "Cancelar"
+    },
+    "expenseDeleted": "¡Gasto eliminado exitosamente!",
+    "expenseDeletedError": "Error al eliminar el gasto",
+    "byTicketType": "POR TIPO DE ENTRADA",
+    "percentByType": "% POR TIPO",
+    "participationLot": "% POR LOTE Y TIPO",
+    "participationLotToolTip": "Porcentaje de ventas que representa cada lote y tipo de billete sobre el total de ventas.",
+    "participationByPayment": "% POR PAGO",
+    "participationByPaymentToolTip": "Porcentaje que representa cada método de pago sobre el total de ventas.",
+    "quantityValue": "CANTIDAD / VALOR",
+    "deductionsSessionsFilterWarning": "Los valores del bloque <strong>Deducciones</strong> no se modifican considerando la filtración por sesión.",
+    "transfersSessionsFilterWarning": "Los valores del bloque <strong>Transferencias</strong> no se modifican considerando la filtración por sesión."
+  },
+  "batchManagerDrawer": {
+    "title": {
+      "edit": "Editar lote y entradas",
+      "editButton": "Guardar cambios",
+      "create": "Crear lote y entradas",
+      "editTicket": "Crear entradas"
+    },
+    "sessions": {
+      "title": "Selecciona las sesiones",
+      "description": "Define para qué sesiones se crearán el lote y las entradas.",
+      "sessions": "Sesiones"
+    },
+    "batches": {
+      "title": "Introduce la información del lote",
+      "description": "Configura las opciones para crear tu lote de entradas.",
+      "inputs": {
+        "name": "Nombre del lote",
+        "quantityByBatch": "Cantidad por sesión",
+        "batchClosure": "Fecha de cierre",
+        "minQuantity": "Mínimo por compra",
+        "maxQuantity": "Máximo por compra",
+        "salesChannelsLabel": "Canales de venta",
+        "salesChannelsPlaceholder": "Selecciona los canales",
+        "hasDocLimit": "Limitar cantidad por cliente (DNI)",
+        "docLimitPlaceholder": "Ingrese la cantidad"
+      }
+    },
+    "tickets": {
+      "title": "Crea las entradas",
+      "description": "Puedes modificar las entradas por sesión en la edición individual de las sesiones.",
+      "delete": "Eliminar entrada",
+      "add": "Añadir entrada",
+      "inputs": {
+        "nameLabel": "Entrada {{id}}",
+        "namePlaceholder": "Nombre de la entrada",
+        "amount": "Cantidad por sesión",
+        "price": "Precio de venta"
+      }
+    },
+    "errors": {
+      "sessions": "Seleccione al menos una sesión",
+      "name": "Por favor, ingrese el nombre.",
+      "nameMin": "Nombre debe tener al menos 3 caracteres.",
+      "positive": "El valor debe ser un número positivo",
+      "salesChannels": "Seleccione al menos una opción",
+      "docLimit": "Por favor, ingrese la cantidad.",
+      "greaterThanMinOrBatch": "La cantidad máxima no puede ser menor que la cantidad mínima o la cantidad del lote",
+      "typeError": "Solo números",
+      "quantity": "Por favor, ingrese la cantidad.",
+      "ticketAmount": "La cantidad del boleto no puede ser mayor que la cantidad del lote",
+      "price": "Agregue el valor del boleto",
+      "lotName": "Ingrese un nombre para el lote",
+      "minQuantity": "Agregue al menos un valor para el mínimo por compra",
+      "minQuantityLot": "La cantidad mínima no puede ser menor que la cantidad vendida"
+    },
+    "alerts": {
+      "successCreate": "Lote creado con éxito!",
+      "error": "Ops, algo salió mal.",
+      "successEdit": "Lote editado con éxito!"
+    }
+  },
+  "checkin": {
+    "emptyTable": {
+      "text": "Así que cuando se registren las primeras ventas, los boletos se enumerarán",
+      "emptyFiltered": "Aún no hay ventas registradas para el período seleccionado."
+    }
+  },
+  "linkedSessionsDrawer": {
+    "title": "Sesiones vinculadas",
+    "lot": "El lote",
+    "ticket": "El boleto",
+    "alert": "está vinculado a",
+    "alert2": "sesiones"
+  }
+}

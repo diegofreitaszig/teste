@@ -1,0 +1,228 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:wght@700&display=swap');
+
+.button-contained {
+  font-family: "Lato", serif;
+  display: flex;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  font-weight: 700;
+}
+
+.button-contained-2 {
+  display: flex;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+  border: none;
+  border-radius: 0.5rem;
+}
+
+.destructive {
+  padding: 8px 16px;
+  gap: 8px;
+  border-radius: 8px;
+  color: #FFF;
+  background-color: #F53C5A;
+}
+
+.destructive:hover, .destructive:focus {
+  background-color: #AF1E50;
+}
+
+.destructive:active {
+  background-color: #730A46;
+}
+
+.disabled-contained {
+  background: rgba(110, 132, 163, 0.12);
+  color: rgba(110, 132, 163, 0.26);
+}
+
+.disabled-contained-2 {
+  background: #b7b6bf;
+  color: #3a3940;
+  font-family: "Lato";
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0px;
+  text-align: left;
+}
+
+.secondary-outlined {
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #B7B6BF;
+  font-weight: 700;
+}
+
+.primary-outlined {
+  background-color: transparent;
+  border-radius: 8px;
+  border: 2px solid #2C7BE5;
+  color: #2C7BE5;
+  font-weight: 700;
+}
+
+.primary-link {
+  background-color: transparent;
+  font-weight: 700;
+  color: #0050c3;
+}
+
+.primary-contained {
+  background-color: #0050c3;
+  border: 2px solid #0050c3;
+  color: #fff;
+}
+
+.new-primary-contained {
+  background-color: #1C70E9;
+  border: 2px solid #1C70E9;
+  color: #fff;
+}
+
+.primary-contained:hover {
+  background-color: #002d8c;
+}
+
+.primary-contained[disabled] {
+  background-color: #B7B6BF;
+  border: 1px solid #B7B6BF;
+  color: var(--primary-color-contrast, #fff);
+}
+
+.primary-contained[disabled]:active {
+  background-color: #B7B6BF;
+}
+
+
+
+.primary-outlined:hover {
+  background-color: #fff;
+}
+
+.primary-contained:active {
+  background-color: #00145f;
+}
+
+
+.secondary-outlined:hover {
+  background-color: #eae9ed;
+
+}
+
+.secondary-outlined:active {
+  background-color: #d3d2d9;
+}
+
+.icon-transparent {
+  background-color: transparent;
+  border: none;
+  height: 36px;
+  border-radius: 8px;
+
+}
+
+.primary-icon {
+  border-radius: 8px;
+  border: 1px solid #D3D2D9;
+  background: #FFF;
+  height: 36px;
+}
+
+.primary-icon:hover, .icon-transparent:hover {
+  background: #EAE9ED;
+}
+
+.primary-icon:active, .icon-transparent:active {
+  background: #D3D2D9;
+}
+
+.primary-icon:focus, .icon-transparent:focus {
+  border: 1px solid #0050C3;
+}
+
+.primary-icon {
+  border-radius: 8px;
+  border: 1px solid #D3D2D9;
+  background: #FFF;
+  height: 36px;
+}
+
+.primary-icon:hover {
+  background: #EAE9ED;
+}
+
+.primary-icon:active {
+  background: #D3D2D9;
+}
+
+.primary-icon:focus-visible {
+  border: 1px solid #0050C3;
+}
+
+.button-container {
+  position: relative;
+  display: flex;
+}
+
+.ghost-button {
+  padding: 8px 16px;
+  gap: 8px;
+  border-radius: 8px;
+  background-color: transparent;
+  color: #171719;
+}
+
+.ghost-button:hover {
+  background-color: #EAE9ED;
+}
+
+.ghost-button:active {
+  background-color: #D3D2D9;
+}
+
+.tooltip-text {
+  visibility: hidden;
+  width: 245px;
+  height: 60px;
+  background-color: #2F2E33;
+  color: #C8E6FA;
+  text-align: center;
+  border-radius: 5px;
+  padding: 5px;
+  position: absolute;
+  z-index: 1;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 11px;
+}
+
+.tooltip-text::after {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  bottom: -5px;
+  border-color: #2F2E33 transparent transparent transparent;
+  margin-left: -5px;
+  border-width: 5px;
+}
+
+.button-container:hover .tooltip-text {
+  visibility: visible;
+  opacity: 1;
+}

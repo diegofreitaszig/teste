@@ -1,0 +1,33 @@
+{
+  "myEquipments": {
+    "title": "My Equipment",
+    "header-btn-text": "Add Device",
+    "used": "Used",
+    "active-licenses": "Active Licenses",
+    "available-licenses": "Track the quantity of available licenses.",
+    "expired-license": "Expired License",
+    "inactive-license": "Inactive License",
+    "equipment-status": "Equipment Status",
+    "devices-table": {
+      "type": "Type",
+      "last-modifications": "Last Modifications",
+      "patrimony": "Asset Tag",
+      "sku": "SKU"
+    },
+    "results-per-page": "Results per Page:",
+    "exhibitings": "Displaying {{from}} of {{to}}",
+    "page": "Page {{page}} of {{pages}}",
+    "user-with-no-licenses": "This user has no licenses!",
+    "contact-support": "Contact our support to acquire your license",
+    "modalToken": {
+      "title": "Device Registration",
+      "register-content": "To register a new device, you must click on generate activation token and enter the generated token on the device you want to activate. If the time expires, it will be necessary to generate a new token.",
+      "generate-token": "Generate Activation Token",
+      "deletedCode": "Deleted code",
+      "successRegistered": "Device registered successfully!",
+      "myDevices": "My devices"
+    },
+    "active": "Active",
+    "inactive": "Inactive"
+  }
+}

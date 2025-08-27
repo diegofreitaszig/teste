@@ -1,0 +1,114 @@
+{
+  "header": {
+    "title": "Usuarios",
+    "text": "Administra los usuarios registrados en el sistema.",
+    "btnText": "Crear usuario"
+  },
+  "searchBar": {
+    "placeholder": "Busca por Nombre, CPF, Teléfono o Correo electrónico",
+    "btnText": "Buscar"
+  },
+  "table": {
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "status": "Estado",
+    "actions": "Acciones",
+    "active": "Activo",
+    "deactivated": "Desactivado",
+    "user": "Usuario",
+    "editButton": {
+      "tooltip": "Editar"
+    },
+    "userStatusUpdated": "¡Usuario {{status}} con éxito!",
+    "passReset": {
+      "tooltip": "Restablecer contraseña",
+      "confirmModal": {
+        "title": "¿Enviar correo de restablecimiento de contraseña?",
+        "text": "Al confirmar, se enviará un enlace para restablecer la contraseña al correo electrónico",
+        "confirm": "Enviar correo",
+        "deny": "Cancelar",
+        "success": "¡Contraseña enviada al correo del usuario!",
+        "error": "Error"
+      }
+    },
+    "emptyState": "No encontramos resultados para esta búsqueda"
+  },
+  "pagination": {
+    "perPage": "Resultados por Página:",
+    "showing": "Mostrando {{perPage}} de {{total}}",
+    "page": "Página {{firstPage}} de {{lastPage}}"
+  },
+  "loading": "por favor espera...",
+  "modal": {
+    "edit": {
+      "title": "Editar Usuario",
+      "buttonText": "Guardar"
+    },
+    "create": {
+      "title": "Registrar Usuario",
+      "buttonText": "Registrar"
+    },
+    "firstStep": {
+      "title": "1. Campos Obligatorios",
+      "email": {
+        "label": "Correo Electrónico",
+        "placeholder": "ejemplo@tucorreo.com",
+        "tip": "Se enviará un correo electrónico con instrucciones para crear la contraseña a la dirección proporcionada."
+      },
+      "name": "Nombre",
+      "lastName": "Apellido",
+      "gender": "Género",
+      "generateQrCode": "Generar Código QR",
+      "recovery": {
+        "mainText": "Enviar restablecimiento de contraseña",
+        "loadingText": "Enviando..."
+      },
+      "genderSelector": {
+        "placeholder": "Seleccione",
+        "feminine": "Femenino",
+        "masculine": "Masculino",
+        "nonBinary": "No Binario",
+        "notInform": "No informado"
+      }
+    },
+    "secondStep": {
+      "title": "2. Datos Opcionales",
+      "document": "CPF o CNPJ",
+      "phone": "Teléfono",
+      "zipcode": "Código Postal",
+      "street": "Calle",
+      "number": "Número",
+      "neighborhood": "Barrio",
+      "secondeAddressLine": "Información Adicional de Dirección",
+      "city": "Ciudad",
+      "state": "Estado"
+    },
+    "thirdStep": {
+      "title": "3. Datos de Riesgo",
+      "forceThreeDs": "Próxima compra con 3DS"
+    },
+    "recovery": {
+      "title": "¿Enviar restablecimiento de contraseña al nuevo correo electrónico proporcionado?",
+      "text": "Para enviar el enlace de restablecimiento de contraseña al nuevo correo electrónico {{email}}, primero debe guardar los cambios realizados en la página. ¿Qué desea hacer?",
+      "confirmBtn": "Guardar cambios y enviar",
+      "cancelBtn": "Cancelar"
+    }
+  },
+  "container": {
+    "error": {
+      "requiredFields": "Complete los campos básicos obligatorios",
+      "invalid": "¡{{method}} inválido!",
+      "generic": "Ocurrió un error. Por favor, inténtelo nuevamente.",
+      "internal": "Ocurrió un error interno, por favor inténtelo nuevamente.",
+      "mailTaken": "Correo electrónico ya registrado a otro usuario",
+      "passwordConfirm": "¡Los campos de contraseña deben coincidir!",
+      "register": "Usuario no registrado, por favor revise el formulario",
+      "oops": "¡Ups!"
+    },
+    "success": {
+      "mailSent": "¡Correo electrónico de restablecimiento de contraseña enviado con éxito!",
+      "edit": "¡Usuario actualizado con éxito!",
+      "create": "¡Usuario registrado con éxito!"
+    }
+  }
+}

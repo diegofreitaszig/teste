@@ -1,0 +1,10 @@
+.buttonWhats:hover::before {
+  content: "Chamar suporte" !important;
+  align-content: flex-end;
+  color: #fff;
+  font-family: "Roboto";
+  font-size: 15px;
+  margin-right: 7px;
+  display: flex;
+  flex-direction: row;
+}

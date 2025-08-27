@@ -1,0 +1,410 @@
+{
+  "eventList": {
+    "title": "Events",
+    "subtitle": "Here you can find a list of your recent events and access administrative panels.",
+    "loadingTextPage": "we are duplicating the event...",
+    "headerBtnText": "Create event",
+    "navigationTabs": {
+      "allEvents": "All events",
+      "ticketOnly": "Ticket only",
+      "a&bOnly": "A&B only (Bar)"
+    },
+    "searchInputPlaceholder": "Search by event name",
+    "alerts": {
+      "removeHighlight": {
+        "title": "Remove Highlight",
+        "subtitle": "Do you really want to remove this event highlight from the site?",
+        "successResponse": "Highlights removed from the site.",
+        "errorResponse": "Error while trying to remove highlights."
+      },
+      "selectOperationModel": "We noticed that your event is not configured for the bar module (A&B). To enable the bar panel and access management of your event, choose below the operational model you want to configure.",
+      "inputOptions": {
+        "ticket": "Ticket",
+        "cashless-pos": "Cashless Postpaid"
+      },
+      "selectOperationModelPlaceHolder": "Select the operating model",
+      "cancel": "Leave it for later",
+      "register": "Complete registration",
+      "mustSelectOperationModel": "You must select an operation model",
+      "ticketPanelAlerts": {
+        "text": "We noticed that your event is not configured for the ticket module. \nDo you want to enable?"
+      },
+      "enable": "Enable",
+      "createOrganization": "Create an organization before creating an event!",
+      "createOrganizationConfirm": "Create organization"
+    },
+    "buttons": {
+      "exportGeneralReport": "Export general report",
+      "advancedFilters": "Advanced filters"
+    },
+    "eventFiltersModal": {
+      "title": "Filters",
+      "inputs": {
+        "initialDate": {
+          "label": "Start date",
+          "placeholder": "Initial date"
+        },
+        "endDate": {
+          "label": "End date",
+          "placeholder": "End date"
+        },
+        "organizations": {
+          "label": "Select organization",
+          "placeholder": "Organization"
+        },
+        "status": {
+          "label": "Select status",
+          "placeholder": "Select an event status",
+          "options": {
+            "active": "Active events",
+            "allEvents": "All events",
+            "canceled": "Canceled events",
+            "closed": "Closed events",
+            "offline": "Offline events",
+            "postponed": "Postponed events"
+          }
+        }
+      },
+      "buttons": {
+        "clearFiltersText": "Clear filters",
+        "applyFiltersText": "Apply filters"
+      }
+    },
+    "eventOptionsModal": {
+      "removeHighlight": "Remove highlight",
+      "highlightSite": "Highlight on site",
+      "changeStatus": "Change status",
+      "ticketPanel": "Ticket panel",
+      "a&bPanel": "Bar panel",
+      "producerInformations": "Producer information",
+      "eventLink": "Event link",
+      "statusHistory": "Status history",
+      "duplicateEvent": "Duplicate this event"
+    },
+    "eventHighlightModal": {
+      "title": "Highlight",
+      "inputs": {
+        "initialDate": {
+          "label": "Start date",
+          "placeholder": "Start of promotion"
+        },
+        "endDate": {
+          "label": "End date",
+          "placeholder": "End of promotion"
+        },
+        "positioning": {
+          "label": "Positioning",
+          "options": {
+            "bannerOnly": "Banner only",
+            "middleOfTheSiteOnly": "Middle of site only",
+            "middleOfTheSiteAndBanner": "Banner and middle of site"
+          }
+        }
+      },
+      "alerts": {
+        "incompleteRegister": {
+          "title": "Incomplete registration!",
+          "subtitle": "Fill in all the data before saving!"
+        },
+        "highlightSuccess": "Event highlighted on the site successfully!",
+        "highlightError": "Event not highlighted, check the form",
+        "pullInformationsError": "Error pulling highlight information for this event"
+      }
+    },
+    "eventStatusModal": {
+      "title": "Change event status",
+      "updateButtonText": "Update",
+      "alerts": {
+        "success": "Event status updated successfully!",
+        "error": "An error occurred while updating the event status. Please try again."
+      }
+    },
+    "eventProducerInfoModal": {
+      "title": "Producer Information",
+      "labels": {
+        "producerName": "Producer name",
+        "contact": "Contact"
+      },
+      "callOnWhattsapp": "Call on WhatsApp",
+      "producerQrCode": "Producer QRCode",
+      "noQRCodeMessage": "QRCode has not been generated for this producer yet!",
+      "QRCodeButtonText": "Generate QRCode",
+      "QRCodeLoadingText": "Please wait! Generating QRCode..."
+    },
+    "eventHistoryModal": {
+      "title": "Status History",
+      "eventCreationText": "Event creation"
+    },
+    "copyLinkSuccess": "Link copied successfully!",
+    "liveEvent": "In-person event",
+    "onlineEvent": "Online event",
+    "sold_one": "$t(Ticket , {{count}}) sold ",
+    "sold_other": "$t(Tickets , {{count}}) sold ",
+    "duplicateEventConfirmationText": "Are you sure you want to duplicate the {{eventName}} event?",
+    "duplicateEventConfirmationConfirmText": "Duplicate",
+    "duplicateEventConfirmationSubText": "When duplicating the selected event, all its attributes will be duplicated as well.",
+    "duplicateEventConfirmationCancelText": "Cancel",
+    "duplicateEventSuccessTitle": "Duplicate event!",
+    "duplicateEventSuccessText": "A copy of the event was successfully generated!",
+    "duplicateEventErrorText": "Error duplicating event.",
+    "duplicateEventErrorTextTryAgain": "Unable to duplicate the event. \nPlease try again or contact support for assistance.",
+    "noEventRegistered": "No events recorded.",
+    "processing": "Processing...",
+    "update": "Update"
+  },
+  "eventEdit": {
+    "tabs": {
+      "eventInformations": "Event Information",
+      "dateAndTime": "Date and Time",
+      "location": "Location",
+      "salesSettings": "Sales Settings",
+      "collaborators": "Collaborators",
+      "integrations": "Integrations",
+      "partners": "Partners",
+      "taxes": "Taxes"
+    },
+    "header": {
+      "title": "Event Settings",
+      "subtitle": "Edit the general information of your event."
+    },
+    "updatedEventSuccessText": "Event updated successfully!",
+    "salesSettings": {
+      "errors": {
+        "minimumTime": "Minimum payment time must be 5 minutes"
+      },
+      "taxesPolicies": {
+        "label": "Tax Policy",
+        "passOnText": "Pass On",
+        "absorbText": "Absorb"
+      },
+      "visibility": {
+        "label": "Visibility",
+        "publicText": "Public",
+        "privateText": "Private"
+      },
+      "ticketsGroupedBySectorsLabel": "Display tickets grouped by sectors:",
+      "enableDigitalCard": "Enable digital card",
+      "enableDigitalCardHelpText": "Allows participants to enable the Zig virtual card after completing their purchase to top up credits in advance and make consumption easier on the day of the event.",
+      "showCheckoutAttendeeAutofill": "Enable automatic fill of attendees informations:",
+      "showCheckoutAttendeeAutofillHelpText": "When disabled, ticket information will not automatically populate with purchaser information. The buyer must fill in all the participant fields.",
+      "maxTicketPerSaleLabel": {
+        "onlineAndApp": "Maximum tickets per sale (Website / App)",
+        "pos": "Maximum tickets per sale (POS):"
+      },
+      "saleLimitLabel": "Purchase time limit (in minutes)",
+      "cartRecoveryLimitLabel": "Cart recovery limit by the customer (in minutes)",
+      "maximumInstallmentLabel": {
+        "onlineAndApp": "Maximum installment (credit card) on Website / App",
+        "pos": "Maximum installment (credit card) on POS"
+      },
+      "paymentPlanSelectLabel": "Select payment plan",
+      "paymentsFormsLabel": {
+        "onlineAndApp": "Online payment methods",
+        "pos": "Payment methods (POS - Points of sale / Box office)"
+      },
+      "interestRateLabel": "Interest rate on installment (monthly) on POS",
+      "riskLevel": {
+        "label": "Event risk level",
+        "options": {
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
+        }
+      },
+      "eventCategory": {
+        "label": "Event category for fraud prevention",
+        "options": {
+          "show": "Show",
+          "theater": "Theater",
+          "movies": "Movies",
+          "parties": "Parties",
+          "festivals": "Festivals",
+          "courses": "Courses",
+          "sport": "Sports",
+          "corporate": "Corporate"
+        }
+      },
+      "maximumAttemptsLabel": "Maximum attempts for credit card payment:",
+      "forceAutentificationLabel": "Force 3DS authentication for all purchases:",
+      "allowPdfTicketLabel": "Enable sending PDF in email to buyers",
+      "allowPdfTicketDownloadLabel": "Enable PDF download by buyer",
+      "allowPdfCourtesyLabel": "Enable sending PDF in email for receipt of Complimentary Tickets",
+      "activationPeriodLabel": "Period (in hours) to activate 3DS before the sales deadline:",
+      "defaultPaymentPlan": "Default payment plan",
+      "qrCodeLabel": "Ticket QR Code",
+      "dynamicQrCode": "Dynamic",
+      "qrCodeHelpText": "The dynamic QR increases security by constantly updating. When disabled, the QR Code becomes static, becoming more vulnerable to copies and transfers.",
+      "staticQrCode": "Static",
+      "eventHasSalesQrCode": "It cannot be changed because sales have already been made for the event.",
+      "bannerStaticQrCode": "Although it facilitates operation in some contexts, this option also increases the risk of unauthorized copies and transfers.",
+      "bannerStaticQrCodeTitle": "There are risks in using static QR Code",
+      "bannerDynamicQrCodeTitle": "When activating dynamic QR Code, the options to download and resend PDF tickets will be disabled from the panel and for participants",
+      "backofficeOptions": "BACKOFFICE OPTIONS",
+      "moreOptions": "More options",
+      "staticQrRequiredForPdf": "PDF sending can only be enabled if the “qr code” option is selected.",
+      "staticQrCodeWarningTitle": "ATTENTION: Change to static QR can be irreversible",
+      "staticQrCodeWarningDescription1": "After changing the static QR code, if any sale is made, it will no longer be possible to change this configuration.",
+      "staticQrCodeWarningDescription2": "Are you sure you want to change the <strong>dynamic QR code to static?</strong>",
+      "dynamicToStaticWarningTitle": "When saving, it will not be possible to reverse this action",
+      "dynamicToStaticWarningDescription1": "There are already registered sales for this event and therefore it will not be possible to reverse this action after confirmation.",
+      "dynamicToStaticWarningDescription2": "Are you sure you want to follow this change?"
+    }
+  },
+  "createEvent": {
+    "all": "All",
+    "startDatePlaceholder": "Start date",
+    "startDateLabel": "Start of the event",
+    "startTimePlaceholder": "Starting time",
+    "startTimeLabel": "Event start time",
+    "endDateLabel": "End of the event",
+    "endDatePlaceholder": "End Date",
+    "endTimeLabel": "Event end time",
+    "endTimePlaceholder": "End time",
+    "salesLimitLabel": "End of sales",
+    "salesLimitPlaceholder": "Closing date",
+    "salesLimitHourLabel": "Closing time",
+    "salesLimitHourPlaceholder": "Closing time",
+    "step4": {
+      "datePickerPlaceholder": "Expiration date"
+    },
+    "expirationDate": "Expiration date",
+    "timezone": "Time Zone",
+    "select": "Select",
+    "basicData": "1. Basic data",
+    "basicDataDescription": "Enter the basic data to create your event. On this screen, you will register information such as name, category, and location. You can also add banner and thumbnail images for your event, as well as attach one or more dates for the event and define the location. <a href='/evento-help' target='_blank'>Learn more about creating an event from scratch.</a>",
+    "basicInformation": "Basic Information",
+    "basicInformationDescription": "Be creative when choosing the name of your event and explain to participants why they can't miss this unique experience. Add details that emphasize what makes your event exceptional.",
+    "eventName": "Event Name",
+    "salesPage": "Path to Sales Page",
+    "eventSlug": "Event Slug (path)",
+    "vinculatedOrg": "Affiliated Organization",
+    "ageGroup": "Age Group",
+    "coin": "Currency",
+    "eventDetails": "Event Details (Optional)",
+    "eventDetailsDescription": "This is the description of your event. Detail what the event is about and provide as much useful information as possible to your participants. This field also affects search engine positioning.",
+    "categorization": "Categorization",
+    "categorizationDescription": "Help participants find your event easily and quickly: categorize it clearly.",
+    "eventImages": "Event Images (Optional)",
+    "eventImagesDescription": "Enhance your event with impactful photos and capture the immediate attention of attendees.",
+    "eventImagesDescriptionWL": "Don't underestimate the power of an image! Enrich your event with impactful photos and capture the immediate attention of participants.",
+    "seeHowToCreateImages": "See how to create images for your event",
+    "bannerDescription": "Click or drag the image. The recommended dimension is 1080 x 1350px",
+    "bannerDescriptionWL": "Click or drag the image. The recommended size is 800 x 350",
+    "thumbDescription": "Click or drag the image. The recommended size is 300 x 230",
+    "coverTitle": "Cover 4:5",
+    "tagsDescription": "Type the tag and press enter to add.",
+    "eventLocation": "Event Location",
+    "eventLocationDescription": "Guidance for all participants, whether they are present physically or online. Ensure your event is easily located and accessible to all.",
+    "eventModalityDescription": "What type of event will you create?",
+    "eventModalityDescription2": "Event type",
+    "inPerson": "In Person",
+    "transmissionLink": "Transmission Link",
+    "fantasyAddressName": "Fantasy Name (optional)",
+    "fantasyAddressNameExample": "E.g.: House A",
+    "zipCode": "Zip Code",
+    "searchingZipCode": "Searching Zip Code...",
+    "dontKnowMyZipCode": "I don't know the Zip Code",
+    "address": "Street / avenue",
+    "number": "Number",
+    "neighborhood": "Neighborhood",
+    "city": "City",
+    "state": "State",
+    "complement": "Complement (optional)",
+    "dateAndTime": "Date and Time",
+    "dateAndTimeDescription": "Create your event sessions by adding the schedules each day. \nAlso configure the types of tickets available for each session.",
+    "startDate": "Start Date",
+    "privateBoxDescription": "Check the 'Private' box to restrict access to the event only to those who have the link.",
+    "clientSupport": "Customer Support Contact",
+    "clientSupportDescription": "This contact is for those who bought a ticket and need support regarding the event.",
+    "contactType": "Contact Type",
+    "contact": "Contact",
+    "telephoneNumber": "Phone Number",
+    "partners": "Add Partners (Optional)",
+    "partnersDescription": "Highlight your collaborators at the event. Include images and information about partners to strengthen alliances and recognition.",
+    "addPartners": "Click to add partners",
+    "termsOfUse": {
+      "part1": "I declare that I have read and agree with the ",
+      "part2": "terms of use ",
+      "part3": "and platform rules."
+    },
+    "acceptedFormats": "Accepted formats: ",
+    "acceptedFormats2": "JPG, PNG, and WebP",
+    "maximumSize": "Maximum size: ",
+    "maximumSize2": "up to 700KB",
+    "salesEventDate": "Sales Closing",
+    "salesEventDateDescription": "Enter in these fields the time that sales will end on the website and in the application. \nThis configuration does not impact box office sales (POS).",
+    "dateAndTimeEditDescription": "Record the start and end date and time, and the time zone of the event.",
+    "organization": "Organization",
+    "selectCategory": "Category",
+    "selectCategories": "Categories",
+    "selectSubCategories": "Subcategories",
+    "hasSessionsDescription": "Sell ​​tickets for days and sessions",
+    "continueBtn": "Proceed",
+    "publish": "Publish",
+    "dateAndTimeSubTitle": "Event holding",
+    "endSalesDate": "TERM FOR CLOSING SALES",
+    "endSalesDatePlaceholder": "Type or Select",
+    "endSalesDateSessionsDescription": "Minutes after the start of the sessions",
+    "endSalesDateDescription": "Minutes after the event start",
+    "sessionEndPlaceholder": "MM/DD/YYYY",
+    "addSessions": "Event sessions",
+    "addSessionsDescription": "Create event sessions by adding the schedules each day. Also configure the types of tickets available for each session.",
+    "daysSessions": {
+      "sessionCard": {
+        "addSession": "Add session",
+        "tickets_one": "{{count}} ticket type",
+        "tickets_other": "{{count}} ticket types",
+        "lots_one": "{{count}} lot",
+        "lots_other": "{{count}} lots"
+      },
+      "drawer": {
+        "sectorAvailable_one": "Capacity of {{count}} ticket",
+        "sectorAvailable_other": "Capacity of {{count}} tickets",
+        "addSession": "Add session",
+        "editSession": "Edit session",
+        "configureSession": "Configure the session of",
+        "sessionTime": "Session time",
+        "sessionReplicateError": "It is not possible to replicate the session in all days because the defined time is outside the event period.",
+        "sessionReplicateErrorDescription": "Adjust the event time or disable the replicate option to save.",
+        "tickets": "Session tickets",
+        "ticketsForSale": "tickets for sale",
+        "selectAll": "Select all",
+        "replicateSession": "Replicate this session in all days",
+        "deleteSession": "Delete session",
+        "deleteSessionDescription": "Are you sure you want to delete this session? This action cannot be undone.",
+        "cancel": "Cancel",
+        "delete": "Delete",
+        "save": "Save",
+        "startTime": "Start time",
+        "endTime": "End time",
+        "endDate": "End date",
+        "sessionEndPlaceholder": "MM/DD/YYYY",
+        "unsavedChanges": "Unsaved changes",
+        "unsavedChangesDescription": "Do you want to leave without saving the changes made in the session?",
+        "continueWithoutSaving": "Continue without saving"
+      }
+    },
+    "thumb": "Thumbnail"
+  },
+  "editEvent": {
+    "startDate": "Start date and time",
+    "endDate": "End date and time",
+    "limitDate": "Deadline date and time for sales",
+    "limitDatePlaceholder": "Deadline date and time",
+    "removeDaysWithSessions": "You removed days from the period that already had tickets configured. By continuing, the sessions created for the days that were removed will be deleted. Do you want to continue?"
+  },
+  "ticketEventTransform": {
+    "sailsLimit": "Deadline date and time for sales.",
+    "sailsLimitError": "Deadline is mandatory"
+  },
+  "dataInsights": {
+    "title": "Data Insights",
+    "subtitle": "Here you will find detailed information about your event's performance."
+  },
+  "acquirer": "Acquirer",
+  "form": {
+    "upload-type": {
+      "thumb": "thumb"
+    }
+  }
+}

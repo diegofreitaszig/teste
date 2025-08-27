@@ -1,0 +1,13 @@
+.ttip {
+  background-color: #12263f;
+  max-width: 240px;
+}
+
+.tip-text {
+  font-family: Lato;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  color: #ffffff;
+}

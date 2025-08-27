@@ -1,0 +1,42 @@
+.no-suggestions {
+  color: #999;
+  padding: 0.5rem 0.5rem 0.5rem 1.8rem;
+  border: 1px solid #ececec;
+  border-radius: 8px;
+}
+.suggestions {
+  border: 1px solid #ececec;
+  border-radius: 8px;
+  border-top-width: 0;
+  list-style: none;
+  margin: 0;
+  max-height: 150px;
+  overflow-y: auto;
+  padding-left: 0rem;
+  width: 100%;
+}
+.suggestions li {
+  padding: 0.5rem;
+  font-size: 14px;
+  color: #6e84a3;
+    font-size: 0.75rem;
+}
+.suggestions li:not(:last-of-type) {
+  border-bottom: 1px solid #ececec;
+}
+.suggestion-active, .suggestions li:hover {
+  background-color: #3f25a8;
+  color: #fff !important;
+  cursor: pointer;
+  font-weight: 700;
+}
+.input-custom-input .event-search{
+  width: 100%;
+}
+.event-search-input{
+  position: absolute;
+  width: 100%;
+  top: 60px;
+  z-index: 10;
+  background: white;
+}

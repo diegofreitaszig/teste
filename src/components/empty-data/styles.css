@@ -1,0 +1,10 @@
+#empty-data{
+    text-align: center;
+    background: transparent;
+    color: #95aac9;
+}
+/*BUG FIX*/
+.table tbody #empty-data{
+    position: absolute;
+    background: white;
+}

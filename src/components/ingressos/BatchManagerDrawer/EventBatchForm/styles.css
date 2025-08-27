@@ -1,0 +1,16 @@
+.event-batch-form-wrapper {
+  width: 100%;
+}
+
+.event-batch-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: 16px;
+}
+
+.event-batch-form--row {
+  display: flex;
+  width: 100%;
+  gap: 16px;
+}

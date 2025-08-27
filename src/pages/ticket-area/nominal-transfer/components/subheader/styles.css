@@ -1,0 +1,22 @@
+#subheader .nav-tabs {
+  border-bottom-color: #e3ebf6;
+}
+#subheader .nav-link{
+  background-color: transparent;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  margin-right:0.5rem;
+  color: #95aac9;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+#subheader .nav-item:last-child .nav-link{
+  margin-right:0;
+}
+#subheader .nav-link:hover{
+  color: #6e84a3;
+}
+#subheader .nav-link.active{
+  border-bottom-color: #2c7be5;
+  color: #12263f;
+}

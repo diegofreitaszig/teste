@@ -1,0 +1,26 @@
+.value-label {
+  color: #fff;
+  font-family: Roboto;
+  font-size: 15px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 22.5px; /* 150% */
+}
+
+.radio-container {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  padding: 8px;
+}
+
+.radio-container p {
+  margin: 0;
+  margin-bottom: -2px;
+}
+
+.radio-container.disabled {
+  cursor: default;
+  opacity: 0.7;
+  pointer-events: none;
+}

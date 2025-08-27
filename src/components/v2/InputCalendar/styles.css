@@ -1,0 +1,69 @@
+.custom-input-calendar {
+  width: 100%;
+  position: relative;
+
+  button {
+    border: none;
+    background: none;
+    &:focus-visible {
+      box-shadow: 0px 4px 16px 0px rgba(0, 0, 0, 0.08);
+      border: 1px solid #965adc;
+    }
+  }
+}
+
+.custom-input-calendar-position {
+  right: 0;
+  top: 48px;
+}
+
+.custom-input-calendar-position-label {
+  top: 68px !important;
+}
+
+.custom-input-calendar-left {
+  left: 0;
+  top: 48px;
+}
+
+.custom-input-calendar-hidden {
+  display: none;
+}
+
+.custom-input-message {
+  color: var(--error-color-error-dark, #af1e50);
+  font-family: Lato;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 120%;
+  padding-top: 2px;
+}
+
+.calendar-input--with-icon {
+  padding-left: 32px !important;
+  position: relative;
+}
+
+.input-calendar-with-icon {
+  position: absolute;
+  z-index: 1;
+  top: 10px;
+  left: 8px;
+
+  path {
+    stroke: #525059;
+  }
+}
+
+.input-calendar-with-icon--label {
+  top: 34px;
+}
+
+.calendar-input--with-error {
+  border-color: #f53c5a !important;
+
+  &:focus-visible {
+    border: 1px solid #f53c5a;
+    outline: none;
+  }
+}

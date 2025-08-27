@@ -1,0 +1,224 @@
+.createevent-datepicker .input-group-text {
+  width: 60px;
+  height: 40px;
+  justify-content: center;
+}
+
+.createevent-datepicker {
+  align-items: center;
+}
+
+.sponsor-cards {
+  gap: 1rem;
+}
+
+.dropzone-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  align-self: stretch;
+  max-width: 20.8781rem;
+}
+
+.custom-confirm-button-outline {
+  display: flex;
+  padding: 0.5rem 1rem 0.5rem 1rem;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent !important;
+  border-radius: 0.25rem;
+  gap: 0.5rem;
+}
+
+.custom-confirm-button-outline {
+  border: 1px solid #5b4299 !important;
+  color: #5b4299 !important;
+}
+
+.custom-confirm-button-outline:hover {
+  background-color: rgba(96, 14, 163, 0.05) !important;
+  background-image: none !important;
+}
+
+.custom-confirm-button-outline:active {
+  background-color: rgba(96, 14, 163, 0.3) !important;
+}
+
+.custom-confirm-button-outline:focus {
+  box-shadow: none !important;
+}
+
+.sponsor-count {
+  color: #95aac9;
+  font-feature-settings: "clig" off, "liga" off;
+  font-family: Roboto;
+  font-size: 0.8125rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.00938rem;
+}
+
+.empty-msg h3 {
+  color: #12263f;
+  font-feature-settings: "clig" off, "liga" off;
+  font-family: Roboto;
+  font-size: 2rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0.00938rem;
+}
+
+.empty-msg p {
+  color: #95aac9;
+  font-feature-settings: "clig" off, "liga" off;
+  font-family: Roboto;
+  font-size: 0.8125rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.00938rem;
+}
+
+.createevent-type button {
+  width: 100%;
+  text-align: left;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #495057;
+  background-color: #dae0e5;
+  margin-bottom: 0.5rem;
+}
+
+.border-nav {
+  border-bottom: 3px solid #95aac9;
+  text-align: center;
+  margin: 1rem auto 0 auto;
+  cursor: pointer;
+}
+
+.border-nav:hover,
+.border-nav.active {
+  border-color: #0050c3;
+}
+
+.border-nav button {
+  border: 0;
+  padding-bottom: 0.5rem;
+  font-weight: normal !important;
+  background-color: transparent;
+  color: #95aac9;
+  align-items: center !important;
+}
+
+.border-nav:hover button,
+.border-nav.active button {
+  color: #0050c3;
+}
+
+.event-type {
+  margin-top: 28px;
+}
+
+.first-sale-info {
+  color: #4f6c7c;
+  font-size: 12px;
+}
+
+.back-currency-class {
+  background-color: transparent !important;
+  color: black !important;
+  border: 1px solid #d3d2d9 !important;
+}
+
+.options-container {
+  display: flex;
+  padding-left: 5px;
+  padding-top: 5px;
+}
+
+.taxes-policies-title {
+  color: var(--text-heading, #171719);
+
+  /* base/label/sm */
+  font-family: Lato;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%; /* 21px */
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.dialog-description-text {
+  color: var(--text-paragraph-default, #2f2e33);
+
+  /* base/paragraph/md */
+  font-family: Lato;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 24px */
+}
+
+.visibility-edit-container {
+  > span {
+    margin-top: 24px;
+    margin-bottom: 8px;
+    color: #4f6c7c;
+    font-family: Roboto;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 18px;
+  }
+
+  .visibility-edit {
+    display: flex;
+    gap: 8px;
+
+    input[type="checkbox"] {
+      margin: 10px 8px 8px 8px !important;
+    }
+
+    label {
+      color: #fff;
+      font-family: Roboto;
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 22.5px; /* 150% */
+    }
+  }
+
+  .visibility-public {
+    border-radius: 5px;
+    background: #2075f4;
+    width: 270px;
+    height: 40px;
+  }
+
+  .visibility-private {
+    border-radius: 5px;
+    background: #6e84a3;
+    width: 270px;
+    height: 40px;
+  }
+}
+
+.event-edit-btn {
+  background-color: var(--new-primary-color-pure);
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  border: 1px solid var(--new-primary-color-pure);
+  color: #fff;
+
+  &:hover {
+    color: #fff;
+    background-color: var(--primary-color-dark);
+    border-color: var(--primary-color-dark) !important;
+  }
+}

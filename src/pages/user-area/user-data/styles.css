@@ -1,0 +1,45 @@
+.user-name {
+  font-size: medium;
+  font-weight: bold;
+}
+
+.user-name-p {
+  color: #999;
+  font-size: 25px;
+  font-weight: bold;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+.user-data-p {
+  font-size: 14px !important;
+  color: #4f6c7c !important;
+  font-weight: normal !important;
+}
+.user-img {
+  width: 80px;
+  height: 80px;
+  float: left;
+  border-radius: 200px;
+  background-size: cover;
+  flex: none;
+  border: 3px solid;
+}
+.profile-picture {
+  display: flex;
+  justify-content: space-between;
+}
+
+#user-docs .card-img-upload .input-group-text svg {
+  margin-right: 0;
+}
+
+#subheader .nav-link.ativo {
+  border-bottom-color: #2c7be5;
+  color: #12263f;
+}
+
+@media screen and (max-width: 768px) {
+  .profile-picture {
+    padding: 0px 110px;
+  }
+}

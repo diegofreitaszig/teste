@@ -1,0 +1,54 @@
+{
+  "header": "Preferences",
+  "section": {
+    "panel": "Panel Settings",
+    "marketplace": "Marketplace Settings",
+    "communication": "Communications"
+  },
+  "card": {
+    "title": {
+      "language": "Panel Language",
+			"marketplaceLanguage":"Marketplace Language",
+      "currency": "Default Currency / Currency",
+      "timezone": "Time Zone",
+      "news": "Receive communications about new product features",
+      "general": "Receive general communications from Zig",
+      "newFeatures": "Participate in tests and receive contacts about new beta features in the product"
+    },
+    "text": {
+      "language": "Sets the default language of the panel for all linked profiles, but each user can also individually change the language.",
+			"marketplaceLanguage": "Adjust  marketplace default language for all users, but each one can also individually change their language.",
+      "currency": "Currency that will be used in the event page sales.",
+      "timezone": "Time zone applied to event actions, such as opening and closing sales."
+    },
+    "toggleStatus": {
+      "on": "Active",
+      "off": "Inactive"
+    }
+  },
+  "alert": {
+    "title": {
+      "backofficeLanguage": "Panel Language",
+      "currency": "Default Currency",
+      "timezone": "Time Zone",
+      "marketplaceLanguage": "Marketplace Language"
+    },
+    "text": "The changes made here will affect all panel users.",
+    "confirm": "Confirm",
+    "cancel": "Cancel"
+  },
+  "toast": {
+    "success": {
+      "backofficeLanguage": "Panel language successfully changed",
+      "currency": "Default currency successfully changed",
+      "timezone": "Time zone successfully changed",
+      "marketplaceLanguage": "Marketplace language successfully changed"
+    },
+    "error": {
+      "backofficeLanguage": "Error changing panel language",
+      "currency": "Error changing default currency",
+      "timezone": "Error changing time zone",
+      "marketplaceLanguage": "Error changing marketplace language"
+    }
+  }
+}

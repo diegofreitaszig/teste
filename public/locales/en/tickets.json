@@ -1,0 +1,851 @@
+{
+  "passports": {
+    "alert": {
+      "title": "Error {{error}}!",
+      "error": "Unable to load the groups, please try again."
+    },
+    "header": {
+      "title": "Passports / Groups",
+      "text": "Detailing available passport / ticket groups.",
+      "button": "Create Passport / Group"
+    },
+    "loading": "Please wait! We are loading the event data...",
+    "total": "Total Quantity:"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "This is the home page of your ticket sales.",
+    "noSales": "No sales made",
+    "notInformed": "Not informed",
+    "cards": {
+      "totalSold": {
+        "title": "Total Sales",
+        "producerReceipt": "Payments through the platform",
+        "moneyReceipt": "Cash payments",
+        "tooltip": "Sum of sales processed through the platform + cash sales, with fees already deducted from the purchase."
+      },
+      "average": {
+        "title": "Average Ticket",
+        "buyingAverage": "Average confirmed purchase tickets (Does not consider complimentary tickets)"
+      },
+      "emittedTickets": {
+        "title": "Emitted Tickets",
+        "sold_zero": "No tickets sold",
+        "sold": "{{count}} ticket sold",
+        "sold_other": "{{count}} tickets sold",
+        "courtesy_zero": "No complimentary tickets issued",
+        "courtesy": "{{count}} complimentary ticket issued",
+        "courtesy_other": "{{count}} complimentary tickets issued"
+      },
+      "pendingTickets": {
+        "title": "Pending Tickets",
+        "description": "Total tickets in the cart, awaiting payment or analysis by the fraud team"
+      },
+      "available": {
+        "title": "Available for transfer",
+        "preApproved": "All transfer requests undergo internal review.",
+        "tooltip": "It is calculated from the net total minus the retained amount and the value of transfers. The transfer payment period is up to two business days.",
+        "negativeAvailableSubtitle": "You have exceeded the available amount by {{availableAmount}}",
+        "zeroAvailableSubtitle": "There are no amounts available for transfer requests."
+      }
+    },
+    "salesByTicket": {
+      "title": "Sales by Ticket",
+      "tooltip": {
+        "title": "Sales by Tickets",
+        "description": "Sum of the value of tickets sold in the event."
+      },
+      "salesTotal": "Total in sales",
+      "ticketsTotal": "Total in tickets",
+      "absorvedFees": "Fees absorbed"
+    },
+    "salesByOrigin": {
+      "title": "Sales by Origin"
+    },
+    "defaultsOriginRecepits": {
+      "title": "Online Sales",
+      "type": "Online"
+    }
+  },
+  "configuration": {
+    "header": {
+      "title": "Ticket",
+      "text": "Create, configure, and manage the paid and free tickets for your event.",
+      "button-text": "Create Sector"
+    },
+    "loading": "Please wait! We are loading the event data",
+    "alert": {
+      "title": "Error: {{error}}!",
+      "error-lots": "Unable to load Lots, please try again.",
+      "error-tickets": "Unable to load tickets, please try again."
+    },
+    "total": "Total Quantity",
+    "lots": {
+      "turningLots": "Lots turned automatically",
+      "attention": "Attention!",
+      "error": "Unable to update the lot configuration, please try again."
+    }
+  },
+  "promotionalCode": {
+    "actions": "Actions",
+    "all": "All",
+    "status": "Status",
+    "statusCol": {
+      "ativo": "active",
+      "expirado": "expired",
+      "esgotado": "sold out",
+      "aguardando": "waiting"
+    },
+    "deleteDiscountButton": "Delete code",
+    "cancelButton": "Cancel",
+    "deleteDiscountTitle": "Delete promotional code",
+    "deleteDiscountText": "Upon confirmation, the code {{code}}  will be permanently deleted, so this action cannot be undone. Do you still want to delete the code?",
+    "editPromotionalCode": "",
+    "linkComissioned": "Link Promoters",
+    "newPromotionalCode": "Create Promotional Code",
+    "promoCode": "promotional code",
+    "subtitle": "Detailing and creating promotional codes.",
+    "title": "Promotional codes",
+    "type": "Type",
+    "usedQuantity": "Quantity Used",
+    "emptyState": {
+      "title": "No promotional codes found",
+      "text": "Create a new promotional code to start offering discounts"
+    },
+    "discount": "Discount",
+    "emptyTable": {
+      "title": "No promotional codes found",
+      "text": "Create a new promotional code to start offering discounts",
+      "button": "Create promotional code"
+    },
+    "modalCodeComissarios": {
+      "success": "Changes saved successfully!",
+      "linkSuccess": "Code linked to all promoters!",
+      "linkDiscount": "Link Discount to Promoter",
+      "linkAll": "Associate All",
+      "link": "Save changes"
+    },
+    "actionDropdown": {
+      "edit": "Edit",
+      "delete": "Delete",
+      "apply": "View event with applied code",
+      "link": "Link to Promoter",
+      "deleteHelperText": "This code cannot be deleted because it has already been or is being used in some sale."
+    },
+    "codeManagerDrawer": {
+      "editTitle": "Edit Promotional Code",
+      "createTitle": "Create Promotional Code",
+      "editButton": "Save changes",
+      "createButton": "Create Code",
+      "deleteButton": "Delete",
+      "deleteButtonHelperText": "This code cannot be deleted because it has already been or is being used in some sale.",
+      "promoCodeForm": {
+        "allTickets": "All Tickets",
+        "specificTickets": "Specific Tickets",
+        "allSessions": "All Sessions",
+        "specificSessions": "Specific Sessions",
+        "code": "Promotional Code",
+        "codePlaceholder": "Enter the code (e.g. coupon10)",
+        "discount": "Discount",
+        "discountPlaceholder": "Discount value",
+        "startDate": "Start Date",
+        "endDate": "End Date",
+        "amount": "Available quantity",
+        "amountPlaceholder": "Enter the quantity",
+        "unlimited": "Unlimited",
+        "applyDiscountToAllSessions": "Apply discount to which sessions?",
+        "applyDiscountToTickets": "Apply discount to which tickets?",
+        "selectTickets": "Select tickets",
+        "errors": {
+          "amount": {
+            "required": "Amount is required",
+            "min": "Minimum amount is 1",
+            "typeError": "Enter a valid number",
+            "integer": "Enter an integer number"
+          },
+          "code": {
+            "required": "Promotional code is required",
+            "min": "The code must be at least 2 characters long"
+          },
+          "discount_type": {
+            "required": "Discount type is required"
+          },
+          "discount_value": {
+            "required": "Value is required",
+            "discount-range": "The discount value must be a valid number"
+          },
+          "end_date": {
+            "required": "End date is required",
+            "min": "End date must be after the start date",
+            "typeError": "Invalid date"
+          },
+          "start_date": {
+            "required": "Start date is required",
+            "typeError": "Invalid date"
+          },
+          "types": {
+            "min": "Select at least one ticket"
+          },
+          "discountTickets": {
+            "required": "Select which tickets the discount applies to"
+          },
+          "applyDiscountToSession": {
+            "min": "Select at least one session"
+          },
+          "applyDiscountToAllSessions": {
+            "required": "Select which sessions the discount applies to"
+          }
+        },
+        "sessionsAlert": "Promotional codes created are valid for all sessions of your event"
+      },
+      "advancedSettings": {
+        "title": "Advanced Settings",
+        "applyDiscountToAll": "Apply discount only to eligible cards",
+        "applyDiscountToAllDescription": "Enable to automatically apply the coupon to cards that meet the configured criteria.",
+        "binTitle": "Enter BINs separated by commas or line breaks",
+        "binTooltip": "If the card's BIN matches one of those listed below, the coupon will be applied.",
+        "binPlaceholder": "E.g.: 5538086, 556789, 550923...",
+        "errors": {
+          "bin_codes": {
+            "required": "You must select at least one BIN code",
+            "min": "You must select at least one BIN code",
+            "undefined": "Each BIN code must be a number with 6 or 7 digits"
+          }
+        }
+      },
+      "alerts": {
+        "editSuccess": "The code {{code}} has been updated successfully!",
+        "createSuccess": "The code {{code}} has been created successfully!"
+      }
+    },
+    "alerts": {
+      "deleteSuccessTitle": "The promotional code has been deleted",
+      "deleteSuccessText": "The code {{code}} was removed from the list."
+    }
+  },
+  "sortSectors": {
+    "sortingError": "An error occurred when trying to sort the sectors",
+    "sortingSuccess": "Sectors ordered successfully!",
+    "subtitle": "Here is defined the order of the sectors on the sales website.",
+    "title": "Sort sectors"
+  },
+  "sales": {
+    "detailedExtract": {
+      "subtitle": "Detailed list of purchases at the event.",
+      "title": "Detailed extract",
+      "notFoundRoute": "Route not found",
+      "loadingEventSales": "We are loading sales for your event :)",
+      "searchByBuyerCodeMail": "Search by buyer, code or email",
+      "searchByStatus": "Search by Status",
+      "selectStatus": "Select status",
+      "searchByPaymentType": "Search by payment type",
+      "selectPaymentType": "Select payment type",
+      "orderCode": "Order Code",
+      "date": "Date",
+      "buyer": "Buyer",
+      "status": "Status",
+      "paymentType": "Payment method",
+      "value": "Value",
+      "paymentBillet": "Payment Billet",
+      "cash": "Cash",
+      "creditCard": "Credit card",
+      "courtesy": "Courtesy",
+      "transactionInformation": "Transaction information",
+      "ticketUpdated": "Ticket updated successfully!",
+      "ticketUpdateError": "Error updating ticket",
+      "surePartialRefund": "Are you sure you want to partially refund this sale?",
+      "sureRefund": "Are you sure you want to refund the {{refundValue}} value of this sale?",
+      "inputPassword": "Enter your password below to proceed:",
+      "password": "Access password",
+      "setClientRefundValue": "Enter the amount that must be refunded to the customer:",
+      "cantUndoThisAction": "You will not be able to recover this action once it has been processed!",
+      "refundYes": "Yes, reverse payment!",
+      "reverseYes": "Yes, reverse payment!",
+      "attention": "Attention",
+      "errorReversingSale": "An error occurred while performing the reversal. \nTry again.",
+      "reverseSuccess": "Sale reversed with the operator!",
+      "invalidInformedValue": "The value entered is invalid",
+      "valueShouldBeGreaterThanZero": "The value entered must be greater than 0",
+      "valueShouldBeLessThanTotal": "The value entered must be less than the total purchase price",
+      "passwordRequired": "You must enter your password to complete the action",
+      "resendTickets": "Resend tickets",
+      "transactionId": "Transaction ID",
+      "chargeId": "Billing ID.",
+      "origin": "Origin",
+      "discount": "Discount",
+      "notApplied": "Not applied",
+      "taxes": "Fees",
+      "total": "Total",
+      "dateHour": "Date/time",
+      "promoterId": "Promoter ID",
+      "promoterName": "Promoter's Name",
+      "dontHaveIt": "Does not have",
+      "card": "Card",
+      "buyerInformation": "Buyer information",
+      "name": "Name",
+      "phone": "Telephone",
+      "instagram": "Instagram",
+      "email": "Email",
+      "facebook": "Facebook",
+      "twitter": "X (Twitter)",
+      "fraudAnalysisInformation": "Fraud analysis information",
+      "seeMore": "Access analysis details",
+      "recommendation": "Recommendation",
+      "score": "Score",
+      "code": "Code",
+      "ticket": "Ticket",
+      "checkin": "Checkin",
+      "actions": "Actions",
+      "orderTickets": "Purchase tickets",
+      "seat": "Seat",
+      "group": "Group",
+      "notCheckedIn": "Unrealized",
+      "processing": "Processing...",
+      "totalRefund": "Full refund",
+      "noTaxesRefund": "Fee-free refund",
+      "partialRefund": "Partial refund",
+      "cancelSale": "Cancel sale",
+      "lastName": "Surname",
+      "resendSuccess": "Ticket resent successfully!",
+      "notProvided": "Not provided",
+      "feeSituation": {
+        "passThrough": "Passed Through",
+        "absorbed": "Absorbed"
+      },
+      "refundInfo": {
+        "title": "Refund Information",
+        "requestedBy": "Requested by",
+        "origin": "Origin",
+        "refundDate": "Refund date/hour",
+        "notProvided": "Not provided",
+        "BACKOFFICE": "Backoffice",
+        "CLIENT": "Client",
+        "ADMIN": "Admin",
+        "pos": "PDV",
+        "site": "Site",
+        "app": "App",
+        "panel": "Panel",
+        "zigapp": "App"
+      }
+    }
+  },
+  "promoters": {
+    "ticketsCheckins": "tickets / check-ins",
+    "courtesyCheckins": "courtesies / check-ins",
+    "importingPromoters": "Importing Promoters / Advertisers",
+    "sendSheet": "Send spreadsheet",
+    "cancel": "Cancel",
+    "sheetWarn": "Attention! The spreadsheet must have the exact fields for us to import!",
+    "payAttentionWarn": "Attention! Please observe the spreadsheet, possibly not in the standard format.",
+    "sureDeleteWarning": "Are you sure you want to delete Promoter / Advertiser? Everything linked to it will be deleted.",
+    "clickHere": "CLICK HERE",
+    "toDownload": "to download the example spreadsheet",
+    "copyLinkSuccess": "Link copied successfully!",
+    "copyLinkError": "Error copying the link!",
+    "successCreate": "Commissioner(s) created successfully!",
+    "deletedCommissioner": "Commissioner deleted!",
+    "notPossibleDeleteWarn": "Commissioner cannot be deleted. There are linked data.",
+    "title": "Promoters / Advertisers",
+    "subtitle": "Detailed data and sales of Promoters / Advertisers.",
+    "importPromoters": "Import Promoters / Advertisers",
+    "createPromoter": "Create Promoter / Advertiser",
+    "name": "Name",
+    "email": "Email",
+    "discount": "Discount",
+    "view": "View",
+    "actions": "Actions",
+    "editPromoter": "Edit Promoter / Advertiser",
+    "copyPromoterLink": "Copy Promoter / Advertiser link",
+    "deletePromoter": "Remove Promoter / Advertiser",
+    "noPromoterFound": "No Promoter / Advertiser found.",
+    "registeredCommissioner": "Commissioner registered successfully!",
+    "noDiscountApplied": "No discount applied",
+    "errorMessage": {
+      "code": "Insert a code",
+      "first_name": "Insert a name",
+      "email": "Insert an email",
+      "invalidEmail": "Insert an valid email"
+    },
+    "edit": "Edit",
+    "register": "Register",
+    "promoterAdvertiser": "Promoter / Advertiser",
+    "exampleMail": "example@example.com",
+    "code": "Code",
+    "discounts": "Discounts",
+    "cashSale": "Enable online cash sale?",
+    "availableQuantity": "Available quantity",
+    "save": "Save",
+    "unlimited": "unlimited",
+    "loading": "Loading...",
+    "comissioners": "commissioners",
+    "none": "None",
+    "eventLink": "Event link",
+    "organizationLink": "Organization link",
+    "error": "An error occurred while registering the commissioner."
+  },
+  "courtesies": {
+    "alert": {
+      "warningTitle": "Attention!",
+      "successTitle": "Success!",
+      "send": {
+        "warningText": "Do you wish to send this courtesy?",
+        "successText": "Courtesy successfully sent to your email.",
+        "ok": "Ok"
+      },
+      "update": {
+        "warningText": "Do you want to change the status of this courtesy?",
+        "successText": "Courtesy successfully updated.",
+        "ok": "Ok"
+      }
+    },
+    "options": {
+      "send": "Send",
+      "download": "Download",
+      "activate": "Activate",
+      "deactivate": "Deactivate"
+    },
+    "header": {
+      "title": "Courtesies",
+      "text": "Here are all the courtesies generated for the event.",
+      "button": "Create courtesies"
+    },
+    "loading": "Please wait",
+    "placeholders": {
+      "sectors": "All sectors",
+      "nickname": "Search by reference name, participant's name, or recipient's email.",
+      "attendeeName": "Attendee name",
+      "email": "Recipient's email"
+    },
+    "sectors": {
+      "Todas": "All sectors",
+      "Geral": "General",
+      "Camarote": "VIP"
+    },
+    "sessionFilter": {
+      "all": "All sessions",
+      "selected": "Selected"
+    },
+    "filterButton": {
+      "apply": "apply filters",
+      "clear": "clear filters"
+    },
+    "columns": {
+      "status": "Status",
+      "attendeeName": "Attendee name",
+      "email": "Recipient's email",
+      "sector": "Sector",
+      "quantity": "Quantity",
+      "generatedAt": "Generated on",
+      "code": "Code",
+      "description": "Description",
+      "generatedBy": "Generated by",
+      "printedAt": "Printed on",
+      "identifier": "Identifier",
+      "actions": "Actions",
+      "session": "Session"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "emptyData": "No courtesies generated.",
+    "modalGenerator": {
+      "alert": {
+        "submit": {
+          "title": "Attention: your courtesies will be processed and sent",
+          "text": "This may take some time depending on the number of imported contacts. Your courtesies will automatically be sent to the listed participants after processing. This is an irreversible action.",
+          "confirmButton": "Process and send"
+        },
+        "ongoing": {
+          "title": "The creation of courtesies is underway",
+          "text": "You will receive a notification by email when your courtesies have been generated, and the participants will also be informed. If you cannot find the email, please check your spam folder.",
+          "confirmButtonText": "Finish"
+        },
+        "isDirty": {
+          "title": "By continuing, you will lose the entered information",
+          "textCourtesyForm": "You can type again, but you will lose what you have typed so far. Do you wish to continue?",
+          "textCourtesyUpload": "You can attach again, but you will lose the file you have already attached. Do you wish to continue?",
+          "confirmButton": "Confirm without saving",
+          "cancelButton": "Return to editing"
+        }
+      },
+      "title": "Create Courtesies",
+      "modalTypeButton": {
+        "insert": "Manually insert",
+        "import": "Import Spreadsheet"
+      }
+    },
+    "modalForm": {
+      "title": "Courtesy",
+      "label": {
+        "name": "Name",
+        "lastName": "Last Name",
+        "sector": "Sector",
+        "quantity": "Quantity",
+        "email": "Email for sending",
+        "description": "Description (internal control)",
+        "syncToPromoter": "Link courtesy to promoter",
+        "syncToPromoterTooltip": "When linked, the courtesy will appear in the promoter's report, including the check-ins related to it.",
+        "session": "For which session"
+      },
+      "placeholder": {
+        "sector": "Select the sector",
+        "quantity": "Quantity",
+        "email": "Enter the email address",
+        "description": "Enter the description here",
+        "name": "Enter the name",
+        "lastName": "Enter the last name",
+        "syncToPromoter": "Select the promoter",
+        "session": "Select the session"
+      },
+      "validation": {
+        "amount": {
+          "number": "Please enter a valid number.",
+          "integer": "Please enter an integer.",
+          "required": "Quantity is required",
+          "min": "The minimum allowed quantity is {{number}}",
+          "max": "The maximum allowed quantity is {{number}}"
+        },
+        "eventSector": "The sector is required.",
+        "email": {
+          "required": "Email is required.",
+          "email": "Please enter a valid email."
+        },
+        "sectorDisabled": "You need to select a session first."
+      },
+      "alert": {
+        "submit": {
+          "title": "Your courtesies will be generated and sent",
+          "text": "By continuing, your courtesies will be created and sent to the emails indicated in the previous step.",
+          "confirmButton": "Confirm and send",
+          "cancelButton": "Back"
+        },
+        "processing": "Processing",
+        "loading": {
+          "title": "Loading",
+          "text": "This may take a few moments"
+        },
+        "post": {
+          "successSingle": "courtesy successfully generated!",
+          "successMultiple": "courtesies successfully generated!",
+          "text": "Guide those who received them to access our website or app, log in with the same email provided for creating the courtesy, and check the ticket in the 'My Tickets' tab."
+        },
+        "addMoreCourtesies": "Add more courtesies",
+        "submitButton": "Generate courtesies"
+      },
+      "datepicker": {
+        "sessions": "Sessions of the day"
+      }
+    },
+    "courtesyUploader": {
+      "section": {
+        "first": {
+          "title": "1. Download the template spreadsheet.",
+          "text": "Fill out the spreadsheet with the courtesy information."
+        },
+        "second": {
+          "title": "2. Import the file",
+          "text": "Fill in the spreadsheet with the courtesy data, save the file, and upload it in the field below."
+        }
+      },
+      "downloadButton": "Download Spreadsheet",
+      "dropzoneTitle": "Import filled spreadsheet",
+      "submitButton": "Generate courtesies"
+    }
+  },
+  "nominalTransfers": {
+    "status": {
+      "completed": "COMPLETED",
+      "waiting": "WAITING",
+      "canceled": "CANCELED",
+      "expired": "EXPIRED"
+    },
+    "of": "of",
+    "resultsPerPage": "Results per page",
+    "page": "Page",
+    "header": {
+      "title": "Transferred Tickets",
+      "subtitle": "View and manage the tickets that were transferred between participants."
+    },
+    "subheader": {
+      "transfers": "Completed Transfers",
+      "configuration": "Settings"
+    },
+    "columns": {
+      "ticketCode": "TICKET CODE",
+      "originalOwner": "ORIGINAL OWNER",
+      "orderNumber": "ORDER NUMBER",
+      "sender": "SENDER",
+      "receiver": "RECEIVER",
+      "receivedOn": "RECEIVED ON",
+      "ticketType": "TICKET TYPE",
+      "status": "STATUS"
+    },
+    "emptyList": "No data to display",
+    "exportButton": "Export list",
+    "searchPlaceholder": "Search by email, order or ticket code",
+    "detailsDrawer": {
+      "header": "Transfer Details",
+      "cards": {
+        "seat": "Seat",
+        "sector": "Sector",
+        "session": "Session",
+        "price": "Price"
+      },
+      "ownerSection": {
+        "sentBy": "Sent by",
+        "receivedBy": "Received by",
+        "headerBuyer": "Buyer Participant",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "receivedOn": "Received On",
+        "transferedOn": "Transferred On",
+        "completedOn": "Completed On"
+      }
+    },
+    "modal": {
+      "title": "Cancel Transfer",
+      "content": "By cancelling the transfer, ",
+      "contentStrong": "the ticket returns to the last holder ",
+      "contentTwo": "and it will only be possible to change ownership again by repeating the transfer process. This action is irreversible.",
+      "button": {
+        "cancel": "Close",
+        "confirm": "Cancel Transfer"
+      },
+      "toast": "Transfer Cancelled"
+    },
+    "configuration": {
+      "title": "Allow ticket transfer",
+      "text": "Enable so that participants can transfer tickets to each other.",
+      "enabled": "Active",
+      "disabled": "Inactive",
+      "courtesyTitle": "Allow transfer of courtesies",
+      "courtesyText": "Enable so attendees can transfer 'complimentary' tickets between each other.",
+      "passportTitle": "Allow passport transfer",
+      "passportText": "Enable for participants to transfer 'passport' type tickets among themselves.",
+      "tooltipSwitch": "Enable 'Allow ticket transfer' to activate this option.",
+      "edit": "Edit"
+    }
+  },
+  "financialStatement": {
+    "byTypeTooltip": "Percentage of sales that each ticket type represents in total sales.",
+    "bySectorTooltip": "Percentage of sales that each sector and ticket type represents in total sales.",
+    "onlineWithdrawTooltip": "Amount charged after the event closure for withdrawing the online sales balance to accounts not registered under contract.",
+    "POSWithdrawTooltip": "Amount charged after the event closure for withdrawing the balance of physical sales (POS) to accounts not registered under contract.",
+    "onlineCourtesyTooltip": "Amount charged after event closure related to issuance of online compliments.",
+    "posCreditTaxTooltip": "Percentage of total transactions made via credit on POS. Charged after event closure.",
+    "posDebitTaxTooltip": "Percentage of total transactions made via debit on POS. Charged after event closure.",
+    "posPixTaxTooltip": "Percentage of total transactions made via PIX on POS. Charged after event closure.",
+    "ticketPrintTooltip": "Amount calculated per printed ticket at the point of sale. Charged after event closure.",
+    "courtesyPrintTooltip": "Monetary value calculated per printed courtesy at the point of sale. Charged after event closure.",
+    "canceledTicketPrintTooltip": "Monetary value calculated per canceled ticket at the point of sale. Charged after event closure.",
+    "onlineAnticipationTooltip": "Anticipation fee for receiving sales via Credit Card or PicPay for online sales.",
+    "posAnticipationTooltip": "Anticipation fee for receiving sales via Credit Card or PicPay for POS sales (card machine).",
+    "onlineCashTooltip": "Amount per cash ticket issued online. Charged when the event closes.",
+    "anticipationCost": "Anticipation Cost",
+    "anticipationValue": "Anticipated Value",
+    "taxOrCost": "Tax or Cost",
+    "totalDiscount": "Total Discount",
+    "otherCosts": "Costs",
+    "eventExpenses": "Event Expenses",
+    "posAnticipation": "Anticipation (POS)",
+    "onlineAnticipation": "Anticipation (Online)",
+    "withdraw": "Withdrawal",
+    "forThirdPartyOnline": "For Third Party (Online)",
+    "forThirdPartyPDV": "For Third Party (POS)",
+    "onlineCourtesy": "Online Courtesy",
+    "onlineCashTicketSale": "Online Cash Ticket Sale (Commissioners)",
+    "posCredit": "Credit (POS)",
+    "posDebit": "Debit (POS)",
+    "posPix": "PIX (POS)",
+    "paymentTax": "Payment Taxes",
+    "ticketEmission": "Ticket Issuance",
+    "ticketPrinting": "Ticket Printing",
+    "courtesyPrinting": "Courtesy Printing",
+    "canceledTicketPrinting": "Canceled Ticket Printing",
+    "fileName": "financial statement",
+    "title": "Financial Statement",
+    "subtitle": "Track the financial closing report of your event.",
+    "recordExpense": "Record Expense",
+    "export": "Export",
+    "sales": "Sales",
+    "transfers": "Transfers",
+    "deductions": "Deductions",
+    "costsTotal": "Total value of costs",
+    "costsTotalTooltip": "Sum of anticipation costs + other costs",
+    "totalDeductionsTooltip": "Sum of total costs + total expenses",
+    "otherExpenses": "Total value of other expenses",
+    "totalDeductions": "Total value of deductions",
+    "recordedExpenses": "RECORDED EXPENSES",
+    "quantity": "Quantity",
+    "unitValue": "Unit Value",
+    "totalValue": "Total Value",
+    "totalValueTransfersCompleted": "Total Transfers Completed",
+    "totalValueTransfersPending": "Total Value Pending to Receive",
+    "totalWithdrawalAvailable": "Available Withdrawal Balance",
+    "transfersCompleted": "Transfers Completed",
+    "identification": "Purpose of the transfer",
+    "identificationTooltip": "Type of fee to which the transfer refers",
+    "requester": "Requester",
+    "beneficiary": "Beneficiary",
+    "requestDate": "Requested on",
+    "paymentDate": "Paid on",
+    "receivedValue": "Received Value",
+    "totalSalesRevenue": "Total Sales Revenue",
+    "ticketsEmitted": "Tickets Issued",
+    "checkin": "Check-In",
+    "tkm": "Average Ticket per Order",
+    "totalOrders": "Total Orders",
+    "totalValueOfTicketsSold": "Total Value of Tickets Sold (excluding fees)",
+    "totalNumberOfTicketsSoldToolTip": "Total Number of Tickets Sold (including complimentary)",
+    "checkinToolTip": "Percentage of Tickets Validated at Entry",
+    "tkmToolTip": "Average ticket",
+    "totalOrdersToolTip": "Total Orders Sold",
+    "serviceFeeRebateToolTip": "Amount deducted from our Online Sales Convenience Fee and passed back to your company",
+    "processingFeeRebateToolTip": "Amount deducted from our Online Sales Processing Fee and passed back to your company",
+    "otherRevenues": "Other Revenues",
+    "serviceFeeRebate": "Rebate (Convenience Fee)",
+    "processingFeeRebate": "Rebate (Processing Fee)",
+    "ordersByLot": "Orders by Lot",
+    "lot": "Lot",
+    "total": "Total",
+    "qty": "Quantity",
+    "sold": "Sold",
+    "participation": "Participation",
+    "ordersBySector": "Orders by Sector",
+    "courtesies": "Courtesies",
+    "sector": "Sector",
+    "ordersByPaymentMethod": "Orders by Payment Method",
+    "paymentMethod": "Payment Method",
+    "ordersByPaymentMethodOrigin": "Orders by Payment Method by Origin",
+    "paymentMethodOrigin": "Payment Method / Origin",
+    "noData": "No data to display",
+    "edit": "Edit",
+    "delete": "Delete",
+    "expenseModal": {
+      "headerTitle": "Record expense",
+      "modalTitle": "Expense Information",
+      "expenseName": "Identification name",
+      "expenseQuantity": "Quantity",
+      "expenseValue": "Unit value",
+      "expenseAmount": "Amount",
+      "expenseDescription": "Description (optional)",
+      "expenseCancel": "Cancel",
+      "expenseRecord": "Record",
+      "expenseEdit": "Edit",
+      "placeholder": {
+        "expenseName": "Identify the entry",
+        "expenseQuantity": "Enter the quantity",
+        "expenseDescription": "Describe the expense for easier understanding."
+      },
+      "expenseSucceeded": "Expense successfully recorded!",
+      "expenseError": "An error occurred while recording expense.",
+      "expenseEdited": "Expense edited successfully!",
+      "expenseEditError": "An error occurred while editing expense.",
+      "name": {
+        "min": "Identification name must be at least 3 characters.",
+        "max": "Maximum characters reached.",
+        "required": "Identification name is required."
+      },
+      "quantity": {
+        "min": "The minimum quantity is 1.",
+        "required": "Quantity is required."
+      },
+      "value": {
+        "required": "Unit value is required."
+      }
+    },
+    "modal": {
+      "title": "Are you sure you want to delete this entry?",
+      "content": "This action is irreversible and will permanently remove the information associated with this record.",
+      "confirmButton": "Delete",
+      "cancelButton": "Cancel"
+    },
+    "expenseDeleted": "Expense deleted successfully!",
+    "expenseDeletedError": "Error deleting expense",
+    "byTicketType": "BY TICKET TYPE",
+    "percentByType": "% BY TYPE",
+    "participationLot": "% PER LOT AND TYPE",
+    "participationLotToolTip": "Percentage of sales that each lot and type of ticket represents in total sales.",
+    "participationByPayment": "% PER PAYMENT",
+    "participationByPaymentToolTip": "Percentage that each payment method represents in total sales.",
+    "quantityValue": "QUANTITY / VALUE",
+    "deductionsSessionsFilterWarning": "The values of the <strong>Deductions</strong> block are not affected by session filtering.",
+    "transfersSessionsFilterWarning": "The values of the <strong>Transfers</strong> block are not affected by session filtering."
+  },
+  "batchManagerDrawer": {
+    "title": {
+      "edit": "Edit batch and tickets",
+      "editButton": "Save changes",
+      "create": "Save changes",
+      "editTicket": "Create tickets"
+    },
+    "sessions": {
+      "title": "Choose the sessions",
+      "description": "Define which sessions the batch and tickets will be created for.",
+      "sessions": "Sessions"
+    },
+    "batches": {
+      "title": "Enter batch information",
+      "description": "Configure the options to create your ticket batch.",
+      "inputs": {
+        "name": "Batch name",
+        "quantityByBatch": "Quantity per session",
+        "batchClosure": "Closing date",
+        "minQuantity": "Minimum per purchase",
+        "maxQuantity": "Maximum per purchase",
+        "salesChannelsLabel": "Sales channels",
+        "salesChannelsPlaceholder": "Select the channels",
+        "hasDocLimit": "Limit quantity per customer (ID)",
+        "docLimitPlaceholder": "Enter the quantity"
+      }
+    },
+    "tickets": {
+      "title": "Create tickets",
+      "description": "You can edit the tickets per session in the individual session editing.",
+      "delete": "Delete ticket",
+      "add": "Add ticket",
+      "inputs": {
+        "nameLabel": "Ticket {{id}}",
+        "namePlaceholder": "Ticket name",
+        "amount": "Quantity per session",
+        "price": "Selling price"
+      }
+    },
+    "errors": {
+      "sessions": "Select at least one session",
+      "name": "Please enter the name.",
+      "nameMin": "Name must be at least 3 characters.",
+      "positive": "The value must be a positive number",
+      "salesChannels": "Select at least one option",
+      "docLimit": "Please enter the quantity.",
+      "greaterThanMinOrBatch": "The maximum quantity cannot be less than the minimum quantity or the batch quantity",
+      "typeError": "Numbers only",
+      "quantity": "Please enter the quantity.",
+      "ticketAmount": "The ticket quantity cannot be greater than the batch quantity",
+      "price": "Add the ticket price",
+      "lotName": "Enter a name for the lot",
+      "minQuantity": "Add at least one value for the minimum per purchase",
+      "minQuantityLot": "The minimum quantity cannot be less than the total sold"
+    },
+    "alerts": {
+      "successCreate": "Batch created successfully!",
+      "error": "Ops, something went wrong.",
+      "successEdit": "Batch edited successfully!"
+    }
+  },
+  "checkin": {
+    "emptyTable": {
+      "text": "As soon as the first sales are registered, the tickets will be listed",
+      "emptyFiltered": "No sales registered for the selected period."
+    }
+  },
+  "linkedSessionsDrawer": {
+    "title": "Linked Sessions",
+    "lot": "The lot",
+    "ticket": "The ticket",
+    "alert": "is linked to",
+    "alert2": "sessions"
+  }
+}

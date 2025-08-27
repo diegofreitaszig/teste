@@ -1,0 +1,33 @@
+#event-report .card .rdt_TableBody .rdt_TableRow .rdt_TableCell:first-child {
+  border-left: none !important;
+}
+#event-report .subtitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#event-report td a {
+  color: #0050c3;
+  text-decoration: underline;
+}
+.type-nav {
+  border-bottom: 3px solid #95aac9;
+  text-align: center;
+  cursor: pointer;
+}
+.type-nav:hover,
+.type-nav.active {
+  border-color: #0050c3;
+}
+.type-nav button {
+  border: 0;
+  padding-bottom: 0.5rem;
+  font-weight: normal !important;
+  background-color: transparent;
+  color: #95aac9;
+  align-items: center !important;
+}
+.type-nav:hover button,
+.type-nav.active button {
+  color: #0050c3;
+}

@@ -1,0 +1,58 @@
+{
+  "tag": {
+    "mainTitle": "Etiquetas",
+    "title": "Configurar etiqueta",
+    "description": "Personaliza la etiqueta que será pegada en la credencial de identificación de los participantes.",
+    "size": "Tamaño",
+    "width": "Ancho",
+    "height": "Altura",
+    "widthPlaceholder": "Ingresa el ancho",
+    "heightPlaceholder": "Ingresa la altura",
+    "chooseInfo": "Elige hasta 3 informaciones para mostrar",
+    "selectInfo": "Selecciona hasta tres informaciones",
+    "preview": "Vista previa",
+    "printTest": "Prueba de impresión",
+    "save": "Ahorrar",
+    "limitExceeded": "No es posible agregar más de tres opciones",
+    "showQrCode": "Código QR para validación de entrada",
+    "saveSuccess": "Configuraciones de la etiqueta guardadas correctamente!",
+    "saveError": "No se pudo guardar la configuración. Inténtalo de nuevo"
+  },
+  "header": {
+    "title": "Participantes",
+    "subtitle": "Listado detallado de los participantes ingresados en las compras realizadas.",
+    "exportList": "Exportar lista"
+  },
+  "loading": {
+    "title": "espera...",
+    "text": "estamos cargando la lista de participantes :)"
+  },
+  "subheader": {
+    "participantsList": "Lista de participantes",
+    "subscriptionForm": "Formulario de inscripción",
+    "tag": "Etiquetas"
+  },
+  "participantsTab": {
+    "qrCode": "Validación por QR Code",
+    "resetCheckins": "Reiniciar check-ins",
+    "searchByCodeOrName": "Busca por código o nombre",
+    "search": "Buscar",
+    "table": {
+      "code": "Cód. de entrada",
+      "name": "Nombre",
+      "ticketType": "Tipo de entrada",
+      "lot": "Lote",
+      "sector": "Sector",
+      "session": "Sesión",
+      "checkin": "Check-in",
+      "tag": "Etiqueta",
+      "checkinUnavailable": "Check-in no disponible",
+      "checkinAvailable": "Realizar check-in",
+      "resultsPerPage": "Resultados por página:",
+      "displayingItems": "Mostrando {{count}} de {{total}}",
+      "page": "Página {{page}} de {{total}}"
+    },
+    "checkinUnavailable": "Check-in no disponible",
+    "checkinAvailable": "Realizar check-in"
+  }
+}

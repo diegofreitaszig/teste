@@ -1,0 +1,104 @@
+.modal-background{
+    display: none;
+    position: fixed;
+    z-index: 10000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0,0.4);
+  }
+  .modal-background.show {
+    display:block;
+    }
+  .modal-center {
+    background-color: #fefefe;
+    margin: 5% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 600px;
+    animation: animatetop 1s;
+    height: auto;
+  }
+
+  .html2canvas-container {
+    width: 100%;
+}
+
+
+  .close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+  }
+
+  .close:hover,
+  .close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  #print_to_pdf.receipt-header {
+    background: rgb(2,0,36);
+    background: linear-gradient(90deg, rgba(2,0,36,1) 0%, rgba(9,9,121,1) 35%, rgba(0,212,255,1) 100%);
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #print_to_pdf.receipt-check {
+      color: #72bf45;
+      font-size: 28px;
+      display: flex;
+      justify-content: center;
+      padding-top: 10px;
+      align-items: center;
+      font-weight: bold;
+  }
+
+  #print_to_pdf.receipt-logo {
+      width: 40% !important;
+  }
+
+  #print_to_pdf.receipt-body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+
+
+  #print_to_pdf.receipt-text-1 {
+    font-size: 18px;
+    color: #2e2e2e
+  }
+
+  #print_to_pdf.receipt-text-2 {
+    font-size: 18px;
+    color: #3a89c5
+  }
+
+  #print_to_pdf.receipt-title-1 {
+    color: #999999;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#print_to_pdf.receipt-border {
+    padding-left: 5px;
+    padding-right: 5px;
+    padding-top: 10px;
+    border-bottom: 3px dashed #999999;
+}
+
+
+  /* Add Animation */
+@keyframes animatetop {
+    from {top: -300px; opacity: 0}
+    to {top: 0; opacity: 1}
+  }

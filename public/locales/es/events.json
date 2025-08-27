@@ -1,0 +1,405 @@
+{
+  "eventList": {
+    "title": "Eventos",
+    "subtitle": "Aquí encontrarás una lista de tus eventos recientes y podrás acceder a los paneles administrativos.",
+    "loadingTextPage": "estamos duplicando el evento...",
+    "headerBtnText": "Crear evento",
+    "navigationTabs": {
+      "allEvents": "Todos los eventos",
+      "ticketOnly": "Solo boleto",
+      "a&bOnly": "Solo A&B (Bar)"
+    },
+    "searchInputPlaceholder": "Buscar por nombre de evento",
+    "alerts": {
+      "removeHighlight": {
+        "title": "Quitar Destaque",
+        "subtitle": "¿Realmente deseas quitar este evento destacado del sitio?",
+        "successResponse": "Destacados eliminados del sitio.",
+        "errorResponse": "Error al intentar quitar los destaques."
+      },
+      "selectOperationModel": "Hemos notado que tu evento no está configurado para el módulo de barra (A&B). Para habilitar el panel de barra y acceder a la gestión de tu evento, elige a continuación el modelo operativo que deseas configurar.",
+      "inputOptions": {
+        "ticket": "Boleto",
+        "cashless-pos": "Pospago sin efectivo"
+      },
+      "selectOperationModelPlaceHolder": "Seleccione el modelo operativo",
+      "cancel": "déjalo para más tarde",
+      "register": "Registro completo",
+      "mustSelectOperationModel": "Debes seleccionar un modelo de operación",
+      "ticketPanelAlerts": {
+        "text": "Notamos que su evento no está configurado para el módulo de boletos. \n¿Quieres habilitar?"
+      },
+      "enable": "Permitir",
+      "createOrganization": "¡Crea una organización antes de crear un evento!",
+      "createOrganizationConfirm": "Crear organización"
+    },
+    "buttons": {
+      "exportGeneralReport": "Exportar informe general",
+      "advancedFilters": "Filtros avanzados"
+    },
+    "eventFiltersModal": {
+      "title": "Filtros",
+      "inputs": {
+        "initialDate": {
+          "label": "Fecha de inicio",
+          "placeholder": "Fecha inicial"
+        },
+        "endDate": {
+          "label": "Fecha de finalización",
+          "placeholder": "Fecha final"
+        },
+        "organizations": {
+          "label": "Seleccionar organización",
+          "placeholder": "Organización"
+        },
+        "status": {
+          "label": "Seleccionar estado",
+          "placeholder": "Seleccionar un estado de evento",
+          "options": {
+            "active": "Eventos activos",
+            "allEvents": "Todos los eventos",
+            "canceled": "Eventos cancelados",
+            "closed": "Eventos cerrados",
+            "offline": "Eventos fuera de línea",
+            "postponed": "Eventos pospuestos"
+          }
+        }
+      },
+      "buttons": {
+        "clearFiltersText": "Limpiar filtros",
+        "applyFiltersText": "Aplicar filtros"
+      }
+    },
+    "eventOptionsModal": {
+      "removeHighlight": "Quitar destacado",
+      "highlightSite": "Destacar en el sitio",
+      "changeStatus": "Cambiar estado",
+      "ticketPanel": "Panel de boletos",
+      "a&bPanel": "Panel de bar",
+      "producerInformations": "Información del productor",
+      "eventLink": "Enlace del evento",
+      "statusHistory": "Historial de estado",
+      "duplicateEvent": "Duplicar este evento"
+    },
+    "eventHighlightModal": {
+      "title": "Destacado",
+      "inputs": {
+        "initialDate": {
+          "label": "Fecha de inicio",
+          "placeholder": "Inicio de la promoción"
+        },
+        "endDate": {
+          "label": "Fecha de finalización",
+          "placeholder": "Fin de la promoción"
+        },
+        "positioning": {
+          "label": "Posicionamiento",
+          "options": {
+            "bannerOnly": "Solo banner",
+            "middleOfTheSiteOnly": "Solo medio del sitio",
+            "middleOfTheSiteAndBanner": "Banner y medio del sitio"
+          }
+        }
+      },
+      "alerts": {
+        "incompleteRegister": {
+          "title": "¡Registro incompleto!",
+          "subtitle": "¡Completa todos los datos antes de guardar!"
+        },
+        "highlightSuccess": "¡Evento destacado en el sitio con éxito!",
+        "highlightError": "Evento no destacado, verifica el formulario",
+        "pullInformationsError": "Error al extraer información destacada para este evento"
+      }
+    },
+    "eventStatusModal": {
+      "title": "Cambiar estado del evento",
+      "updateButtonText": "Actualizar",
+      "alerts": {
+        "success": "¡Estado del evento actualizado con éxito!",
+        "error": "Se produjo un error al actualizar el estado del evento. Inténtalo de nuevo."
+      }
+    },
+    "eventProducerInfoModal": {
+      "title": "Información del Productor",
+      "labels": {
+        "producerName": "Nombre del productor",
+        "contact": "Contacto"
+      },
+      "callOnWhattsapp": "Llamar en WhatsApp",
+      "producerQrCode": "Código QR del productor",
+      "noQRCodeMessage": "¡Todavía no se ha generado el código QR para este productor!",
+      "QRCodeButtonText": "Generar código QR",
+      "QRCodeLoadingText": "¡Espere! Generando código QR..."
+    },
+    "eventHistoryModal": {
+      "title": "Historial de estado",
+      "eventCreationText": "Creación del evento"
+    },
+    "copyLinkSuccess": "¡Enlace copiado con éxito!",
+    "liveEvent": "Evento presencial",
+    "onlineEvent": "Evento en línea",
+    "sold_one": "$t(Boleto , {{count}}) vendido",
+    "sold_other": "$t(Boletos , {{count}}) vendidos ",
+    "duplicateEventConfirmationText": "¿Está seguro de que desea duplicar el evento {{eventName}}?",
+    "duplicateEventConfirmationConfirmText": "Duplicar",
+    "duplicateEventConfirmationSubText": "Al duplicar el evento seleccionado, también se duplicarán todos sus atributos.",
+    "duplicateEventConfirmationCancelText": "Cancelar",
+    "duplicateEventSuccessTitle": "¡Evento duplicado!",
+    "duplicateEventSuccessText": "¡Se generó exitosamente una copia del evento!",
+    "duplicateEventErrorText": "Error al duplicar el evento.",
+    "duplicateEventErrorTextTryAgain": "No se puede duplicar el evento. \nInténtelo de nuevo o comuníquese con el soporte para obtener ayuda.",
+    "noEventRegistered": "No se registraron eventos.",
+    "processing": "Procesando...",
+    "update": "Actualizar"
+  },
+  "eventEdit": {
+    "tabs": {
+      "eventInformations": "Información del Evento",
+      "dateAndTime": "Fecha y hora",
+      "location": "Local",
+      "salesSettings": "Configuración de Ventas",
+      "collaborators": "Colaboradores",
+      "integrations": "Integraciones",
+      "partners": "Socios",
+      "taxes": "Impuestos"
+    },
+    "header": {
+      "title": "Configuración del Evento",
+      "subtitle": "Edite la información general de su evento."
+    },
+    "updatedEventSuccessText": "¡Evento actualizado con éxito!",
+    "salesSettings": {
+      "errors": {
+        "minimumTime": "El tiempo mínimo de pago debe ser de 5 minutos"
+      },
+      "taxesPolicies": {
+        "label": "Política de Impuestos",
+        "passOnText": "Traspasar",
+        "absorbText": "Absorber"
+      },
+      "visibility": {
+        "label": "Visibilidad",
+        "publicText": "Público",
+        "privateText": "Privado"
+      },
+      "ticketsGroupedBySectorsLabel": "Mostrar boletos agrupados por sectores:",
+      "enableDigitalCard": "Habilitar tarjeta digital",
+      "enableDigitalCardHelpText": "Permite que los participantes habiliten la tarjeta virtual Zig después de completar su compra para recargar crédito por adelantado y facilitar el consumo el día del evento.",
+      "showCheckoutAttendeeAutofill": "Habilite el llenado automático de la información de los participantes:",
+      "showCheckoutAttendeeAutofillHelpText": "Cuando está deshabilitada, la información del boleto no se completará automáticamente con la información del comprador. El comprador deberá cumplimentar todos los campos de participante.",
+      "maxTicketPerSaleLabel": {
+        "onlineAndApp": "Máximo de boletos por venta (Sitio / App)",
+        "pos": "Máximo de boletos por venta (POS):"
+      },
+      "saleLimitLabel": "Límite de tiempo de compra (en minutos)",
+      "cartRecoveryLimitLabel": "Límite para recuperación del carrito por el cliente (en minutos)",
+      "maximumInstallmentLabel": {
+        "onlineAndApp": "Cuota máxima (tarjeta de crédito) en Sitio / App",
+        "pos": "Cuota máxima (tarjeta de crédito) en POS"
+      },
+      "paymentPlanSelectLabel": "Seleccione el plan de pago",
+      "paymentsFormsLabel": {
+        "onlineAndApp": "Formas de pago en línea",
+        "pos": "Formas de pago (POS - Puntos de venta / Taquilla)"
+      },
+      "interestRateLabel": "Tasa de interés del parcelamiento (mensual) en POS",
+      "riskLevel": {
+        "label": "Nivel de riesgo del evento",
+        "options": {
+          "low": "Bajo",
+          "medium": "Medio",
+          "high": "Alto"
+        }
+      },
+      "eventCategory": {
+        "label": "Categoría del evento para prevención de fraudes",
+        "options": {
+          "show": "Espectáculo",
+          "theater": "Teatro",
+          "movies": "Películas",
+          "parties": "Fiestas",
+          "festivals": "Festivales",
+          "courses": "Cursos",
+          "sport": "Deporte",
+          "corporate": "Corporativo"
+        }
+      },
+      "maximumAttemptsLabel": "Máximo de intentos para pago con tarjeta de crédito:",
+      "forceAutentificationLabel": "Forzar autenticación 3DS para todas las compras:",
+      "allowPdfTicketLabel": "Habilitar el envío de PDF en el correo electrónico para compradores",
+      "allowPdfTicketDownloadLabel": "Habilitar descarga de PDF por el comprador",
+      "allowPdfCourtesyLabel": "Habilitar el envío de PDF en el correo electrónico de recepción de cortesías",
+      "activationPeriodLabel": "Período (en horas) para activar el 3DS antes de la fecha límite de ventas:",
+      "defaultPaymentPlan": "Plan de pago predeterminado",
+      "qrCodeLabel": "Código QR del boleto",
+      "dynamicQrCode": "Dinámico",
+      "qrCodeHelpText": "El QR dinámico aumenta la seguridad al actualizarse constantemente. Al deshabilitarlo, el código QR se vuelve estático, quedando más vulnerable a copias y transferencias.",
+      "staticQrCode": "Estático",
+      "eventHasSalesQrCode": "No es posible modificar porque ya se han realizado ventas para el evento.",
+      "bannerStaticQrCode": "Aunque facilita la operación en algunos contextos, esta opción también aumenta el riesgo de copias y transferencias no autorizadas.",
+      "bannerStaticQrCodeTitle": "Hay riesgos al utilizar el código QR estático",
+      "bannerDynamicQrCodeTitle": "Al activar el código QR dinámico, las opciones de descargar y reenviar boletos en PDF se desactivarán del panel y para los participantes",
+      "backofficeOptions": "Opciones de backoffice",
+      "moreOptions": "Más opciones",
+      "staticQrRequiredForPdf": "El envío de PDF solo se puede habilitar si se selecciona la opción \"Código QR\".",
+      "staticQrCodeWarningTitle": "Atención: el cambio a la QR estática puede ser irreversible",
+      "staticQrCodeWarningDescription1": "Después de cambiar el código QR estático, si se realiza alguna venta, ya no será posible cambiar esta configuración.",
+      "staticQrCodeWarningDescription2": "¿Está seguro de que desea cambiar el <strong>código QR dinámico a estático?</strong>",
+      "dynamicToStaticWarningTitle": "Al ahorrar, no será posible revertir esta acción",
+      "dynamicToStaticWarningDescription1": "Ya hay ventas registradas para este evento y, por lo tanto, no será posible revertir esta acción después de la confirmación.",
+      "dynamicToStaticWarningDescription2": "¿Estás seguro de que quieres seguir este cambio?"
+    }
+  },
+  "createEvent": {
+    "all": "Todos",
+    "startDatePlaceholder": "Fecha de inicio",
+    "startDateLabel": "Inicio del evento",
+    "startTimePlaceholder": "Hora de inicio",
+    "startTimeLabel": "Hora de inicio del evento",
+    "endDateLabel": "Fin del evento",
+    "endDatePlaceholder": "Fecha de finalización",
+    "endTimeLabel": "Hora de finalización del evento",
+    "endTimePlaceholder": "Hora de finalización",
+    "salesLimitLabel": "fin de ventas",
+    "salesLimitPlaceholder": "fecha de cierre",
+    "salesLimitHourLabel": "hora de cierre",
+    "salesLimitHourPlaceholder": "Hora de cierre",
+    "step4": {
+      "datePickerPlaceholder": "Datos de caducidad"
+    },
+    "expirationDate": "Fecha de expiración",
+    "timezone": "Zona horaria",
+    "select": "Seleccionar",
+    "basicData": "1. Datos Básicos",
+    "basicDataDescription": "Ingrese los datos básicos para crear su evento. En esta pantalla, registrará información como nombre, categoría y ubicación. También puede agregar imágenes de banner y miniatura para su evento, así como asociar una o más fechas para la realización y definir el lugar. <a href='/evento-help' target='_blank'>Aprenda más sobre cómo crear un evento desde cero.</a>",
+    "basicInformation": "Información Básica",
+    "basicInformationDescription": "Sea creativo al elegir el nombre de su evento y explique a los participantes por qué no pueden perderse esta experiencia única. Agregue detalles que enfaticen lo que hace que su evento sea excepcional.",
+    "eventName": "Nombre del Evento",
+    "salesPage": "Ruta a la página de ventas",
+    "eventSlug": "Slug del evento (ruta)",
+    "vinculatedOrg": "Organización Vinculada",
+    "ageGroup": "Grupo de Edad",
+    "coin": "Moneda",
+    "eventDetails": "Detalles del Evento (Opcional)",
+    "eventDetailsDescription": "Esta es la descripción de su evento. Detalle de qué se trata el evento y proporcione la mayor cantidad de información útil posible a su participante. Este campo también afecta la posición en los buscadores.",
+    "categorization": "Categorización",
+    "categorizationDescription": "Ayude a los participantes a encontrar su evento de manera fácil y rápida: categóricelo con claridad.",
+    "eventImages": "Imágenes del Evento (Opcional)",
+    "eventImagesDescription": "Enriquece tu evento con fotos impactantes y conquista la atención inmediata de los participantes.",
+    "eventImagesDescriptionWL": "¡No subestimes el poder de una imagen! Enriquece tu evento con fotos impactantes y captura la atención inmediata de los participantes.",
+    "bannerDescriptionWL": "Haz clic o arrastra la imagen. El tamaño recomendado es 800 x 350.",
+    "thumbDescription": "Haz clic o arrastra la imagen. El tamaño recomendado es 300 x 230.",
+    "seeHowToCreateImages": "Mira cómo crear imágenes para tu evento",
+    "bannerDescription": "Haz clic o arrastra la imagen. La dimensión recomendada es de 1080 x 1350px",
+    "coverTitle": "Portada 4:5",
+    "tagsDescription": "Escriba la etiqueta y presione enter para agregar.",
+    "eventLocation": "Ubicación del Evento",
+    "eventLocationDescription": "Orientación para todos los participantes, ya estén presentes físicamente o en línea. Asegúrese de que su evento sea fácil de localizar y accesible para todos.",
+    "eventModalityDescription": "¿Qué tipo de evento va a crear?",
+    "eventModalityDescription2": "Tipo de evento",
+    "inPerson": "Presencial",
+    "transmissionLink": "Enlace de Transmisión",
+    "fantasyAddressName": "Nombre Fantasía (opcional)",
+    "fantasyAddressNameExample": "Ej.: Casa A",
+    "zipCode": "Código Postal",
+    "searchingZipCode": "Buscando Código Postal...",
+    "dontKnowMyZipCode": "No sé el Código Postal",
+    "address": "Calle / avenida",
+    "number": "Número",
+    "neighborhood": "Barrio",
+    "city": "Ciudad",
+    "state": "Estado",
+    "complement": "Complemento (opcional)",
+    "dateAndTime": "Fecha y Hora",
+    "dateAndTimeDescription": "Cree sus sesiones de eventos agregando los horarios cada día. \nTambién configure los tipos de boletos disponibles para cada sesión.",
+    "startDate": "Fecha de Inicio",
+    "privateBoxDescription": "Marque la casilla 'Privado' para restringir el acceso al evento solo a aquellos que tienen el enlace.",
+    "clientSupport": "Contacto de Soporte al Cliente",
+    "clientSupportDescription": "Este contacto es para aquellos que compraron el boleto y necesitan soporte con respecto al evento.",
+    "contactType": "Tipo de Contacto",
+    "contact": "Contacto",
+    "telephoneNumber": "Número de Teléfono",
+    "partners": "Agregar Socios (Opcional)",
+    "partnersDescription": "Destacar a sus colaboradores en el evento. Incluya imágenes e información de los socios para fortalecer alianzas y reconocimiento.",
+    "addPartners": "Haga clic para agregar socios",
+    "termsOfUse": {
+      "part1": "Declaro que he leído y acepto los ",
+      "part2": "términos de uso ",
+      "part3": "y reglas de la plataforma."
+    },
+    "acceptedFormats": "Formatos aceptados: ",
+    "acceptedFormats2": "JPG, PNG y WebP",
+    "maximumSize": "Tamaño máximo: ",
+    "maximumSize2": "hasta 700KB",
+    "salesEventDate": "Cierre de ventas",
+    "salesEventDateDescription": "Introduce en estos campos la hora a la que finalizarán las ventas en el sitio web y en la aplicación. \nEsta configuración no afecta las ventas de taquilla (POS).",
+    "dateAndTimeEditDescription": "Registre la fecha y hora de inicio y finalización, y la zona horaria del evento.",
+    "organization": "Organización",
+    "selectCategory": "Categoría",
+    "selectCategories": "Categorías",
+    "selectSubCategories": "Subcategorías",
+    "hasSessionsDescription": "Vender boletos para días y sesiones",
+    "publish": "Publicar",
+    "continueBtn": "Proceder",
+    "dateAndTimeSubTitle": "Realización de eventos",
+    "endSalesDate": "Término para cerrar las ventas",
+    "endSalesDatePlaceholder": "Escriba o seleccione",
+    "endSalesDateSessionsDescription": "Minutos después del inicio de las sesiones",
+    "endSalesDateDescription": "Minutos después del inicio del evento",
+    "sessionEndPlaceholder": "DD/MM/AAAA",
+    "addSessions": "Sesiones del evento",
+    "addSessionsDescription": "Crea las sesiones de tu evento agregando los horarios en cada día. Configura también los tipos de boletos disponibles para cada sesión.",
+    "daysSessions": {
+      "sessionCard": {
+        "addSession": "Agregar sesión",
+        "tickets_one": "{{count}} tipo de boleto",
+        "tickets_other": "{{count}} tipos de boleto",
+        "lots_one": "{{count}} lote",
+        "lots_other": "{{count}} lotes"
+      },
+      "drawer": {
+        "sectorAvailable_one": "Capacidad de {{count}} boleto",
+        "sectorAvailable_other": "Capacidad de {{count}} boletos",
+        "addSession": "Agregar sesión",
+        "editSession": "Editar sesión",
+        "configureSession": "Configure la sesión de",
+        "sessionTime": "Horario de la sesión",
+        "sessionReplicateError": "No es posible replicar la sesión en todos los días porque el horario definido está fuera del período de realización del evento.",
+        "sessionReplicateErrorDescription": "Ajuste el horario del evento o desactive la opción de replicar para guardar.",
+        "tickets": "Boletos de la sesión",
+        "ticketsForSale": "boletos para venta",
+        "selectAll": "Seleccionar todo",
+        "replicateSession": "Replicar esta sesión en todos los días",
+        "deleteSession": "Eliminar sesión",
+        "deleteSessionDescription": "¿Está seguro de que desea eliminar esta sesión? Esta acción no se puede deshacer.",
+        "cancel": "Cancelar",
+        "delete": "Eliminar",
+        "save": "Guardar",
+        "startTime": "Hora de inicio",
+        "endTime": "Hora de finalización",
+        "endDate": "Fecha de finalización",
+        "sessionEndPlaceholder": "DD/MM/AAAA",
+        "unsavedChanges": "Cambios no guardados",
+        "unsavedChangesDescription": "¿Desea salir sin guardar los cambios realizados en la sesión?",
+        "continueWithoutSaving": "Continuar sin guardar"
+      }
+    },
+    "thumb": "Miniatura"
+  },
+  "editEvent": {
+    "startDate": "Fecha y hora de inicio",
+    "endDate": "Fecha y hora de finalización",
+    "limitDate": "Fecha y hora límite para las ventas.",
+    "limitDatePlaceholder": "Fecha y hora límite",
+    "removeDaysWithSessions": "Has eliminado días del período que ya tenían entradas configuradas. Al continuar, las sesiones creadas para los días que salieron serán eliminadas. ¿Quieres continuar?"
+  },
+  "ticketEventTransform": {
+    "sailsLimit": "Fecha y hora límite para las ventas.",
+    "sailsLimitError": "El plazo es obligatorio"
+  },
+  "dataInsights": {
+    "title": "Información de Datos",
+    "subtitle": "Aquí encontrarás información detallada sobre el rendimiento de tu evento."
+  },
+  "acquirer": "Adquiridor"
+}

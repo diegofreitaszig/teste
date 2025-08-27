@@ -1,0 +1,259 @@
+{
+  "warningBox": {
+    "textPart1": "Após o encerramento do seu evento, os saques via plataforma não ficam mais disponíveis. O saldo restante do evento será repassado para a conta de contrato após a realização do fechamento operacional e dedução dos custos. Para qualquer alteração, entre em contato com",
+    "textPart2": "nosso suporte",
+    "textPart3": "ou equipe comercial."
+  },
+  "creationError": {
+    "internalTitle": "Ocorreu um erro inesperado.",
+    "internalText": "Recarregue a página ou entre em contato com nosso suporte se o problema persistir.",
+    "validationTitle": "Valor acima do disponível para transferência",
+    "validationText": "Não foi possível concluir sua solicitação porque o valor solicitado ultrapassa o disponível."
+  },
+  "tooltip": {
+    "text": "Após o encerramento do evento, não é possível solicitar uma transferência. O saldo restante será repassado para a conta de contrato."
+  },
+  "swal": {
+    "create": {
+      "success": {
+        "title": "Sua transferência foi solicitada",
+        "titleApproved": "Sua solicitação de transferência está sendo analisada",
+        "subtitleAdmin": "estará disponível em até 3 dias úteis na {{transferKey}} informada.",
+        "subtitle": "Acompanhe nessa tela o status do seu pedido. Se aprovado, o valor de {{transferValue}} estará disponível em até 2 dias úteis na {{transferKey}} informada.",
+        "subtitleProducer": "Após ser aprovada, o valor de {{transferValue}} estará disponível em até 2 dias úteis na {{transferKey}} informada.",
+        "pixKey": "chave PIX",
+        "bankAccount": "conta bancária"
+      }
+    },
+    "edit": {
+      "title": "Comprovante alterado com sucesso!",
+      "error": "Erro ao editar comprovante, tente novamente"
+    },
+    "refuse": {
+      "success": "Transferência recusada com sucesso",
+      "error": "Erro ao recusar a transferência, tente novamente"
+    },
+    "approve": {
+      "success": "Transferência aprovada com sucesso",
+      "error": "Erro ao aprovar a transferência, tente novamente"
+    }
+  },
+  "validation": {
+    "category": "A categoria da transferência deve ser informada.",
+    "receipt": "O comprovante deve ser inserido.",
+    "destiny": "O destino da conta é obrigatório.",
+    "refuse_reason": "O motivo da recusa deve ser informado.",
+    "last_updated_status": "A data deve ser informada.",
+    "origin": "A origem da transferência deve ser informada.",
+    "finality": "A finalidade da transferência deve ser informada.",
+    "minAmount": "O valor deve ser maior que 0.",
+    "maxAmount": "Não é possível solicitar um valor maior que o saldo do evento.",
+    "requiredAmount": "O valor deve ser informado.",
+    "document": "O documento deve ser informado.",
+    "justificationDocumentLink": "É obrigatório o envio de um documento para solicitar a transferência.",
+    "documentTest": "Informe um documento válido.",
+    "email": "O e-mail deve ser informado.",
+    "emailTest": "Deve ser informado um e-mail válido.",
+    "phone": "O telefone deve ser informado.",
+    "phoneTest": "Deve ser informado um telefone válido.",
+    "pixKey": "A chave deve ser informada.",
+    "acountDigit": "O dígito deve ser informado.",
+    "acount": "O conta bancária deve ser informada.",
+    "agency": "A agência deve ser informada.",
+    "bank": "O banco deve ser informado.",
+    "observation": "A observação deve ter no máximo 1024 caracteres.",
+    "name": "O destinatário deve ser informado.",
+    "method": "A forma de transferência deve ser informada.",
+    "pixType": "O tipo de chave deve ser informado.",
+    "bankType": "O tipo da conta deve ser informado."
+  },
+  "header": {
+    "title": "Transferências",
+    "subtitle": "Aqui você vê as transferências realizadas e pode solicitar um repasse.",
+    "buttonText1": "Realizar transferência",
+    "buttonText2": "Solicitar transferência"
+  },
+  "cards": {
+    "allValueSold": "Total líquido",
+    "blocked": "Valor retido",
+    "blockedSubtitle": "Valor retido, liberado para saque após a finalização do evento",
+    "avaliableToTransfer": "Disponível para transferir",
+    "transfers": "Transferências",
+    "allValueTooltip": "Valor líquido recebido via plataforma já com deduções aplicadas (confira em detalhes na página Borderô). Não considera valores recebidos em dinheiro.",
+    "blockedTooltip": "Retenção de {{blockedValue}}% do total líquido, liberado após a finalização do evento.",
+    "availableTooltip": "É calculado a partir do total líquido menos o valor retido e o valor de transferências. O prazo para pagamento de transferências é de até dois dias úteis.",
+    "transfersTooltip": "Soma das transferências com status solicitadas ou em análise, aprovadas e pagas.",
+    "discounted": "Já descontado",
+    "costs": "de custos",
+    "netValueSubtitle": "{{totalSales}} pagamentos via plataforma - {{totalCosts}} custos",
+    "valuesAt": "Todas as solicitações de transferência passam por análise interna",
+    "preApproved": "são pré-aprovados.",
+    "heigherThanValue": "Acima desse valor passa por análise.",
+    "pendingTransfers": "solicitadas ou em análise",
+    "approved": "aprovadas",
+    "paidTransfers": "pagas",
+    "negativeAvailableSubtitle": "Você ultrapassou o valor disponivel em {{availableAmount}}",
+    "zeroAvailableSubtitle": "Não há valores disponíveis para solicitação de transferências.",
+    "eventBalance": "Saldo do evento",
+    "transfersInAnalysis": "Transferências em análise",
+    "transfersPaid": "Transferências realizadas",
+    "waitingPayment": "aprovadas",
+    "availableToTransferTooltip": "É calculado a partir do total líquido menos o valor retido e o valor de transferências já realizadas, solicitadas ou em análise."
+  },
+  "inputs": {
+    "searchPlaceholder": "Busque pelo beneficiário",
+    "searchPlaceholder2": "ou pelo evento",
+    "selectPlaceholder": "Filtrar por status",
+    "selectPlaceholder2": "Filtrar por destino",
+    "exportPlaceholder": "Exportar lista"
+  },
+  "table": {
+    "eventColumn": "EVENTO",
+    "userColumn": "BENEFICIÁRIO",
+    "orgColumn": "ORGANIZAÇÃO",
+    "orderColumn": "PEDIDO FEITO POR:",
+    "dateColumn": "DATA",
+    "valueColumn": "VALOR",
+    "destinyColumn": "DESTINO",
+    "statusColumn": "STATUS",
+    "detailsColumn": "DETALHES",
+    "notInformed": "Não informado"
+  },
+  "pagination": {
+    "resultsByPage": "Resultados por Página:",
+    "exhibit": "Exibindo",
+    "page": "Página",
+    "of": "de"
+  },
+  "badges": {
+    "requested": "Solicitado",
+    "review": "Em análise",
+    "approved": "Aprovado",
+    "paid": "Pago",
+    "canceled": "Cancelado",
+    "denied": "Recusado"
+  },
+  "detailsModal": {
+    "title": "DETALHES DA TRANSFERÊNCIA",
+    "requestedBy": "Pedido feito por:",
+    "requestedAt": "Data e hora da solicitação:",
+    "event": "Evento:",
+    "beneficiary": "Recebedor:",
+    "PIXKey": "Chave PIX:",
+    "bank": "Banco:",
+    "agency": "Agência:",
+    "account": "Conta",
+    "finality": "Finalidade:",
+    "observation": "Observação:",
+    "destination": "Destino:",
+    "paidAt": "Realizada em:",
+    "refuseReason": "Motivo da recusa:",
+    "organization": "Organização responsável:",
+    "trustLevel": "Nível de confiança:",
+    "companyDoc": "CNPJ:",
+    "responsible": "Responsável:",
+    "userDoc": "CPF:",
+    "downloadReceipt": "baixar comprovante"
+  },
+  "form": {
+    "category": "Categoria",
+    "selectCategory": "Selecione a categoria da transferência",
+    "origin": "Origem",
+    "selectOrigin": "Selecione a origem da transferência",
+    "finality": "Finalidade",
+    "selectFinality": "Selecione a finalidade da transferência",
+    "destination": "Destino",
+    "selectDestination": "Selecione o destino da transferência",
+    "receipt": "Comprovante da transação",
+    "refuse_reason": "Motivo da recusa",
+    "aprovalDate": "Data de aprovação",
+    "refuseDate": "Data de recusa",
+    "refuse_placeholder": "Descreva o motivo da recusa",
+    "fileUpload": {
+      "title": "Comprovante",
+      "fileTitle": "Ver comprovante",
+      "description": "Você pode inserir imagens ou arquivos PDF.",
+      "label": "procurar arquivo...",
+      "buttonTitle": "buscar",
+      "editButton": "editar comprovante"
+    },
+    "approveButton": "aprovar transferência",
+    "refuseButton": "recusar transferência",
+    "sendingTransfer": "enviando...",
+    "editTransfer": "editar transferência",
+    "warning": "<strong>Atenção!</strong> Você está transferindo através dos recursos do evento.",
+    "adminWarning": "<strong>Atenção!</strong> Você está transferindo através dos recursos <strong>da conta gestora</strong>.",
+    "available": "Disponível para transferir",
+    "justificationFile": {
+      "name": "Anexar documento (JPEG, PNG ou PDF)",
+      "error": "Erro ao adicionar arquivo",
+      "callToAction": "Adicione aqui"
+    },
+    "label": {
+      "pixName": "Destinatário",
+      "bankName": "Nome completo",
+      "document": "Documento do destinatário",
+      "value": "Valor",
+      "justificationFile": "Para solicitar um valor acima do disponível para transferir, anexe alguma evidência da finalidade do pagamento (contrato ou documento) para análise.",
+      "observation": "Observação",
+      "PIXKey": "Chave PIX",
+      "bank": "Banco",
+      "digit": "Dígito",
+      "account": "Conta",
+      "agency": "Agência",
+      "typeAccount": "Tipo da Conta",
+      "checking": "Corrente",
+      "savings": "Poupança",
+      "bankError": "É necessário selecionar um banco.",
+      "typeKey": "Tipo da Chave"
+    },
+    "placeholder": {
+      "pixName": "Nome completo ou descrição",
+      "bankName": "Nome completo",
+      "value": "Valor da transferência",
+      "document": "Insira um CPF ou CNPJ",
+      "observation": "Observação da transferência",
+      "PIXKey": "Chave PIX",
+      "bank": "Banco",
+      "account": "Sem dígito",
+      "typeAccount": "Selecione o tipo da conta",
+      "pixKeyPlaceholder": {
+        "phone": "Telefone com DDD",
+        "email": "email@provedor.com.br",
+        "key": "Insira a chave aleatória",
+        "document": "Insira um CPF ou CNPJ"
+      },
+      "typeKey": "Selecione o tipo da chave"
+    },
+    "options": {
+      "pixKeys": {
+        "document": "CPF ou CNPJ",
+        "email": "E-mail",
+        "phone": "Celular",
+        "key": "Chave aleatória"
+      },
+      "category": {
+        "advance": "Adiantamento",
+        "transfer": "Transferência"
+      }
+    }
+  },
+  "refusedTransfer": "Essa transferência foi reprovada",
+  "createdTransfer": "Transferência realizada com sucesso",
+  "pendingTransfer": "Essa transferência está aguardando aprovação",
+  "justificationFileError": "O tamanho máximo do arquivo não deve ultrapassar 1MB.",
+  "orgInfo": {
+    "loading": "Carregando informações da organização",
+    "organization": "Organização responsável",
+    "trustLevel": "Nível de confiança",
+    "companyDoc": "CNPJ",
+    "responsible": "Responsável",
+    "userDoc": "CPF"
+  },
+  "terms": {
+    "textPart1": "Ao prosseguir com essa solicitação de transferência, eu declaro concordar com os",
+    "textPart2": "termos de uso da plataforma.",
+    "textPart3": "Essa transferência, bem como o destino dado a ela, conforme descrito nos termos de uso, é de inteira responsabilidade do solicitante, assim como o recolhimento de tributos relacionados à receita de vendas do site e responsabilidade com as leis anti corrupção."
+  },
+  "sending": "Enviando"
+}

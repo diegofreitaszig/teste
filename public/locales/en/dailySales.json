@@ -1,0 +1,8 @@
+{
+  "header": {
+    "title": "Sales per day"
+  },
+  "cardsTitles": {
+    "ticketsSold": "$t(global.tickets) sold"
+  }
+}

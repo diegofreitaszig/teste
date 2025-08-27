@@ -1,0 +1,44 @@
+.control-painel {
+    background-color: #4F6C7C;
+    width: 100%;
+    height: auto;
+    /* min-height: 100px; */
+    color: #fff !important
+}
+
+.control-painel label {
+    color: #fff !important;
+    display: flex;
+}
+
+.form-check {
+    display: flex;
+    justify-content: space-between;
+}
+
+.selector {
+    text-align: center;
+    align-content: center;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.selector label {
+    color: #fff !important;
+    margin-bottom: 0 !important;
+}
+
+.filters {
+    background-color: #4F6C7C;
+    width: 100%;
+    height: auto;
+    color: #fff
+}
+
+.line-top{
+    border-top: 1px solid #fff;
+    align-content: center;
+}

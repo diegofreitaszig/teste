@@ -1,0 +1,36 @@
+#login-content label {
+  font-weight: bold;
+  color: #4f6c7c;
+  font-size: 12px;
+  margin-bottom: -2px;
+  margin-top: 10px;
+}
+
+#login-content .disabled-contained-grey {
+  background-color: #d3d2d9 !important;
+  color: black;
+}
+
+#login-content button #button-submit-login {
+  background-color: #0050c3;
+  border: none;
+  color: white;
+}
+
+#login-content:active button #button-submit-login {
+  background-color: #00145f;
+}
+
+.content-header {
+  display: flex;
+  justify-content: center;
+  height: 8rem;
+  align-items: center;
+  margin: 0px -50px;
+}
+
+@media (max-width: 768px) {
+  .content-header {
+    margin: 0px;
+  }
+}

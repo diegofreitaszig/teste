@@ -1,0 +1,152 @@
+.table-container {
+  margin: 16px 28px;
+  overflow: hidden;
+
+  @media screen and (max-width: 768px) {
+    margin: 16px 0 80px 0;
+  }
+}
+
+.new-table {
+  width: calc(100% - 2px);
+  margin: 1px;
+  border-collapse: collapse;
+  table-layout: fixed;
+  font-family: "Lato", sans-serif;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 0 0 1px #d3d2d9;
+  background-color: #ffffff;
+
+  thead {
+    border-bottom: 1px solid #d3d2d9;
+  }
+
+  @media screen and (max-width: 768px) {
+    margin: 1px 28px;
+  }
+}
+
+.new-table-body {
+  .new-table-row:last-child {
+    border-bottom: none;
+  }
+}
+
+.new-table-column {
+  padding: 16px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  text-transform: uppercase;
+  color: #171719;
+}
+
+.new-table-row {
+  cursor: pointer;
+  border-bottom: 1px solid #e6e5e9;
+
+  &:hover {
+    background-color: #f7f7f8;
+  }
+}
+
+.new-table-data {
+  padding: 16px;
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+  color: #171719;
+  vertical-align: middle;
+}
+
+.new-table-header {
+  padding: 16px;
+  text-align: left;
+  font-weight: bold;
+  border-bottom: 1px solid #e6e5e9;
+}
+
+.text-align-left {
+  text-align: left;
+}
+
+.text-align-center {
+  text-align: center;
+}
+
+.text-align-right {
+  text-align: right;
+}
+
+.sort-arrow {
+  border: none;
+  background: transparent;
+  margin-top: -2px;
+  margin-left: 4px;
+}
+
+.arrow-down {
+  rotate: 180deg;
+}
+
+.rowAction {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0;
+  height: 100%;
+}
+
+.actions-column {
+  padding: 0 !important;
+}
+
+.actions-column .new-table-data {
+  padding: 0 !important;
+}
+
+.table-with-overflow {
+  overflow: visible;
+  z-index: 0;
+
+  table {
+    overflow: visible;
+    position: relative;
+    z-index: 0;
+    width: 100%;
+  }
+
+  td {
+    overflow: visible;
+  }
+
+  @media screen and (max-width: 768px) {
+    overflow: auto;
+    width: 100%;
+
+    table {
+      overflow: auto;
+      width: 100%;
+      min-width: 800px;
+    }
+  }
+}
+
+.empty-new-table {
+  thead {
+    border-bottom: none !important;
+
+    th:first-child {
+      border-radius: 8px 0 0 8px !important;
+    }
+
+    th:last-child {
+      border-radius: 0 8px 8px 0 !important;
+    }
+  }
+}

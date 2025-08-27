@@ -1,0 +1,21 @@
+.type-button {
+  border-bottom: 3px solid #e1edff;
+  padding: 0 0.5rem;
+  cursor: pointer;
+  color: #4f6c91;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.type-button:hover {
+  border-color: #66b0ff;
+  color: #0050c3;
+  opacity: 0.9;
+  transition: opacity 250ms ease-in;
+}
+
+.type-button.active {
+  border-color: #0050c3;
+  color: #0050c3;
+  transition: border-color 350ms ease-in;
+}

@@ -1,0 +1,16 @@
+#venda-detalhe{
+    font-size: 14px;
+    color: #4f6c7c;
+    background-color: rgba(0, 0, 0 ,0.75);
+    z-index: 200000;
+}
+.client-data{
+    width: 100%;
+}
+.client-data span{
+    display: block;
+}
+
+.card-name:first-letter {
+    text-transform:capitalize;
+}

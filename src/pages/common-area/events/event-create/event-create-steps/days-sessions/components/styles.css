@@ -1,0 +1,42 @@
+.sessions-container .title {
+  color: var(--text-heading, #171719);
+  /* base/label/sm */
+  font-family: Lato;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%; /* 21px */
+  border-radius: 8px;
+}
+.sessions-container .card-container {
+  width: 342px;
+  height: 82px;
+  border-radius: 8px;
+  border: 1px solid #1c1353;
+}
+
+.sessions-container .card-container .time-span {
+  color: var(--text-paragraph-lower-con, #525059);
+  /* base/label/sm */
+  font-family: Lato;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%; /* 21px */
+}
+.sessions-container .card-container .ticket-amount {
+  color: var(--text-paragraph-lower-con, #525059);
+  /* base/paragraph/sm */
+  font-family: Lato;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 21px */
+}
+
+.sessions-container .card-container .blue-line {
+  height: 100%;
+  width: 2px;
+  background-color: #0050c3;
+  margin-right: 1rem;
+}

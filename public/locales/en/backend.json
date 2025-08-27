@@ -1,0 +1,11 @@
+{
+  "onlineSales": "online sales",
+  "online": "online",
+  "posSales": "pos sales",
+  "boxOfficePos": "box office pos",
+  "producerPos": "producer pos",
+  "promoter": "promoter",
+  "ERR_SAME_CODE": "This event already has a {{param}} with this code.",
+  "ERR_SAME_USER": "This {{param}} is already registered for this event.",
+  "SESSION_HAS_ORDERS": "This session has orders. It cannot be deleted."
+}

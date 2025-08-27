@@ -1,0 +1,82 @@
+[
+	{
+		"value": 1,
+		"label": "Ponto de Venda"
+	},
+	{
+		"value": 2,
+		"label": "Ponto de Venda 2"
+	},
+	{
+		"value": 3,
+		"label": "Ponto de Venda 3"
+	},
+	{
+		"value": 4,
+		"label": "Bilheteria"
+	},
+	{
+		"value": 5,
+		"label": "Bilheteria 2"
+	},
+	{
+		"value": 6,
+		"label": "Bilheteria 3"
+	},
+	{
+		"value": 7,
+		"label": "Loja"
+	},
+	{
+		"value": 8,
+		"label": "Loja 2"
+	},
+	{
+		"value": 9,
+		"label": "Loja 3"
+	},
+	{
+		"value": 10,
+		"label": "Online"
+	},
+	{
+		"value": 11,
+		"label": "Venda"
+	},
+	{
+		"value": 12,
+		"label": "Venda 2"
+	},
+	{
+		"value": 13,
+		"label": "Venda 3"
+	},
+	{
+		"value": 14,
+		"label": "Shopping"
+	},
+	{
+		"value": 15,
+		"label": "Shopping 2"
+	},
+	{
+		"value": 16,
+		"label": "Shopping 3"
+	},
+	{
+		"value": 17,
+		"label": "Site"
+	},
+	{
+		"value": 18,
+		"label": "Site 2"
+	},
+	{
+		"value": 19,
+		"label": "Site 3"
+	},
+	{
+		"value": 20,
+		"label": "Online"
+	}
+]

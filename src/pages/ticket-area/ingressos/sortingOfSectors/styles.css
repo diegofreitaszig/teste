@@ -1,0 +1,29 @@
+.sectors {
+  list-style-type: none;
+}
+.card-sector {
+  height: 60px;
+  padding-left: 1rem;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 0.75rem 1.5rem rgba(18, 38, 63, 0.03);
+  border-left: 4px solid #95aac9;
+  color: #95aac9;
+}
+.card-sector:hover {
+  border-left: 4px solid #2c7be5;
+  color: #2c7be5;
+  transition: 0.2s;
+  margin-bottom: 1.5rem;
+  box-shadow: 4px 2px 5px 0px rgba(18, 38, 63, 0.3);
+}
+.card-sector.dragging {
+  border-left: 4px solid #2c7be5;
+  color: #2c7be5;
+  box-shadow: 4px 2px 5px 0px rgba(18, 38, 63, 0.3);
+}
+.card-sector-name {
+  color: #2075f4;
+  font-size: 18px;
+}

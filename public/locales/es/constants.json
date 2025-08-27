@@ -1,0 +1,47 @@
+{
+  "paymentMethods": {
+    "paymentBillet": "Boleto",
+    "paymentCard": "Tarjeta de crédito",
+    "cash": "Efectivo",
+    "pix": "PIX",
+    "picpay": "PicPay",
+    "debit": "Tarjeta de débito"
+  },
+  "orderStatusNames": {
+    "partiallyRefunded": "Parcialmente Reembolsado",
+    "canceled": "Cancelado",
+    "chargedBack": "Contracargo",
+    "dispute": "Disputa",
+    "discarded": "Desechado",
+    "internalError": "Error Interno",
+    "refunded": "Reembolsado",
+    "expired": "Caducada",
+    "failed": "Fallida",
+    "finished": "Finalizada",
+    "fraud": "Fraude",
+    "pending": "Pendiente",
+    "refundProcessing": "Procesando Reembolso",
+    "waitingRefundSystem": "Esperando sistema de reembolso",
+    "held": "Retenida",
+    "reversed": "Revertida",
+    "fraudSuspect": "Sospecha de Fraude",
+    "analysis": "En Análisis",
+    "new": "Nueva",
+    "authorized": "Autorizada",
+    "pendingRetry": "Pendiente (Reintento)"
+  },
+  "antifraudStatus": {
+    "approved": "Aprobado",
+    "pending": "En Revisión",
+    "declined": "Rechazado",
+    "not_authorized": "No Autorizado",
+    "canceled": "Cancelado",
+    "fraud": "Fraude Confirmado",
+    "not_analyzed": "No Analizado"
+  },
+  "antifraudRecommendation": {
+    "approve": "Aprobar",
+    "review": "Revisar",
+    "decline": "Rechazar"
+  }
+}

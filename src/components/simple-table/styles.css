@@ -1,0 +1,135 @@
+.simpletablecontainer {
+  margin: 0 !important;
+}
+
+.simpletable {
+  background-color: none;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 0 !important;
+}
+
+.simpletable.table thead {
+  background-color: #f9fbfd !important;
+}
+
+.simpletable.table thead th {
+  font-weight: 500;
+  font-size: 0.75rem;
+  letter-spacing: normal;
+  color: #98afbc !important;
+  padding-top: 21px !important;
+  padding-bottom: 21px !important;
+  border-top: 2px solid #f0f4fa;
+  border-bottom: 2px solid #f0f4fa;
+}
+
+.simpletable.table thead th:first-child {
+  border-radius: 8px 0 0 0;
+  border-left: 2px solid #f0f4fa;
+}
+
+.simpletable.table thead th:last-child {
+  border-radius: 0 8px 0 0;
+  border-right: 2px solid #f0f4fa;
+}
+
+.simpletable.table thead tr:hover {
+  background-color: #f9fbfd !important;
+}
+
+.simpletable.table tbody tr {
+  background: #ffffff;
+}
+
+.simpletable.table tbody tr:hover {
+  background-color: #ebedf1 !important;
+}
+
+.simpletable.table tbody .pointer {
+  cursor: pointer;
+}
+
+.simpletable.table tbody tr.section td {
+  background: #D8E2E7;
+  color: #8FA5B2 !important;
+  font-weight: 500 !important;
+  padding-top: 17px !important;
+  padding-bottom: 17px !important;
+  border-color: #BACAD3;
+  border-bottom: 1px solid #BACAD3;
+}
+
+.simpletable.table tbody td {
+  color: #4f6c7c !important;
+  font-weight: 400 !important;
+  padding-top: 20px !important;
+  padding-bottom: 20px !important;
+  font-size: 0.75rem;
+  border-top: 1px solid #d8e2e7;
+}
+
+.simpletable.table tbody td.no-borders {
+  border-top: none;
+}
+
+.simpletable.table tbody td.edge-borders {
+  border-left: 1px solid #d8e2e7;
+  border-right: 1px solid #d8e2e7;
+}
+
+.simpletable.table tbody td.edge-borders:first-child {
+  border-right: none;
+}
+
+.simpletable.table tbody td.edge-borders:last-child {
+  border-left: none;
+}
+
+.simpletable.table tbody tr:last-child .edge-borders {
+  border-bottom: 1px solid #d8e2e7;
+}
+
+.simpletable.table tbody tr:last-child .edge-borders:first-child {
+  border-radius: 0 0 0 8px;
+}
+
+.simpletable.table tbody tr:last-child .edge-borders:last-child {
+  border-radius: 0 0 8px 0;
+}
+
+.simpletable.table tfoot {
+  position: relative;
+  top: 32px;
+  box-shadow: 0px 4px 13px #0000001a;
+}
+
+.simpletable.table .spacer {
+  height: 32px;
+}
+
+.simpletable.table .footer {
+  background: #2075f4;
+  box-shadow: 0px 4px 13px #0000001a;
+}
+
+.simpletable.table .footer:hover {
+  background-color: #2075f4 !important;
+}
+
+.simpletable.table .footer td:first-child {
+  border-radius: 8px 0 0 8px;
+}
+
+.simpletable.table .footer td:last-child {
+  border-radius: 0 8px 8px 0;
+}
+
+.simpletable.table .footer td {
+  color: #ffffff !important;
+  font-family: Rubik, sans-serif;
+  padding-top: 21px !important;
+  padding-bottom: 21px !important;
+  font-size: 0.75rem;
+  border: 0;
+}

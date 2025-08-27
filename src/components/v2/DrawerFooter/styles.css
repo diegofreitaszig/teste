@@ -1,0 +1,59 @@
+.drawer-footer-wrapper {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+  padding: 1rem;
+  height: 4.5rem;
+  position: fixed;
+  bottom: 0;
+  background: #fff;
+  right: 0;
+  width: 100%;
+
+  @media (max-width: 768px) {
+    bottom: 72px;
+  }
+}
+
+.drawer-footer-confirm-button {
+  background: #1c70e9;
+  font-family: Lato;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 150%;
+  letter-spacing: 0px;
+  color: #fff;
+  justify-content: center;
+  align-items: center;
+  border: none;
+  border-radius: 0.5rem;
+  height: 2.5rem;
+  padding: 0 1rem;
+
+  &:disabled {
+    border-radius: var(--border-radius-sm, 8px);
+    background: var(--surface-disabled, #b7b6bf);
+    color: var(--text-disabled, #525059);
+  }
+}
+
+.drawer-footer-secondary-button {
+  display: flex;
+  padding: var(--spacing-2x, 8px) var(--spacing-4x, 16px);
+  justify-content: center;
+  align-items: center;
+  gap: var(--spacing-2x, 8px);
+}
+
+.drawer-footer-secondary-button--danger {
+  border-radius: var(--border-radius-sm, 8px);
+  background: var(--surface-action-destructive, #f53c5a);
+  margin-right: 16px;
+}
+
+.drawer-footer-tooltip {
+  max-width: 310px;
+  text-align: center;
+  bottom: 48px;
+  left: 34px;
+}

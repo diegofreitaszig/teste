@@ -1,0 +1,235 @@
+.ajuste-card {
+  padding: 0;
+  border-radius: 8px;
+}
+.body-card-color-black {
+  color: #000;
+  font-weight: bold;
+}
+.margin-top {
+  margin-top: 15px !important;
+}
+#page-dashboard-ticket .card-header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: 45px;
+}
+.dashboard-card-sales h3 {
+  font-family: "Rubik";
+  font-size: 1rem;
+  color: #600ea3;
+}
+.dashboard-card-sales .sales-header {
+  color: #183153;
+  font-size: 0.825rem;
+}
+.dashboard-card-sales .sales-infos {
+  color: #95aac9;
+  font-size: 0.825rem;
+}
+.dashboard-card-sales div:last-child hr {
+  display: none;
+}
+.card.shadow {
+  min-height: 406px;
+}
+#sales-by-ticket,
+#sales-origin {
+  min-height: 520px;
+}
+.card-report {
+  font-family: "Roboto", sans-serif;
+  letter-spacing: 0;
+  color: #e9f2f2;
+  border-radius: 8px;
+  opacity: 1;
+  padding: 10px 23px 10px 23px;
+  min-height: 85px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  max-height: 150px;
+  min-height: 150px;
+}
+.card-report-title {
+  color: #ffffff;
+  margin: 0;
+  font-weight: bold;
+  font-size: 0.825rem;
+}
+.card-report-value {
+  text-align: start;
+  font-family: "Rubik", sans-serif;
+  font-size: 25px;
+  letter-spacing: 0;
+  color: #ffffff;
+  opacity: 1;
+  margin: 0;
+}
+.card-report-subtotal,
+.card-report-subtitle {
+  color: #ffffff;
+  margin: 0;
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.no-sales-title {
+  font-family: Lato;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 27px;
+  text-align: center;
+  color:#3A3940 ;
+}
+
+.no-sales-subtitle {
+  font-family: Lato;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: center;
+  color: #525059;
+}
+
+.new-sales-card-title {
+  font-family: Lato;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 14.4px;
+  text-align: left;
+  color: #525059;
+}
+
+.new-sales-title-primary {
+  font-family: Lato;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 27px;
+  color: #0050C3;
+  margin-bottom: 4px;
+}
+
+.new-sales-value-primary {
+  font-family: Lato;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 27px;
+  color: #0050C3;
+  margin-bottom: 4px;
+}
+
+.new-sales-title-ticket, .new-sales-title-taxes {
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: #525059;
+}
+
+.new-sales-value-taxes {
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: #730A46;
+}
+
+.new-sales-value-ticket {
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: #00422A;
+}
+
+.new-detailed-sales, .new-sales-header-card {
+  position: relative;
+  padding-bottom: 10px; 
+  margin-bottom: 10px;
+}
+
+.new-detailed-sales::after, .new-sales-header-card::after {
+  content: "";
+  display: block;
+  width: calc(100% - 49px);
+  height: 1px;
+  background-color: rgba(0, 0, 0, 0.1);
+  position: absolute;
+  bottom: 0;
+}
+
+.new-detailed-sales:last-child::after, .new-sales-header-card:last-child::after {
+  display: none;
+}
+
+.new-sector-title, .new-sector-quantity-information, .new-sector-value {
+  font-family: Lato;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  color: #171719;
+}
+
+.new-lot-title, .new-lot-quantity, .new-lot-value {
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  color: #525059;
+}
+
+.new-type-name, .new-type-quantity, .new-type-value {
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  margin-bottom: 6px;
+  color: #525059;
+}
+
+
+@media screen and (max-width: 768px) {
+  .card-report-value {
+    text-align: center;
+    font-family: "Rubik", sans-serif;
+    font-size: 25px;
+    letter-spacing: 0;
+    color: #ffffff;
+    opacity: 1;
+    margin: 0;
+  }
+
+  .card-report {
+    font-family: "Roboto", sans-serif;
+    letter-spacing: 0;
+    color: #e9f2f2;
+    border-radius: 8px;
+    opacity: 1;
+    padding: 10px;
+    min-height: 85px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #542cf5;
+    max-height: 120px;
+    min-height: 120px;
+  }
+  .card-report-title {
+    color: #ffffff;
+    text-align: center;
+    margin: 0;
+    font-weight: bold;
+    font-size: 0.825rem;
+  }
+
+  .card-report-subtotal,
+  .card-report-subtitle {
+    text-align: center;
+    color: #ffffff;
+    margin: 0;
+    font-weight: 400;
+    font-size: 12px;
+  }
+}

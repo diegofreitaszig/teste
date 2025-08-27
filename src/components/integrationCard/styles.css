@@ -1,0 +1,42 @@
+.integrations-card {
+  min-height: 16rem;
+}
+.icon-card {
+  min-width: 48px;
+  min-height: 48px;
+  border: 1px solid #f5f5f7;
+  border-radius: 0.5rem;
+}
+.integrations-card:hover {
+  border: 1px solid #0050c3;
+}
+
+.integrations-card.active {
+  border: 1px solid #00c67f;
+}
+
+.integrations-card.expired {
+  border: 1px solid #F3AF00;
+}
+
+
+
+.integration-switch-label {
+  font-family: "Lato";
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.313rem;
+  letter-spacing: 0px;
+  text-align: left;
+}
+
+.description-text {
+  color: #525059;
+  font-size: 14px;
+}
+
+.label-text {
+  color: #171719;
+  font-size: 16px;
+  font-weight: bold;
+}

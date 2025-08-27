@@ -1,0 +1,3 @@
+#sectors-setup .custom-control-label::before, #sectors-setup .custom-control-label::after{
+    left: 0 !important;
+}

@@ -1,0 +1,12 @@
+#page-error{
+    flex-flow: column;
+}
+#page-error h2{
+    font-size: 100px;
+    color: #2c7be5;
+}
+#page-error a{
+    text-decoration: underline;
+    color: #2c7be5;
+    font-weight: bold;
+}

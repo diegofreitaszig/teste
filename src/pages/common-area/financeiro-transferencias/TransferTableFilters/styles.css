@@ -1,0 +1,86 @@
+.transfer-transactions-filters {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin: 24px 0 16px;
+
+  .filters-inputs {
+    display: flex;
+    gap: 16px;
+  }
+
+  .filters-selects {
+    min-width: 188px;
+
+    .select__control {
+      min-height: 42px;
+    }
+
+    .select__placeholder {
+      color: var(--text-user-input, #767380);
+      text-overflow: ellipsis;
+      font-family: Lato;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 150%;
+    }
+
+    @media screen and (max-width: 768px) {
+      width: 100%;
+      min-width: 100%;
+    }
+  }
+
+  .transfer-transactions-input-filter {
+    max-width: 480px;
+    flex: 1;
+    height: 42px;
+    min-height: 42px;
+
+    input {
+      text-overflow: ellipsis;
+    }
+
+    &:focus-visible {
+      border: 1px solid #0050c3;
+      box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.08);
+    }
+
+    @media screen and (max-width: 1178px) {
+      max-width: 100%;
+      min-width: 100%;
+    }
+
+    @media screen and (max-width: 768px) {
+      max-width: 100%;
+    }
+  }
+
+  .export-button {
+    margin-left: auto;
+
+    .select-transfers {
+      border: 1px solid #d3d2d9;
+      padding: 0.5rem 1rem;
+      height: 42px;
+
+      @media screen and (max-width: 768px) {
+        width: 100%;
+      }
+    }
+
+    @media screen and (max-width: 1178px) {
+      margin-left: unset;
+    }
+  }
+
+  @media screen and (max-width: 1178px) {
+    gap: 8px;
+  }
+
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

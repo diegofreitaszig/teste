@@ -1,0 +1,25 @@
+@media screen and (max-width: 768px) {
+  .table-create-events {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .event-sector {
+    width: 540px;
+  }
+
+  .qtd-create-events {
+    width: 100px !important;
+  }
+
+  .value-create-events {
+    width: 100px !important;
+  }
+
+  .date-create-events {
+    width: 100px !important;
+  }
+
+  
+}

@@ -1,0 +1,18 @@
+{
+  "localizers": "Localizers",
+  "subtitle": "Data detailing and creation of localizers.",
+  "selectYourSector": "Select the sector to create localizers:",
+  "typeAmountLabel": "Enter the amount of localizers to be created:",
+  "typeAmount": "Type amount",
+  "createLocalizers": "Create localizers",
+  "sector": "Sector",
+  "totalAmount": "Total amount",
+  "usedAmount": "Used",
+  "exportLocalizers": "Export localizers",
+  "notFound": "No localizers found",
+  "creationSuccess": "Localizers created successfully!",
+  "errorExporting": "An error occurred while exporting the localizers.",
+  "errorListing": "An error occurred while listing the localizers. Please try again.",
+  "errorMissingSector": "Sector for localizer creation not provided.",
+  "errorInvalidQuantity": "The quantity provided is null or greater than 10.000 localizers."
+}

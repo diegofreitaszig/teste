@@ -1,0 +1,8 @@
+{
+  "header": {
+    "title": "Ventas por día"
+  },
+  "cardsTitles": {
+    "ticketsSold": "$t(boletos.globales) vendidos"
+  }
+}

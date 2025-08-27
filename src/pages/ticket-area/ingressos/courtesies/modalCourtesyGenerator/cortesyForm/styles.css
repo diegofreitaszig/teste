@@ -1,0 +1,53 @@
+.courtesy-form {
+  font-family: "Lato" !important;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #171719 !important;
+}
+
+.custom-label {
+  color: #171719 !important;
+  font-size: 14px !important;
+  font-style: normal !important;
+  font-weight: 700 !important;
+  line-height: 21px !important;
+}
+
+.courtesy-form .required::first-letter {
+  color: red;
+}
+
+.loading{
+  margin-top: 5px;
+}
+
+.form-control.custom-input-form::placeholder {
+  color: #767380 !important;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+#courtesy-switch {
+  margin-top: 0.5rem;
+}
+
+#courtesy-switch p {
+  color: #171719 !important;
+  font-size: 14px !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  line-height: 21px !important;
+}
+
+#courtesy-switch .tooltip-absolute:hover{
+  position: relative;
+}
+
+.promoter-selector {
+  margin-top: -1.5rem;
+}

@@ -1,0 +1,259 @@
+{
+  "warningBox": {
+    "textPart1": "After your event has ended, withdrawals via the platform are no longer available. The remaining balance from the event will be transferred to the contract account after operational closing and cost deductions. For any changes, please contact",
+    "textPart2": "our support",
+    "textPart3": "or sales team."
+  },
+  "creationError": {
+    "internalTitle": "An unexpected error occurred.",
+    "internalText": "Reload the page or contact our support team if the problem persists.",
+    "validationTitle": "Amount exceeds available balance for transfer",
+    "validationText": "Your request could not be completed because the requested amount exceeds the available balance."
+  },
+  "tooltip": {
+    "text": "After the event has ended, it is not possible to request a transfer. The remaining balance will be transferred to the contract account."
+  },
+  "header": {
+    "title": "Transfers",
+    "subtitle": "Here you can see the transfers made and request a transfer.",
+    "buttonText1": "Make a Transfer",
+    "buttonText2": "Request a Transfer"
+  },
+  "cards": {
+    "allValueSold": "Net total",
+    "blocked": "Retained amount",
+    "blockedSubtitle": "Value held, released for withdrawal after the event ends",
+    "avaliableToTransfer": "Available for transfer",
+    "transfers": "Transfers",
+    "allValueTooltip": "Net amount received via platform with deductions already applied (see details on the Borderô page). Cash payments are not considered.",
+    "discounted": "Already discounted",
+    "costs": "of costs",
+    "noMoney": "Total sales: {{totalSales}} / not including cash",
+    "valuesAt": "All transfer requests undergo internal review",
+    "preApproved": "are pre-approved.",
+    "heigherThanValue": "Above this value it undergoes analysis.",
+    "pendingTransfers": "requested or under review",
+    "approved": "approved",
+    "paidTransfers": "paid",
+    "blockedTooltip": "Retention of {{blockedValue}}% of the net total, released after the event's conclusion.",
+    "availableTooltip": "It is calculated from the net total minus the retained amount and the value of transfers. The transfer payment period is up to two business days.",
+    "transfersTooltip": "Sum of transfers with the status of requested or under review, approved, and paid.",
+    "negativeAvailableSubtitle": "You have exceeded the available amount by {{availableAmount}}.",
+    "zeroAvailableSubtitle": "There are no amounts available for transfer requests.",
+    "netValueSubtitle": "{{totalSales}} payments via platform - {{totalCosts}} costs",
+    "eventBalance": "Event balance",
+    "transfersInAnalysis": "Transfers under analysis",
+    "transfersPaid": "Transfers completed",
+    "waitingPayment": "approved",
+    "availableToTransferTooltip": "It is calculated from the net total minus the amount retained and the value of transfers already made, requested or under analysis."
+  },
+  "inputs": {
+    "searchPlaceholder": "Search by beneficiary",
+    "searchPlaceholder2": "or by event",
+    "selectPlaceholder": "Filter by status",
+    "selectPlaceholder2": "Filter by destination",
+    "exportPlaceholder": "Export list"
+  },
+  "table": {
+    "eventColumn": "EVENT",
+    "userColumn": "BENEFICIARY",
+    "orderColumn": "ORDER MADE BY:",
+    "dateColumn": "DATE",
+    "valueColumn": "VALUE",
+    "destinyColumn": "DESTINATION",
+    "statusColumn": "STATUS",
+    "detailsColumn": "DETAILS",
+    "notInformed": "Not informed"
+  },
+  "pagination": {
+    "resultsByPage": "Results per Page:",
+    "exhibit": "Showing",
+    "page": "Page",
+    "of": "of"
+  },
+  "badges": {
+    "requested": "Requested",
+    "review": "Analyzing",
+    "approved": "Approved",
+    "paid": "Paid",
+    "canceled": "Canceled",
+    "denied": "Denied"
+  },
+  "swal": {
+    "create": {
+      "success": {
+        "title": "Your transfer has been requested",
+        "titleApproved": "Your transfer request is being reviewed",
+        "subtitleAdmin": "will be available within 3 business days in the provided {{transferKey}}.",
+        "subtitle": "Track the status of your request on this screen. If approved, the amount of {{transferValue}} will be available within 2 business days in the provided {{transferKey}}.",
+        "subtitleProducer": "Once approved, the amount of {{transferValue}} will be available within 2 business days in the provided {{transferKey}}.",
+        "pixKey": "PIX key",
+        "bankAccount": "bank account"
+      }
+    },
+    "edit": {
+      "title": "Receipt successfully updated!",
+      "error": "Error updating receipt, please try again"
+    },
+    "refuse": {
+      "success": "Transfer declined successfully",
+      "error": "Error declining the transfer, please try again"
+    },
+    "approve": {
+      "success": "Transfer approved successfully",
+      "error": "Error approving the transfer, please try again"
+    }
+  },
+  "validation": {
+    "category": "The transfer category must be specified.",
+    "receipt": "The receipt must be provided.",
+    "destiny": "The account destination is required.",
+    "refuse_reason": "The reason for refusal must be provided.",
+    "last_updated_status": "The date must be specified.",
+    "origin": "The transfer origin must be specified.",
+    "finality": "The purpose of the transfer must be provided.",
+    "minAmount": "The amount must be greater than 0.",
+    "maxAmount": "It is not possible to request an amount greater than the event balance.",
+    "requiredAmount": "The amount must be provided.",
+    "document": "The document must be provided.",
+    "justificationDocumentLink": "A document is required to request the transfer.",
+    "documentTest": "A valid document must be provided.",
+    "email": "The email must be provided.",
+    "emailTest": "A valid email must be provided.",
+    "phone": "The phone number must be provided.",
+    "phoneTest": "A valid phone number must be provided.",
+    "pixKey": "The key must be provided.",
+    "acountDigit": "The account digit must be provided.",
+    "acount": "The bank account must be provided.",
+    "agency": "The agency must be provided.",
+    "bank": "The bank must be provided.",
+    "observation": "The observation must be a maximum of 1024 characters.",
+    "name": "The recipient must be provided.",
+    "method": "The transfer method must be provided.",
+    "pixType": "The key type must be provided.",
+    "bankType": "The account type must be provided."
+  },
+  "detailsModal": {
+    "title": "TRANSFER DETAILS",
+    "requestedBy": "Requested by:",
+    "requestedAt": "Request date and time:",
+    "event": "Event:",
+    "beneficiary": "Beneficiary:",
+    "PIXKey": "PIX Key:",
+    "bank": "Bank:",
+    "agency": "Agency:",
+    "account": "Account",
+    "finality": "Purpose:",
+    "observation": "Observation:",
+    "destination": "Destination:",
+    "paidAt": "Completed on:",
+    "refuseReason": "Reason for refusal:",
+    "organization": "Responsible organization:",
+    "trustLevel": "Trust level:",
+    "companyDoc": "CNPJ:",
+    "responsible": "Responsible person:",
+    "userDoc": "CPF:",
+    "downloadReceipt": "download receipt"
+  },
+  "form": {
+    "category": "Category",
+    "selectCategory": "Select the transfer category",
+    "origin": "Origin",
+    "selectOrigin": "Select the transfer origin",
+    "finality": "Finality",
+    "selectFinality": "Select the transfer purpose",
+    "destination": "Destination",
+    "selectDestination": "Select the transfer destination",
+    "receipt": "Transaction receipt",
+    "refuse_reason": "Reason for refusal",
+    "refuse_placeholder": "Describe the reason for refusal",
+    "aprovalDate": "Approval date",
+    "refuseDate": "Refusal date",
+    "fileUpload": {
+      "title": "Receipt",
+      "fileTitle": "View receipt",
+      "description": "You can upload images or PDF files.",
+      "label": "browse file...",
+      "buttonTitle": "search",
+      "editButton": "edit receipt"
+    },
+    "approveButton": "approve transfer",
+    "refuseButton": "refuse transfer",
+    "sendingTransfer": "sending...",
+    "editTransfer": "edit transfer",
+    "warning": "<strong>Attention!</strong> You are transferring using the event resources.",
+    "adminWarning": "<strong>Attention!</strong> You are transferring using the <strong>management account</strong> resources.",
+    "available": "Available for transfer",
+    "justificationFile": {
+      "name": "Attach document (JPEG, PNG or PDF)",
+      "error": "Error adding file",
+      "callToAction": "Add here"
+    },
+    "label": {
+      "pixName": "Recipient",
+      "bankName": "Full name",
+      "document": "Recipient's document",
+      "value": "Amount",
+      "justificationFile": "To request an amount exceeding the available balance for transfer, attach some evidence of the payment purpose (contract or document) for review.",
+      "observation": "Observation",
+      "PIXKey": "PIX Key",
+      "bank": "Bank",
+      "digit": "Digit",
+      "account": "Account",
+      "agency": "Agency",
+      "typeAccount": "Account Type",
+      "checking": "Checking",
+      "savings": "Savings",
+      "bankError": "A bank selection is required.",
+      "typeKey": "Key Type"
+    },
+    "placeholder": {
+      "pixName": "Full name or description",
+      "bankName": "Full name",
+      "value": "Transfer amount",
+      "document": "Enter a CPF or CNPJ",
+      "observation": "Transfer observation",
+      "PIXKey": "PIX Key",
+      "bank": "Bank",
+      "account": "Without digit",
+      "typeAccount": "Select account type",
+      "pixKeyPlaceholder": {
+        "phone": "Phone with area code",
+        "email": "email@provider.com",
+        "key": "Enter random key",
+        "document": "Enter a CPF or CNPJ"
+      },
+      "typeKey": "Select the key type"
+    },
+    "options": {
+      "pixKeys": {
+        "document": "CPF or CNPJ",
+        "email": "Email",
+        "phone": "Mobile",
+        "key": "Random key"
+      },
+      "category": {
+        "advance": "Advance",
+        "transfer": "Transfer"
+      }
+    }
+  },
+  "refusedTransfer": "This transfer was refused",
+  "createdTransfer": "Transfer successfully completed",
+  "pendingTransfer": "This transfer is awaiting approval",
+  "justificationFileError": "The file size must not exceed 1MB.",
+  "orgInfo": {
+    "loading": "Loading organization information",
+    "organization": "Responsible organization",
+    "trustLevel": "Trust level",
+    "companyDoc": "CNPJ",
+    "responsible": "Responsible person",
+    "userDoc": "CPF"
+  },
+  "terms": {
+    "textPart1": "By proceeding with this transfer request, I declare that I agree with the",
+    "textPart2": "terms of use of the platform.",
+    "textPart3": "This transfer, as well as its intended use, as described in the terms of use, is the sole responsibility of the requester, including tax obligations related to sales revenue from the site and compliance with anti-corruption laws."
+  },
+  "sending": "Sending"
+}

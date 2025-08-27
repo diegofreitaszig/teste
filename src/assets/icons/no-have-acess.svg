@@ -1,0 +1,9 @@
+<svg width="88" height="88" viewBox="0 0 88 88" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="88" height="88" rx="44" fill="#FFEAB5"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M26.4 68C29.9347 68 32.8 65.1347 32.8 61.6C32.8 58.0654 29.9347 55.2 26.4 55.2C22.8654 55.2 20 58.0654 20 61.6C20 65.1347 22.8654 68 26.4 68Z" stroke="#694C00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.8 61.6H48.8V66.4" stroke="#694C00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M42.3999 61.6V64.8" stroke="#694C00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.8 50.4V42.4C32.8 40.6327 34.2327 39.2 36 39.2H64.8C66.5673 39.2 68 40.6327 68 42.4V64.8C68 66.5673 66.5673 68 64.8 68H55.2" stroke="#694C00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M39.2 39.2V31.2C39.2 25.0144 44.2144 20 50.4 20C56.5856 20 61.6 25.0144 61.6 31.2V39.2" stroke="#694C00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M45.9499 55.3984C45.0387 53.1462 45.954 50.5683 48.0814 49.395C50.2089 48.2217 52.8776 48.823 54.2962 50.7954C55.7149 52.7677 55.4361 55.4891 53.647 57.1328" stroke="#694C00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

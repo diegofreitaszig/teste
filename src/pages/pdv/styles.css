@@ -1,0 +1,40 @@
+.button-delete{
+  height: 40px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+.button-delete svg{
+  color: #dc3545;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+.button-delete svg:hover{
+  color: #bb1929;
+}
+#pdvs-manager .custom-switch{
+  margin-top: 0.5rem;
+}
+#pdvs-manager .form-group{
+  margin-bottom: 0.5rem;
+}
+#pdvs-manager label{
+  font-size: 0.8rem;
+  color: #506d7c;
+}
+#pdvs-manager button, #pdvs-manager input{
+  font-size: 0.8rem;
+  height: 38px;
+}
+#pdvs-manager input:disabled{
+  color: #6e84a3;
+}
+#pdvs-manager p{
+  color: #12263f;
+  font-size: 0.825rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}

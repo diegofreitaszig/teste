@@ -1,0 +1,141 @@
+.checkin-table {
+  margin: 0px 1.5rem;
+  border-collapse: collapse;
+  border-spacing: 0;
+
+  p {
+    text-wrap: auto;
+  }
+
+  @media (max-width: 768px) {
+    margin: 0;
+  }
+}
+
+.checkin-table thead.new-table-header th {
+  background-color: #f5f5f7;
+}
+
+.checkin-table thead.new-table-header th:first-child {
+  border-radius: 8px 0 0 0;
+}
+
+.checkin-table thead.new-table-header th:last-child {
+  border-radius: 0 8px 0 0;
+}
+
+.checkin-table tfoot.new-table-footer td {
+  background-color: #f5f5f7;
+  border-radius: 0 0 8px 8px;
+}
+
+#total-footer {
+  color: #171719;
+  text-align: right;
+  font-family: Lato;
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%; /* 1.875rem */
+}
+
+#footer-total-text {
+  color: #171719;
+  text-align: right;
+  font-family: Lato;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%;
+  font-size: 1.25rem;
+}
+
+.checkin-table .checkin-table-header-text {
+  color: var(--text-label-lower-con, #3a3940);
+
+  /* base/caption/sm-heavy-allcaps */
+  font-family: Lato;
+  font-size: 0.75rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%; /* 0.9rem */
+}
+
+.checkin-table-row .checkin-table-row-text {
+  color: var(--text-label-default, #171719);
+
+  /* base/paragraph/sm */
+  font-family: Lato;
+  font-size: 0.875rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 1.3125rem */
+}
+
+.checkin-table tr.checked {
+  background-color: #c8e6fa !important;
+}
+
+.checkin-table tr.checked:hover {
+  background-color: #c8e6fa !important;
+}
+
+.checkin-table tr.checked td {
+  background-color: #c8e6fa !important;
+}
+
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkin-checkbox {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #ccc;
+  border-radius: 3px;
+  outline: none;
+  cursor: pointer;
+  position: relative;
+  background: white;
+
+  &:checked {
+    background-color: #007bff;
+    border-color: #007bff;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 5px;
+      top: 2px;
+      width: 4px;
+      height: 8px;
+      border: solid white;
+      border-width: 0 2px 2px 0;
+      border-radius: 1px;
+      transform: rotate(45deg);
+      transform-origin: center;
+    }
+  }
+
+  &:indeterminate {
+    background-color: white;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 3px;
+      top: 6px;
+      width: 8px;
+      height: 2px;
+      background: #007bff;
+      border-radius: 1px;
+    }
+  }
+
+  &:hover {
+    border-color: #007bff;
+  }
+}

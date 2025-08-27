@@ -1,0 +1,139 @@
+.sponsor-logo {
+  width: 3.9375rem;
+  height: 3.9375rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.25rem;
+  background: #ffffff;
+  background-size: cover;
+  background-position: center;
+}
+
+.trash-can {
+  cursor: pointer;
+}
+
+.edit-text {
+  color: var(--neutral-color-dark-d-5, #767380);
+  font-feature-settings: 'clig' off, 'liga' off;
+}
+
+.delete-text {
+  color: var(--error-color-error-medium, #f53c47);
+  font-feature-settings: 'clig' off, 'liga' off;
+}
+
+.pop {
+  padding: 0.5rem;
+}
+
+.sponsor-card {
+  padding: 1.25rem 1.25rem 1.25rem 0.5rem;
+  gap: 2rem;
+  border-radius: 0.5rem;
+  border-left: 1px solid rgba(0, 0, 0, 0.2);
+  background: var(--neutral-color-light-l-5, #fff);
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  border-right: 1px solid rgba(0, 0, 0, 0.2);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+
+  color: var(
+    --painel-zig-tickets-event-create-1920-x-1080-default-abbey,
+    #495057
+  );
+
+  /* painel_zig_tickets_event_create_1920x1080_default/Roboto/Regular 15 */
+  font-family: Roboto;
+  font-size: 0.9375rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.40625rem; /* 150% */
+}
+
+.sponsor-group {
+  gap: 2rem;
+}
+
+.more:hover {
+  cursor: pointer;
+}
+
+.tooltip-group {
+  gap: var(--menu-row-gap, 0.25rem);
+  padding: 0.5rem 1rem;
+  width: 100%s;
+  transition: 200ms;
+}
+
+.tooltip-group p {
+  margin: 0;
+}
+
+.tooltip-group:hover {
+  cursor: pointer;
+  background-color: #eaeaec;
+}
+
+.pencil:hover {
+  cursor: pointer;
+}
+
+.draggable {
+  border-left: 4px solid var(--neutral-color-dark-d-5, #767380);
+  transition: 200ms;
+}
+
+.draggable:hover {
+  border-left: 4px solid var(--primary-color-primary-pure, #0050c3);
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+
+@media (max-width: 480px) {
+  .sponsor-text-link {
+    text-overflow: ellipsis;
+    width: 100%;
+    text-overflow: ellipsis;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .sponsor-text {
+    text-align: left;
+    text-overflow: ellipsis;
+    width: 100%;
+    text-overflow: ellipsis;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+
+  .sponsor-texts {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 1;
+    flex: 1 0 0;
+
+    overflow: hidden;
+    color: var(
+      --painel-zig-tickets-event-create-1920-x-1080-default-abbey,
+      #495057
+    );
+    text-overflow: ellipsis;
+
+    width: 20%;
+    flex-direction: column;
+    text-overflow: ellipsis;
+    text-align: left;
+    white-space: nowrap;
+    overflow: hidden;
+  }
+  .sponsor-card {
+    grid-gap: 0.5rem;
+  }
+
+  .sponsor-group {
+    grid-gap: 0.5rem;
+  }
+}

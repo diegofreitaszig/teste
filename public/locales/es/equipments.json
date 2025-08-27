@@ -1,0 +1,33 @@
+{
+  "myEquipments": {
+    "title": "Mis Equipos",
+    "header-btn-text": "Agregar Dispositivo",
+    "used": "Utilizadas",
+    "active-licenses": "Licencias Activas",
+    "available-licenses": "Siga la cantidad de licencias disponibles.",
+    "expired-license": "Licencia Expirada",
+    "inactive-license": "Licencia Inactiva",
+    "equipment-status": "Estado de Equipos",
+    "devices-table": {
+      "type": "Tipo",
+      "last-modifications": "Últimas Modificaciones",
+      "patrimony": "Número de Inventario",
+      "sku": "SKU"
+    },
+    "results-per-page": "Resultados por Página:",
+    "exhibitings": "Mostrando {{from}} de {{to}}",
+    "page": "Página {{page}} de {{pages}}",
+    "user-with-no-licenses": "¡Este usuario no tiene licencias!",
+    "contact-support": "Contacta a nuestro soporte para adquirir tu licencia",
+    "modalToken": {
+      "title": "Registro de Dispositivos",
+      "register-content": "Para registrar un nuevo dispositivo, debes hacer clic en generar token de activación e ingresar el token generado en el dispositivo que deseas activar. Si el tiempo expira, será necesario generar un nuevo token.",
+      "generate-token": "Generar Token de Activación",
+      "deletedCode": "Código eliminado",
+      "successRegistered": "¡Dispositivo registrado exitosamente!",
+      "myDevices": "Mis dispositivos"
+    },
+    "active": "Activo",
+    "inactive": "Inactivo"
+  }
+}

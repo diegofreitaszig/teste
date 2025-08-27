@@ -1,0 +1,38 @@
+.toast-container {
+  width: 400px !important;
+
+  .Toastify__toast {
+    border-radius: var(--border-radius-sm, 8px);
+    border: var(--border-width-hairline, 1px) solid
+      var(--border-default, #d3d2d9);
+    background: var(--surface-container, #fff);
+    box-shadow: 0px 4px 8px 0px rgba(0, 0, 0, 0.15);
+    padding: var(--spacing-4x, 16px);
+  }
+
+  .Toastify__toast-body {
+    display: flex;
+    flex-direction: row;
+    gap: var(--spacing-2x, 16px);
+    padding: 0;
+
+    color: #171719 !important;
+    font-family: Lato;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+  }
+
+  svg {
+    min-width: 30px;
+  }
+
+  .close-icon {
+    color: #171719;
+    path {
+      stroke: #171719;
+      fill: #171719;
+    }
+  }
+}

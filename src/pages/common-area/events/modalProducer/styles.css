@@ -1,0 +1,16 @@
+#producer-infos p{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 0.75rem;
+    border-bottom: 1px solid #edf2f9;
+}
+#producer-infos p span:first-child{
+    font-weight: bold;
+    color: #283e59;
+}
+#producer-infos a{
+    font-weight: normal;
+    text-decoration: underline;
+    color: #2c7be5;
+}

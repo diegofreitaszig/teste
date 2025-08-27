@@ -1,0 +1,113 @@
+.img-group {
+  border-radius: 0.25rem;
+  border: 1px dashed #5b4299;
+  padding: 1.25rem;
+}
+.dropzone {
+  position: relative;
+}
+.dropzone-banner {
+  display: flex;
+  width: 100%;
+  height: 25rem;
+  padding: 0.25rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.dropzone-thumb {
+  display: flex;
+  width: 100%;
+  height: 16rem;
+  padding: 2rem;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.banner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.625rem;
+  align-self: stretch;
+}
+.thumb {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.625rem;
+  align-self: stretch;
+}
+.w-preview-group:hover .w-preview {
+  visibility: visible;
+}
+.w-preview:hover .img-preview {
+  opacity: 0.2;
+}
+.img-preview:hover {
+  opacity: 0.2;
+}
+.img-preview {
+  transition: 200ms;
+  border-radius: 0.25rem;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+}
+.w-preview {
+  visibility: hidden;
+}
+.trash {
+  cursor: pointer;
+  position: absolute;
+  top: 5px;
+  right: 0;
+  z-index: 10;
+  width: fit-content;
+}
+
+@media (max-width: 768px) {
+  .dropzone-banner {
+    height: 10rem;
+  }
+  .dropzone-thumb {
+    height: 0;
+    padding-bottom: 80%;
+    padding-top: 2rem;
+    padding-right: 2rem;
+    padding-left: 2rem;
+  }
+  .dropzone-thumb .img-preview {
+    margin-top: 70%;
+  }
+  .thumb {
+    padding-top: 100%;
+  }
+}
+
+@media (max-width: 425px) {
+}
+
+.card-description-black {
+  font-family: Roboto;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  color: #000;
+}
+
+.sub-title {
+  font-family: Roboto;
+  font-weight: 700;
+  font-size: 14px;
+  line-height: 22.5px;
+  color: #12263f;
+}
+
+.description-gray {
+  color: #525059;
+  font-weight: 400;
+  line-height: 150%;
+}

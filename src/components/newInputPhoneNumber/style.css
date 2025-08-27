@@ -1,0 +1,115 @@
+/* Style for the phone input container to match other inputs */
+.phone-input-container {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  position: relative;
+}
+
+.react-tel-input .selected-flag {
+  padding: 0 0 0 12px !important;
+}
+
+/* Style the PhoneInput input to match other text fields */
+#form-control-phone {
+  display: block;
+  width: 100%;
+  height: calc(1.5em + 1rem + 2px);
+  padding: 0.5rem 0.75rem;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.5;
+  color: #12263f;
+  background-color: #fff;
+  background-clip: padding-box;
+  border: 1px solid #ced4da;
+  border-radius: 0.5rem;
+  transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  margin-bottom: 5px;
+  padding-left: 2.5rem !important;
+  position: relative;
+  z-index: 1;
+}
+
+#form-control-phone::placeholder {
+  color: #b1c5d8 !important;
+  opacity: 1;
+}
+
+#form-control-phone:focus {
+  border-color: #00a5e3 !important;
+  box-shadow: inset 0 1px 1px rgba(241, 38, 38, 0.075), 0 0 8px rgba(0, 162, 255, 0.473) !important;
+  outline: none;
+}
+
+#form-control-phone.error {
+  border-color: #ef4444 !important;
+}
+
+/* Style the flag dropdown to remove background and border */
+.phone-input-container .flag-dropdown {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 2;
+}
+
+.phone-input-container .selected-flag {
+  background: transparent !important;
+  border: none !important;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding-left: 0.75rem;
+  padding-right: 0.5rem;
+}
+
+.phone-input-container .selected-flag .flag {
+  width: 16px !important;
+  height: 11px !important;
+  display: block;
+  margin: auto 0;
+}
+
+/* Hide the arrow for a cleaner look */
+.phone-input-container .arrow {
+  display: none;
+}
+
+/* Style the label and error message */
+.phone-input-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
+  margin-bottom: 4px;
+}
+
+.phone-input-error {
+  color: #ef4444;
+  font-size: 13px;
+  margin-top: 2px;
+}
+
+/* Remove border between flag and input */
+.phone-input-container .flag-dropdown,
+.phone-input-container .selected-flag {
+  border-right: none !important;
+  box-shadow: none !important;
+}
+
+
+.phone-input-container .flag-dropdown,
+.phone-input-container .selected-flag,
+#form-control-phone {
+  height: calc(1.5em + 1rem + 2px) !important;
+  min-height: 40px;
+}

@@ -1,0 +1,518 @@
+#app {
+  font-family: "Roboto", Helvetica, Arial, sans-serif;
+}
+
+.tamanho-pagina {
+  min-height: calc(100vh - 6vh);
+}
+
+#dat aIni,
+#horaIni,
+#dataF,
+#horaF {
+  border: 0px;
+  padding: 0px;
+  height: 20px;
+  font-size: 12px;
+  color: #9b9b9b !important;
+  margin-top: -2px;
+}
+
+.fonte-label {
+  font-family: "Roboto";
+  font-size: 15px;
+  color: #111 !important;
+}
+
+.borda {
+  border: 1px solid #969696;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(155, 155, 155, 0.25) !important;
+  border-color: #9b9b9b !important;
+}
+
+.espacamento-top {
+  margin-top: 10vh;
+}
+
+.espacamento-top2 {
+  margin-top: 2vh;
+}
+
+.espacamento-top5 {
+  margin-top: 5vh;
+}
+
+.inputfile {
+  opacity: 0;
+  z-index: -1;
+}
+
+.inputfile + span + label {
+  max-width: 80%;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  cursor: pointer;
+  display: inline-block;
+  overflow: hidden;
+  margin: 0px;
+  border-radius: 25px;
+  z-index: 2;
+  position: absolute;
+  right: 10px;
+}
+
+.inputfile:focus + label,
+.inputfile.has-focus + label {
+  outline: 1px dotted #000;
+  outline: -webkit-focus-ring-color auto 5px;
+}
+
+.inputfile-6 + label span,
+.inputfile-6 + label strong {
+  padding: 0.2rem 1.25rem;
+}
+
+.inputfile-6 + label span {
+  width: 200px;
+  min-height: 2em;
+  display: inline-block;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  overflow: hidden;
+  vertical-align: top;
+}
+
+.inputfile-6 + label strong {
+  height: 100%;
+  width: 100%;
+  color: #fff !important;
+  background-color: #00a5e3;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+.inputfile-6:focus + label strong,
+.inputfile-6.has-focus + label strong,
+.inputfil e-6 + label:hover strong {
+  background-color: #00a5e3;
+}
+
+@media screen and (max-width: 50em) {
+  .inputfile-6 + label strong {
+    display: block;
+  }
+}
+
+.espacamento-top {
+  margin-top: 10vh;
+}
+
+.component-fade-enter-active,
+.component-fade-leav e-active {
+  transition: opacity 0.3s ease;
+}
+
+.component-fade-enter,
+.component-fade-leave-to {
+  opacity: 0;
+}
+
+.event-tag {
+  background-color: #183153;
+  color: white !important;
+  margin-left: 10px;
+  text-align: center;
+  border: 1px solid transparent;
+  padding: 0.375rem 0.75rem;
+  font-size: 0.8rem;
+  line-height: 1.2;
+  border-radius: 50px;
+}
+
+.event-tag b {
+  font-size: 1rem;
+}
+
+/* HEADER - EVENT CREATION */
+.header {
+  margin-bottom: 2rem;
+}
+
+.header-body {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e3ebf6;
+}
+
+.header-title {
+  margin-bottom: 0.5rem;
+  color: #12263f;
+  font-size: 1.625rem;
+}
+
+.header-postitle {
+  color: #95aac9;
+  font-size: 0.85rem;
+}
+
+.header-postitle a {
+  color: #2c7be5;
+  font-weight: bold;
+}
+
+/* SIDEBAR - EVENT CREATION */
+#event-steps {
+  justify-content: flex-end;
+  background: white;
+  height: 100%;
+}
+
+#event-steps .card-head er {
+  display: flex;
+  align-items: center;
+}
+
+#event-steps .card-header svg {
+  color: #2c7be5;
+  margin-left: 1rem;
+}
+
+.step-step {
+  padding: 1rem;
+  border: 1px solid #edf2f9;
+  border-left: 5px solid #e2e2e2;
+}
+
+.step-active {
+  border-left-color: #2c7be5;
+  color: #2c7be5;
+  background: #f9fbfd;
+}
+
+.step-title {
+  flex-wrap: wrap;
+  display: flex;
+  justify-content: left;
+  align-items: center;
+}
+
+.step-title span:last-child {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.step-step small {
+  color: #95aac9;
+}
+
+.step-bullet {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #95aac9;
+  color: #95aac9;
+  border-radius: 30px;
+  padding: 5px;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  margin-right: 1rem;
+}
+
+.step-active .step-bullet {
+  color: #2c7be5;
+  border-color: #2c7be5;
+}
+
+#event-accept {
+  z-index: 10;
+  position: fixed;
+  bottom: 0;
+  background: #2c7be5;
+  color: white;
+  box-shadow: 0px -20px 20px white;
+  padding: 20px 60px;
+}
+
+#event-accept .btn-white -border {
+  width: 100%;
+  background: transparent;
+  border: 2px solid white !important;
+}
+
+#event-accept .btn-white {
+  width: 100%;
+  background: white;
+  color: #2c7be5;
+  font-weight: bold;
+  border: 2px solid white !important;
+}
+
+#event-accept .form-check-inline {
+  background: none !important;
+}
+
+#event-accept label {
+  padding: 2px 0 0 24px;
+}
+
+#create-event-2 .btn-blue-border {
+  color: #00a5e3;
+  width: 100%;
+  background: transparent !important;
+  border: 2px solid #00a5e3 !important;
+}
+
+.event-extraspace {
+  margin-bottom: 40px;
+}
+
+/* STEPS */
+.event-step {
+  margin-bottom: 4.5rem !important;
+}
+
+.event-tags {
+  margin: 0 0 0.5rem 0;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+}
+
+.event-tags .event-tag {
+  display: flex;
+  align-items: center;
+  background-color: var(--new-primary-color-pure);
+  margin: 0 1rem 0.5rem 0;
+}
+
+.event-tag svg {
+  font-size: 1.2rem;
+}
+
+.event-bt-delete {
+  cursor: pointer;
+  text-align: right;
+}
+
+.event-bt-delete svg {
+  font-size: 1rem;
+  color: #e63757;
+}
+
+.event-bt-delete svg:hover {
+  color: #183153;
+}
+
+.evento-name {
+  height: 50px;
+}
+
+/* STEP 1 */
+#create-event-1 .input-group-text inputs,
+#create-event-1 .custom-select {
+  font-size: 15px;
+  height: 40px;
+}
+
+#banner-label,
+#thumb-label {
+  color: #95aac9;
+}
+
+#create-event-1 .btn {
+  height: 40.5px;
+}
+
+/* STEP 2 */
+#create-event-2 .create-ticket-type:last-child {
+  margin-bottom: 3rem;
+}
+
+.tiposIngressosDiv {
+  border-left: 2px solid #707070;
+  margin-left: 6px;
+}
+
+.principalIngressos,
+.secundarioIngressos {
+  border-left: 1px solid #707070;
+  padding-left: 20px;
+  list-style: none;
+}
+
+.princ ipalIngressos > li,
+.secundarioIngressos > li > div > label {
+  color: #484848;
+}
+
+/* STEP 3 */
+
+.ticket-inputs {
+  /* width: 200px; */
+  border-left: 1px solid #707070;
+}
+
+.setup-tickets:last-child {
+  margin-bottom: 3rem;
+}
+
+.event-sector .event-lot-group:last-child {
+  margin-bottom: 3rem;
+}
+
+.evento-traco-vertical {
+  border-left: 1px solid #707070;
+  height: 56px;
+  margin-left: 78px;
+}
+
+.evento-trac o-vertical-total {
+  border-left: 1px solid #707070;
+  height: 50px;
+  margin-left: 50px;
+}
+
+.evento-icon-center {
+  margin-left: 70px;
+}
+
+.evento-traco-horizontal {
+  border-bottom: 1px solid #707070;
+  max-width: 68px;
+  width: 100%;
+  margin-top: -14px;
+  margin-left: 120px;
+}
+
+.evento-traco-horizontal-total {
+  border-bottom: 1px solid #707070;
+  width: 100%;
+}
+
+.evento-traco-hori zontal-ini {
+  border-bottom: 1px solid #707070;
+  max-width: 75.703px;
+  width: 100%;
+  margin-left: auto;
+}
+
+.espacamento-top6 {
+  margin-top: 6vh;
+}
+
+.espacamento-top7 {
+  margin-top: 7vh;
+}
+
+.espacamento-top8 {
+  margin-top: 8vh;
+}
+
+.espacamento-top10 {
+  margin-top: 10vh;
+}
+
+.borda-arredondada {
+  height: 30px;
+  border: 1px solid #707070;
+  border-radius: 20px;
+  width: 100%;
+  text-align: right;
+  padding-right: 10px;
+  padding-top: 2px;
+}
+
+.borda-arredondada-sub {
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0.75rem !important;
+  border-radius: 6px;
+  width: 100%;
+  text-align: right;
+  background-color: #e9ecef;
+}
+
+.card-datatable .card-header {
+  font-size: 0.625rem !important;
+  background-color: #f9fbfd !important;
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #95aac9;
+  border-bottom-width: 1px;
+  padding: 1rem !important;
+}
+
+.event-sector {
+  background: #183153 !important;
+  color: white;
+  padding: 0.5rem;
+  align-items: center;
+  text-align: center;
+}
+
+.event-lot {
+  margin-top: 30px;
+  align-items: center;
+}
+
+.event-pdv {
+  background: grey;
+}
+
+.event-ticket-type {
+  margin-top: 5px;
+  align-items: center;
+}
+
+.event-ticket-type:last-child {
+  margin-bottom: 3rem;
+}
+
+/* S  TEP 4 */
+#congratulations {
+  font-size: 92px;
+  color: #2c7be5;
+  font-weight: bold;
+}
+
+.no-margin-bottom {
+  margin-bottom: 0px;
+  color: #2c7be5;
+}
+
+.finalizacao {
+  max-width: 480px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.finalizacao > div > p {
+  font-size: 14px;
+}
+
+.btn-blue-border {
+  color: #00a5e3;
+  width: 100%;
+  background: transparent !important;
+  border: 2px solid #00a5e3 !important;
+}
+
+/* MOBILE ADJUSTMENTS */
+@media screen and (max-width: 768px) {
+  #event-steps .step-step span:last-child {
+    display: none;
+  }
+
+  .event-sector {
+    width: 100px;
+  }
+}

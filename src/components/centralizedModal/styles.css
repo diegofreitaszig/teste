@@ -1,0 +1,25 @@
+.overlay-container-modal {
+  width: 100%;
+  position: fixed;
+  display: flex;
+  inset: 0px;
+  z-index: 21000;
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.container-modal {
+  width: 42.75rem;
+  border: 1px solid rgb(204, 204, 204);
+  background-color: rgb(255, 255, 255) !important;
+  border-radius: 0.25rem;
+  outline: none;
+  padding: 1rem 1.5rem 1rem 1.5rem;
+  margin: auto;
+}
+
+@media (max-width: 768px) {
+  .container-modal {
+    width: 100vw;
+  }
+}

@@ -1,0 +1,23 @@
+.button-dashed {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  color: #2075f4;
+  line-height: 1.40625rem;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  border: 2px dashed #2075f4;
+  border-radius: 8px;
+  width: 100%;
+  height: 100%;
+  padding: 20px;
+}
+.button-dashed:hover {
+  background-color: #6495ed;
+  border-color: #6495ed;
+  color: #fff;
+}
+.button-dashed:hover img {
+  filter: brightness(10);
+}

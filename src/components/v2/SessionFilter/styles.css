@@ -1,0 +1,132 @@
+.session-filter-input {
+  display: flex;
+  padding: var(--space-input, 8px) var(--spacing-2x, 8px);
+  gap: var(--spacing-2x, 8px);
+  align-self: stretch;
+  border-radius: var(--border-radius-sm, 8px);
+  border: 1px solid #d3d2d9;
+  background: var(--surface-container, #fff);
+  width: 220px;
+  justify-content: space-between;
+  align-items: center;
+
+  &:hover {
+    border-color: #0050c3;
+  }
+
+  > div {
+    display: flex;
+    gap: var(--spacing-2x, 8px);
+    align-items: center;
+  }
+}
+
+.session-filter-active {
+  border-color: #0050c3;
+}
+
+.session-filter-selected {
+  border-radius: var(--border-radius-sm, 8px);
+  border: 1px solid var(--border-focus, #0050c3);
+  background: var(--surface-callout-primary, #c8e6fa);
+  color: var(--text-label-brand, #0050c3);
+
+  svg {
+    path {
+      stroke: #0050c3;
+    }
+  }
+}
+
+.session-filter-error {
+  border-color: #f53c5a;
+}
+
+.session-filter-wrapper {
+  position: relative;
+}
+
+.icon-open {
+  transform: rotate(180deg);
+}
+
+.session-filter-clear-btn {
+  border: none;
+  background: transparent;
+  margin-top: -4px;
+}
+
+.session-filter-calendar {
+  top: 48px;
+  width: fit-content;
+
+  @media screen and (max-width: 992px) {
+    right: 0;
+  }
+
+  @media screen and (max-width: 768px) {
+    left: 0;
+  }
+}
+
+.session-picker-filter {
+  left: 270px;
+  top: 48px;
+
+  @media screen and (max-width: 1090px) {
+    right: 202px;
+    left: auto;
+  }
+
+  @media screen and (max-width: 992px) {
+    right: 270px;
+    left: auto;
+  }
+
+  @media screen and (max-width: 768px) {
+    left: 270px;
+  }
+
+  @media screen and (max-width: 576px) {
+    left: 0;
+    top: 48px;
+  }
+}
+
+.session-picker-filter--drawer {
+  right: 0;
+
+  @media screen and (max-width: 576px) {
+    right: auto;
+    left: 0;
+    width: 100%;
+  }
+}
+
+.desktop {
+  display: none;
+
+  @media screen and (min-width: 576px) {
+    display: block;
+  }
+}
+
+.mobile {
+  display: block;
+
+  @media screen and (min-width: 576px) {
+    display: none;
+  }
+}
+
+.session-filter-small {
+  height: 40px;
+}
+
+.session-filter-error-message {
+  color: #f53c5a;
+  font-family: Lato;
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 120%;
+}

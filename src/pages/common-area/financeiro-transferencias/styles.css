@@ -1,0 +1,135 @@
+#trow-transfers {
+  cursor: default !important;
+}
+
+#transfer-transactions .badge {
+  min-width: 60px;
+}
+
+#transfer-transactions
+  .rdt_TableHead
+  .rdt_TableCol:nth-child(3)
+  .rdt_TableCol_Sortable {
+  justify-content: center !important;
+}
+
+#transfer-transactions
+  .rdt_TableHead
+  .rdt_TableCol:nth-child(4)
+  .rdt_TableCol_Sortable {
+  justify-content: flex-end !important;
+}
+
+#transfer-transactions
+  .rdt_TableHead
+  .rdt_TableCol:nth-child(5)
+  .rdt_TableCol_Sortable {
+  justify-content: center !important;
+}
+
+#transfer-transactions .rdt_TableRow .rdt_TableCell:nth-child(5) {
+  justify-content: center !important;
+}
+
+#receipt-transfer {
+  width: 450px;
+  max-width: 95%;
+}
+
+#receipt-transfer .close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+}
+
+#receipt-content {
+  font-size: 0.75rem;
+  padding: 1rem;
+}
+
+#receipt-transfer h4 {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.receipt-header {
+  text-align: center !important;
+}
+
+.receipt-header h5 {
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.receipt-body span:first-child {
+  font-weight: bold;
+}
+
+.select-sector {
+  font-size: 15px;
+}
+
+.sector-item {
+  padding: 0.5rem 1rem;
+}
+
+.sector-item:hover {
+  background-color: #e9ecef;
+  cursor: pointer;
+}
+
+.card-span {
+  margin-bottom: 5px;
+}
+
+.icon-white svg {
+  color: blue !important;
+}
+
+.warning-box {
+  border: 1px solid #f3af00;
+  background-color: #fff7e4;
+  font-size: 14px;
+  border-radius: 8px;
+}
+
+.warning-box-link {
+  text-decoration: underline;
+}
+
+/* v2 */
+
+.transfer-transactions-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+}
+
+.transfer-transactions-warning-box {
+  margin-bottom: 0;
+}
+
+.transfer-transactions-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.transfers-page-header {
+  padding: 8px 24px 16px;
+}
+
+.transfers-button {
+  display: flex;
+  margin-left: auto;
+  align-items: flex-end;
+
+  @media (max-width: 768px) {
+    width: 100%;
+
+    > div {
+      width: 100%;
+    }
+  }
+}

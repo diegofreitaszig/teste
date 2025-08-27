@@ -1,0 +1,123 @@
+#headerGrey {
+  background-color: rgb(227 231 240);
+  color: #2c607c;
+  font-size: 16px;
+  padding: 7px 0px 7px 0px;
+}
+#colorLabel {
+  color: #4f6c7c;
+}
+.statusPay {
+  color: #38d85d;
+  border: 2px solid #38d85d;
+  padding: 2px;
+  border-radius: 11px;
+}
+#btnTable {
+  width: 100px;
+}
+#buttonFooter {
+  max-width: 250px;
+}
+.labelCard {
+  font-size: 15px;
+}
+.tableCard {
+  margin: 0px 30px 0px 0px;
+}
+.table-responsive::-webkit-scrollbar {
+  display: none;
+}
+table.tableCard td {
+  padding: 15px;
+  color: #4f6c7c;
+}
+table.tableCard th {
+  padding: 15px 15px 0px 15px;
+}
+.spanPointer {
+  cursor: pointer;
+  text-decoration: underline;
+}
+.spanPointer:hover {
+  color: #8f44dc;
+}
+.dropdown-body {
+  background-color: #fff;
+  color: black;
+}
+
+.dropdown-content-handle {
+  z-index: 10000;
+  position: absolute;
+  padding-bottom: 20px;
+  padding-left: 5px;
+  /* padding: 10px; */
+  padding-right: 5px;
+  min-height: 200px;
+  top: -236px;
+  min-width: 90%;
+  background: #fff;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+#arrowDown {
+  margin-bottom: 9px;
+  cursor: pointer;
+  width: 14px;
+}
+
+.left-audit-modal {
+  width: 50%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  position: fixed;
+  overflow-y: auto;
+  z-index: 50000;
+  background-color: white;
+  transition: 0.5s;
+}
+
+.left-audit-modal .card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.left-audit-modal .card-header h4 {
+  font-weight: bold;
+}
+
+.audit-modal-visible {
+  display: initial;
+}
+
+.audit-modal.audit-modal-hidden,
+.audit-modal.hide {
+  right: -50%;
+}
+
+.audit-modal .card-body {
+  display: flex;
+  /* align-items: center; */
+  flex-direction: column;
+}
+
+.audit-modal .card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.audit-modal .card-header h4 {
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .table-block {
+    width: 100vw;
+    display: block;
+    overflow-x: auto;
+  }
+}

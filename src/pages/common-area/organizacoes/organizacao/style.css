@@ -1,0 +1,76 @@
+.producer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  vertical-align: top;
+  border-top: 1px solid #edf2f9;
+}
+
+.producer-row:hover {
+  background-color: #f9fbfd;
+}
+
+.producer-row .producer-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: inherit;
+}
+
+.producer-row .img-user {
+  width: 45px;
+  height: 45px;
+  margin-right: 1rem;
+}
+
+.label-switch::before,
+.label-switch::after {
+  width: 40px !important;
+}
+
+.custom-switch .custom-control-input:checked~.label-switch::after {
+  transform: translateX(1.5rem) !important;
+}
+
+.custom-switch .label-switch::after {
+  width: calc(1rem - 4px) !important;
+}
+
+.form-control.error,
+.form-control.error:focus,
+.form-control.error:hover {
+  border: 1px solid red !important;
+  outline: 0;
+}
+
+.form-control.error:focus {
+  box-shadow: inset 0 1px 1px rgba(241, 38, 38, 0.075),
+    0 0 8px rgba(255, 0, 0, 0.473) !important;
+}
+
+#user-data .row {
+  margin-bottom: 10px;
+}
+
+.img-box {
+  height: 150px;
+  text-align: left;
+  margin-top: 20px;
+}
+
+.img-box img {
+  height: 100%;
+}
+
+.header-container {
+  padding-top: 1rem;
+  padding-left: 1rem;
+}
+
+p {
+  margin-bottom: 0.5rem;
+}
+
+.card-header {
+  z-index: 0
+}

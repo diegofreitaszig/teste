@@ -1,0 +1,27 @@
+{
+  "perDay": {
+    "header": {
+      "title": "Ventas por día",
+      "text": "Esta es la página principal de tus ventas organizadas por día."
+    },
+    "dataChartLabel": {
+      "dailyValue": "Valor diario",
+      "ticketsQuantity": "Cantidad de entradas"
+    },
+    "column": {
+      "date": "Fecha",
+      "quantity": "Cantidad",
+      "total": "Total"
+    },
+    "cards": {
+      "header": "Gráfico de Ventas",
+      "sold": "Entradas vendidas",
+      "total": "Valor total",
+      "tooltip": "Ventas en un período de 15 días"
+    },
+    "placeholder": {
+      "startDate": "Fecha de inicio",
+      "endDate": "Fecha de finalización"
+    }
+  }
+}

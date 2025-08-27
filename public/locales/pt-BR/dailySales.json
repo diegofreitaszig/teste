@@ -1,0 +1,12 @@
+{
+  "header": {
+    "title": "Vendas por dia",
+    "subtitle": "Essa é a página inicial das suas vendas organizadas por dia."
+  },
+  "cardsTitles": {
+    "ticketsSold": "$t(global.tickets) vendidos",
+    "totalValue": "Valor Total",
+    "salesChart": "Gráfico de vendas",
+    "ticketsAmount": "Quantidade de ingressos"
+  }
+}

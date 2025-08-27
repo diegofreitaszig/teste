@@ -1,0 +1,286 @@
+{
+  "header": {
+    "title": "Organizations",
+    "text": "Control and create organizations to manage your event groups.",
+    "button-text": "Create organization"
+  },
+  "loading": {
+    "title": "please wait...",
+    "text": "we are loading the list of organizations :)"
+  },
+  "search": {
+    "placeholder": "Search by name, CPF, CNPJ or organization ID",
+    "button-text": "Search",
+    "filter": {
+      "title": "Filter by category",
+      "all": "All",
+      "producer": "Self-employed producer",
+      "company": "Events company",
+      "establishment": "Establishment"
+    }
+  },
+  "toast": {
+    "success": {
+      "active": "Organization successfully activated.",
+      "inactive": "Organization successfully deactivated."
+    },
+    "error": {
+      "route": "Route not found."
+    }
+  },
+  "table": {
+    "header": {
+      "name": "Name",
+      "slug": "Slug",
+      "category": "Category",
+      "logo": "Logo",
+      "actions": "Actions"
+    },
+    "body": {
+      "inactive": "inactive organization",
+      "active": "active organization",
+      "tip": {
+        "edit": "Edit",
+        "list": "Event list"
+      }
+    }
+  },
+  "pagination": {
+    "results": "Results per Page:",
+    "displaying": "Displaying {{currentPageTotal}} of {{total}}",
+    "page": "Page {{currentPage}} of {{totalPages}}"
+  },
+  "configuration": {
+    "header": {
+      "text": "Organization settings screen"
+    },
+    "first-step": {
+      "info": "Basic information",
+      "toast": {
+        "error": {
+          "fillAllFields": "Please fill in all fields to link the producer!",
+          "userAlreadyLinked": "User already linked to the organization!",
+          "userAlreadyLinkedProducer": "The user is already linked as an affiliated producer!",
+          "userAlreadyOwn": "This user is already the owner of the organization."
+        }
+      },
+      "zipCode": "ZIP Code",
+      "searchingZipCode": "Searching ZIP Code...",
+      "dontKnowMyZipCode": "I don't know my ZIP Code",
+      "address": "Street / Avenue / Address",
+      "number": "Number",
+      "neighborhood": "Neighborhood",
+      "city": "City",
+      "state": "State",
+      "complement": "Complement (optional)",
+      "navigation-text": "General",
+      "form": {
+        "header": {
+          "title": "1. Basic information.",
+          "text": "Main information of the organization."
+        },
+        "categories": {
+          "autonomous-producer": "Autonomous producer",
+          "event-company": "Event company",
+          "establishment": "Establishment",
+          "fixed-location": "Fixed location"
+        },
+        "upload-type": {
+          "banner": "banner",
+          "thumb": "thumb"
+        },
+        "card": {
+          "header": {
+            "info": "Information",
+            "comercial-and-atendant": "Commercial and service"
+          },
+          "section": {
+            "title": {
+              "owner-producer": "Responsible producer",
+              "linked-producer": "Linked producers"
+            },
+            "text": {
+              "owner-producer": "Owner information of the organization",
+              "linked-producer": "List of producers linked to this organization."
+            }
+          },
+          "field-label": {
+            "name": "Name",
+            "slug": "Slug",
+            "category": "Category",
+            "owner-document": "Owner's CPF",
+            "social-name": "Trade name",
+            "document": "CNPJ",
+            "email": "Email",
+            "last-name": "Last name",
+            "seller-name": "Seller who closed the deal",
+            "attendant-name": "Responsible attendant",
+            "regional-name": "Responsible regional",
+            "event-frequency": "Frequency of events (in days)",
+            "currency": "Sale currency",
+            "timezone": "Time zone",
+            "trust-level": "Level of trust of the organization"
+          },
+          "tip": {
+            "trust-level": "This classification changes some conditions on the transfer limit for the organization."
+          },
+          "trust-level-options": {
+            "high": "High",
+            "medium": "Medium",
+            "low": "Low"
+          },
+          "placeholder": {
+            "name": "Organization's name",
+            "owner-document": "CPF",
+            "email": "Name@example.com",
+            "social-name": "Trade name",
+            "seller-name": "Seller's name",
+            "attendant-name": "Attendant's name",
+            "regional-name": "Regional's name",
+            "event-frequency": "Number of days",
+            "currency": "Sale currency",
+            "timezone": "Time zone",
+            "category": "Select"
+          },
+          "button": {
+            "add-producer": "Add producer",
+            "save": "Save changes",
+            "next": "Proceed"
+          },
+          "validation": {
+            "required": {
+              "name": "Name is required.",
+              "category": "Category is required.",
+              "email": "Email is required.",
+              "lastName": "Last name is required.",
+              "socialName": "Social name is required.",
+              "document": "CNPJ is required.",
+              "ownerDocument": "Document must be provided.",
+              "trust-level": "The organization's trust level is required."
+            },
+            "valid": {
+              "document": "Please enter a valid document."
+            },
+            "frequency": "The event frequency must be at least 1 day."
+          }
+        }
+      }
+    },
+    "second-step": {
+      "info": "Bank accounts",
+      "toast": {
+        "error": "You need to have at least 1 bank account!"
+      },
+      "header": {
+        "title": "2. Bank accounts.",
+        "text": "List of bank accounts linked to the organization."
+      },
+      "card": {
+        "empty": "There are no registered bank accounts",
+        "add-account": "You are adding a bank account to the organization",
+        "safe-data": "Your data is safe.",
+        "button": {
+          "add-account": "Add account",
+          "next": "Proceed",
+          "save": "Save changes"
+        }
+      }
+    },
+    "third-step": {
+      "info": "Fees"
+    },
+    "create": {
+      "title": "Create organization",
+      "success": {
+        "title": "Created!",
+        "text": "Organization successfully created!"
+      }
+    },
+    "edit": {
+      "title": "Organization edition",
+      "success": {
+        "title": "Changed!",
+        "text": "Changes made successfully!"
+      }
+    },
+    "bankAccount": {
+      "title": "Add a new account",
+      "type": {
+        "checking": "Checking",
+        "savings": "Savings"
+      },
+      "label": {
+        "holderName": "Full name / Trade name",
+        "holderDocument": "Document (CPF/CNPJ)",
+        "transferBank": "Select the bank",
+        "accountType": "Account Type",
+        "agency": "Agency",
+        "account": "Account",
+        "digit": "Digit",
+        "pixCheck": "Do you want to add a PIX key for this account",
+        "pixKeyType": "Key Type",
+        "pixKey": "PIX Key"
+      },
+      "placeholder": {
+        "holderName": "Enter your full name",
+        "holderDocument": "Enter the document",
+        "transferBank": "Bank",
+        "noDigit": "No digit",
+        "pixKeyType": "Select the key type",
+        "pixKey": "Enter your PIX key"
+      },
+      "options": {
+        "phone": "Phone",
+        "document": "CPF/CNPJ",
+        "email": "E-mail",
+        "random": "Random"
+      },
+      "alert": {
+        "title": "Attention!",
+        "text": "You are adding a new account to the organization"
+      },
+      "validation": {
+        "required": {
+          "holderName": "The name is required.",
+          "holderDocument": "The document is required.",
+          "transferBank": "Selecting a bank is necessary.",
+          "accountType": "Selecting the account type is necessary.",
+          "agency": "The agency is required.",
+          "account": "The account is required.",
+          "digit": "The digit is required.",
+          "pixKey": "Selecting the key type is necessary.",
+          "pixKeyType": {
+            "key": "The key must be informed.",
+            "phone": "The phone must be informed.",
+            "email": "The email must be informed.",
+            "random": "A valid random key must be provided.",
+            "document": "The document must be informed.",
+            "default": "The PIX key is required."
+          },
+          "bank": "Selecting a bank is necessary."
+        },
+        "bankAccountMinLength": "The minimum length of a bank account is 2",
+        "bankAccountMaxLength": "The maximum length of a bank account is 12",
+        "valid": {
+          "document": "Please provide a valid document.",
+          "pixKeyType": {
+            "randomLength": "The random key must be between 32 and 36 characters long.",
+            "phone": "A valid phone number must be provided.",
+            "randomAlphanumeric": "The random key must consist of alphanumeric characters and may contain hyphens.",
+            "email": "A valid email must be provided."
+          }
+        }
+      },
+      "toast": {
+        "success": {
+          "add": "Account added!",
+          "update": "Account data updated!"
+        }
+      },
+      "button": {
+        "add": "Add account",
+        "update": "Update account data"
+      }
+    }
+  }
+}

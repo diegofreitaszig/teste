@@ -1,0 +1,51 @@
+.session-picker-overlay {
+  min-width: 182px;
+  max-height: 290px;
+  overflow-y: auto;
+  position: absolute;
+
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+  background: var(--surface-container, #fff);
+  border-radius: 8px;
+  border: 1px solid var(--border-default, #d3d2d9);
+  box-shadow: 0px 4px 16px 0px rgba(0, 0, 0, 0.08);
+
+  .session-picker-description {
+    color: var(--text-paragraph-lower-con, #525059);
+    font-family: Lato;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 120%;
+    text-transform: uppercase;
+    padding: var(--spacing-3x, 12px) 0;
+    margin: 0 var(--spacing-3x, 12px);
+    border-bottom: 1px solid var(--border-default, #d3d2d9);
+  }
+
+  button {
+    padding: var(--spacing-3x, 12px);
+    margin: 0;
+    border: none;
+    background-color: transparent;
+    text-align: left;
+    color: var(--text-label-default, #171719);
+    font-family: Lato;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 150%;
+    align-items: center;
+    display: flex;
+
+    &:hover {
+      background: var(--surface-action-secondary-hover, #eae9ed);
+    }
+
+    input[type="checkbox"] {
+      margin-right: 4px;
+    }
+  }
+}

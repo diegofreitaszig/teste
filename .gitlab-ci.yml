@@ -1,0 +1,4 @@
+include:
+  - project: "zig.tickets/autodevops"
+    ref: main
+    file: "/templates/.gitlab-ci-react-js-template-pnpm-b2b.yml"

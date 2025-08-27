@@ -1,0 +1,10 @@
+<svg width="16" height="20" viewBox="0 0 16 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="chair">
+<path id="Vector 3" d="M3.15381 3.98744V10.3404H12.8461V3.98744C12.8461 2.29333 11.8769 0.810974 10.9077 0.810974H5.09227C3.5415 0.810974 3.15381 2.92862 3.15381 3.98744Z" stroke="white" stroke-width="1.5"/>
+<path id="Vector 4" d="M1.67386 13.1487L2.72942 10.9134C2.89462 10.5636 3.24679 10.3404 3.63367 10.3404H12.3663C12.7532 10.3404 13.1054 10.5636 13.2706 10.9134L14.3261 13.1487C14.6394 13.812 14.1555 14.5757 13.4219 14.5757H2.57811C1.84452 14.5757 1.36061 13.812 1.67386 13.1487Z" stroke="white" stroke-width="1.5"/>
+<path id="Vector 5" d="M4.23071 18.811V14.5757" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+<path id="Vector 7" d="M6.38464 10.3404L6.38464 0.810974" stroke="white" stroke-width="1.5"/>
+<path id="Vector 8" d="M9.61536 10.3404L9.61536 0.810974" stroke="white" stroke-width="1.5"/>
+<path id="Vector 6" d="M11.7692 18.811V14.5757" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+</g>
+</svg>

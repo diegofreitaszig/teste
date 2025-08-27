@@ -1,0 +1,13 @@
+# __________.__    ____  ___________.__          __             __           
+# \____    /|__|  / ___\ \__    ___/|__|  ____  |  | __  ____ _/  |_  ______ 
+#   /     / |  | / /_/  >  |    |   |  |_/ ___\ |  |/ /_/ __ \\   __\/  ___/ 
+#  /     /_ |  | \___  /   |    |   |  |\  \___ |    < \  ___/ |  |  \___ \  
+# /_______ \|__|/_____//\/\|____|   |__| \___  >|__|_ \ \___  >|__| /____  > 
+#         \/           \/\/                  \/      \/     \/           \/  
+
+#    Oba, oba! Muito prazer te receber aqui. Você deve ser um curioso (ou deve estar perdido) para ter que ler nosso robots.txt. Bom, provavelmente não há nada de outro mundo aqui...
+#    Se você é um ser humano que está lendo esse documento, você pode estar interessado em trabalhar em uma empresa que tem muitos problemas interessantes para resolver. Nesse caso, veja nossas vagas: https://www.linkedin.com/jobs/search/?currentJobId=3713141381&keywords=zig.%20the%20global%20funtech&origin=BLENDED_SEARCH_RESULT_CARD_NAVIGATION
+#    Obrigado por ter aparecido e nos vemos na próxima indexação!
+
+User-agent: *
+Disallow: /

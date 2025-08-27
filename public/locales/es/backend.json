@@ -1,0 +1,11 @@
+{
+  "onlineSales": "ventas en línea",
+  "online": "en línea",
+  "posSales": "ventas en punto de venta",
+  "boxOfficePos": "punto de venta de taquilla",
+  "producerPos": "punto de venta del productor",
+  "promoter": "promotor",
+  "ERR_SAME_CODE": "Este evento ya tiene un {{param}} con este código.",
+  "ERR_SAME_USER": "Este {{param}} ya está registrado para este evento.",
+  "SESSION_HAS_ORDERS": "Esta sesión tiene ventas. No se puede eliminar."
+}

@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:wght@700&display=swap");
+
+.page-header-container {
+  font-family: "Lato", serif;
+  margin: -40px 0 0 0;
+  padding: 1rem 1.7rem 1rem 1.7rem;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background-color: #fff;
+}
+
+.page-header-titles-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.page-header-title {
+  color: #171719;
+  font-family: Lato;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 150%;
+}
+
+.page-header-subtitle {
+  color: #525059;
+  font-family: Lato;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+@media (max-width: 768px) {
+  .page-header-container {
+    gap: 24px;
+  }
+  .page-header-titles-container {
+    width: 100%;
+    text-align: start;
+  }
+  .page-header-subtitle {
+    text-align: start;
+  }
+}

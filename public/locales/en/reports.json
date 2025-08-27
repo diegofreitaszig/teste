@@ -1,0 +1,27 @@
+{
+  "perDay": {
+    "header": {
+      "title": "Sales per day",
+      "text": "This is the home page of your sales organized by day."
+    },
+    "dataChartLabel": {
+      "dailyValue": "Daily value",
+      "ticketsQuantity": "Number of tickets"
+    },
+    "column": {
+      "date": "Date",
+      "quantity": "Quantity",
+      "total": "Total"
+    },
+    "cards": {
+      "header": "Sales Chart",
+      "sold": "Tickets sold",
+      "total": "Total value",
+      "tooltip": "Sales over a 15-day period"
+    },
+    "placeholder": {
+      "startDate": "Start date",
+      "endDate": "End date"
+    }
+  }
+}

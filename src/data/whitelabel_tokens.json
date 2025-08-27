@@ -1,0 +1,26 @@
+{
+  "uniticket": {
+    "PRIMARY_COLOR_LIGHT": "#b947bf",
+    "PRIMARY_COLOR_PURE": "#782D7D",
+    "PRIMARY_COLOR_DARK": "#3b163d",
+    "PRIMARY_COLOR_CONTRAST": "#ffffff",
+    "SECONDARY_COLOR_LIGHT": "#6e84a3",
+    "SECONDARY_COLOR_PURE": "#1b3051",
+    "SECONDARY_COLOR_DARK": "#303130",
+    "NEW_PRIMARY_COLOR_PURE": "#782D7D",
+    "WHITELABEL_SLUG": "uniticket",
+    "BRAND_NAME": "UniTicket"
+  },
+  "zigtickets": {
+    "PRIMARY_COLOR_LIGHT": "#0050c3",
+    "PRIMARY_COLOR_PURE": "#002d8c",
+    "PRIMARY_COLOR_DARK": "#002d8c",
+    "PRIMARY_COLOR_CONTRAST": "#ffffff",
+    "SECONDARY_COLOR_LIGHT": "#002d8c",
+    "SECONDARY_COLOR_PURE": "#002d8c",
+    "SECONDARY_COLOR_DARK": "#002d8c",
+    "NEW_PRIMARY_COLOR_PURE": "#1C70E9",
+    "WHITELABEL_SLUG": "zigtickets",
+    "BRAND_NAME": "Zig"
+  }
+}

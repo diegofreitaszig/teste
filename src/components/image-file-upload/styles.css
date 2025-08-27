@@ -1,0 +1,7 @@
+.upload-image {
+  border-radius: .375rem;
+  width: 64px;
+  height: 64px;
+  background-size: cover;
+  margin: 0 auto;
+}

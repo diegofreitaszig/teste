@@ -1,0 +1,478 @@
+.btn-checkin {
+  width: auto !important;
+  background-color: #2c7be5 !important;
+  border-color: #2c7be5 !important;
+}
+
+.btn-checkin:hover {
+  background-color: #2569c3 !important;
+  border-color: #2569c3 !important;
+}
+
+#modal-sectors {
+  width: 450px;
+  max-width: 95%;
+}
+
+.config-tag-title {
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 27px;
+  text-align: left;
+  color: #12263f;
+  margin-bottom: 4px;
+}
+
+.config-tag-subtitle {
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  text-align: left;
+  color: #4f6c7c;
+}
+
+.config-tag-label {
+  color: #12263f;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  text-align: left;
+  margin-bottom: 4px;
+}
+
+.card-preview-tag {
+  background-color: #edf2f9;
+  min-width: 724px;
+  min-height: 180px;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.preview-text {
+  font-size: 12px;
+  font-weight: 400;
+  line-height: 12px;
+  text-align: left;
+  color: #4f6c7c;
+}
+
+.tag-preview {
+  min-width: 386.89px;
+  min-height: 116.48px;
+  gap: 4px;
+  background-color: #fff !important;
+  box-shadow: 0px 5.46px 21.84px 0px #00000014;
+}
+
+.tag-preview.preview-without-shadow {
+  box-shadow: none;
+}
+
+#custom-tag-card {
+  max-width: 724px;
+}
+
+.card-alert {
+  width: 449px;
+  height: 120px;
+  background: rgba(205, 250, 255, 0.5) !important;
+  border: none;
+}
+
+.card-alert-title {
+  color: #004b78;
+  font-family: Lato;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%;
+}
+
+.card-alert-text {
+  color: #3a3940;
+  font-family: Lato;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%;
+}
+
+.swal2-cancel {
+  color: #0050c3;
+  background-color: transparent;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0.5px;
+  border-radius: 4px;
+  border: 1px solid #0050c3;
+  display: flex;
+  padding: 8px 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+.swal2-confirm {
+  color: #fff;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 24px;
+  letter-spacing: 0.5px;
+  border-radius: 4px;
+  border: 1px solid #f53c5a;
+  background-color: #f53c5a;
+  display: flex;
+  padding: 8px 16px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  margin-left: 1rem;
+}
+
+@media screen and (max-width: 768px) {
+  #page-participants .ktMXMg {
+    display: block;
+  }
+
+  .btn-checkin span {
+    display: none;
+  }
+
+  #page-participants .uSaoC:nth-child(3) {
+    display: none;
+  }
+
+  #page-participants .rdt_TableRow .rdt_TableCell:nth-child(3) {
+    display: none;
+  }
+
+  #details-code-user {
+    cursor: pointer;
+  }
+
+  .drag-vertical {
+    transform: rotate(90deg);
+  }
+
+  .card-alert {
+    width: 100%;
+    height: 160px;
+    background: rgba(205, 250, 255, 0.5) !important;
+    border: none;
+  }
+
+  .swal2-confirm,
+  .swal2-cancel {
+    width: 100%;
+    margin: 0 0 0.755rem 0;
+  }
+}
+
+.details-code-participantes {
+  cursor: pointer;
+  height: 55px;
+}
+
+.checkin_result {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-content: center;
+  flex-flow: column;
+  z-index: 10;
+}
+
+.checkinSuccess {
+  background-color: #00d97e;
+}
+
+.checkinError {
+  background-color: #e63757;
+}
+
+.checkin_result .checkin_content {
+  text-align: center;
+  margin-top: -50px;
+}
+
+.checkin_result .checkin_content svg {
+  font-size: 5rem;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.checkin_result h1 {
+  color: #fff;
+  font-weight: 100;
+  text-align: center;
+  font-size: 1.5rem;
+  padding: 0 1rem;
+}
+
+.checkin_result button {
+  background-color: transparent;
+  border: 2px solid white;
+  border-radius: 100px;
+  font-size: 1.5rem;
+  padding: 0.25rem 2rem;
+  position: absolute;
+  width: 80%;
+  left: 10%;
+  bottom: 120px;
+  position: absolute;
+  color: #fff;
+}
+
+#camera_bg,
+#input_bg {
+  height: 100%;
+  width: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+/* CAMERA BG */
+#camera_bg {
+  background: #4f6c7c;
+}
+
+#camera_bg #qr_mask #qrmask-frame {
+  position: absolute;
+  width: 250px;
+  height: 250px;
+  left: calc(50% - 125px);
+  top: calc(50% - 125px);
+  border: 4px solid #00a7e5;
+  z-index: 10;
+}
+
+#camera_bg #qr_mask .qrmask-bg {
+  background: #00000085;
+  position: absolute;
+  z-index: 10;
+}
+
+#camera_bg #qr_mask #qrmask-top,
+#camera_bg #qr_mask #qrmask-bottom {
+  width: 100%;
+  height: calc(50% - 125px);
+  left: 0;
+}
+
+#camera_bg #qr_mask #qrmask-left,
+#camera_bg #qr_mask #qrmask-right {
+  height: 250px;
+  width: calc(50% - 125px);
+  top: calc(50% - 125px);
+}
+
+#camera_bg #qr_mask #qrmask-top {
+  top: 0;
+}
+
+#camera_bg #qr_mask #qrmask-bottom {
+  bottom: 0;
+}
+
+#camera_bg #qr_mask #qrmask-left {
+  left: 0;
+}
+
+#camera_bg #qr_mask #qrmask-right {
+  right: 0;
+}
+
+#camera_bg .qr_reader div {
+  display: none;
+}
+
+#input_bg {
+  background: #00a7e5;
+}
+
+#btn-inputmode {
+  position: relative;
+  width: 300px;
+  margin: 0;
+}
+
+#btn-inputmode input {
+  height: 60px;
+  padding: 0.25rem 70px 0.25rem 1.5rem;
+  font-size: 1.25rem;
+}
+
+#btn-inputmode button {
+  position: absolute;
+  top: 7px;
+  right: 1rem;
+  width: 45px;
+  height: 45px;
+  border-radius: 40px !important;
+  font-size: 1.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#btn-inputmode button svg {
+  margin: 0 !important;
+}
+
+#validacao_header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 2rem;
+  z-index: 2;
+  text-align: center;
+}
+
+#validacao_header h2 {
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  color: white;
+}
+
+#validacao_header p {
+  color: white !important;
+  font-size: 0.8rem;
+}
+
+#validacao_header svg {
+  margin-left: 1rem;
+  font-size: 1.5rem;
+}
+
+#btn-scanclose {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  z-index: 3;
+  width: 50px;
+  height: 50px;
+  font-size: 1.5rem;
+  color: white;
+  background-color: #98afbc;
+  border: none;
+}
+
+#btn-scanclose svg {
+  margin: 0;
+}
+
+#btn-scanmode {
+  position: absolute;
+  z-index: 3;
+  width: 300px;
+  left: 50%;
+  bottom: 50px;
+  margin-left: -150px;
+  color: #4f6c7c !important;
+  background: white !important;
+  font-weight: bold;
+  padding: 0.75rem 0;
+}
+
+.qr_reader,
+.qr_reader section {
+  height: 100% !important;
+  padding-top: 0 !important;
+}
+
+.qr_reader section div {
+  box-shadow: rgb(44 123 229) 0px 0px 0px 5px inset !important;
+  border: 75px solid rgba(0, 0, 0, 0.3) !important;
+}
+
+#page-participants .card-participante button:disabled {
+  background: #aab1b9 !important;
+  border: none !important;
+}
+
+.icon-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.select-info {
+  font-weight: 700;
+  color: #4f6c7c;
+  font-size: 12px;
+}
+
+.tag-preview p {
+  font-weight: 700;
+  color: #000;
+}
+
+.print-test,
+.print-test:hover {
+  color: #2c7be5;
+  font-weight: 700;
+  border: 1px solid #2c7be5;
+}
+
+.save-tag,
+.save-tag:hover {
+  color: #ffff;
+  font-weight: 700;
+  width: 94px;
+  height: 40px;
+  background: #2c7be5;
+}
+
+.save-tag:disabled {
+  background: #95aac9;
+}
+
+.tag-buttons {
+  gap: 15px;
+}
+
+.tag-fields-items {
+  min-width: 80px;
+  max-width: 240px;
+  min-height: 80px;
+}
+
+.print-tag-button {
+  background-color: transparent;
+  border: none;
+}
+
+#print-tag-icon {
+  width: 15px;
+  height: 15px;
+  color: #6e84a3;
+}
+
+@media screen and (min-width: 768px) {
+  .icon-drag-container {
+    padding-top: 2.2rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .card-preview-tag {
+    min-width: 100px;
+  }
+
+  .tag-preview {
+    margin: 8px;
+    min-width: 100%;
+    background-color: #fff !important;
+  }
+}

@@ -1,0 +1,43 @@
+.title-published {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 52px;
+  text-align: center;
+  color: #2c7be5;
+  max-width: 40rem;
+}
+
+.information-published {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 23.8px;
+  text-align: center;
+  color: #495057;
+}
+
+.logo-container {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 1rem;
+}
+
+.buttons-container-published {
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .buttons-container-published {
+    flex-direction: column-reverse;
+  }
+  .mobile {
+    width: 100%;
+  }
+  .title-published {
+    font-size: 28px;
+    line-height: 36.4px;
+  }
+}

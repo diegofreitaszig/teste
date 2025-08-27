@@ -1,0 +1,261 @@
+.promoCode {
+  padding-left: 12px;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+
+  span {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+
+  button {
+    display: flex;
+    border: none;
+    background: none;
+    cursor: pointer;
+    margin-top: -2px;
+  }
+}
+
+.promoCodeTitle {
+  width: 100%;
+  padding-left: 40px;
+  display: flex;
+}
+
+.rowAction {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+}
+
+.span-disabled {
+  color: #767380;
+}
+
+.arrow-disabled {
+  svg {
+    path {
+      stroke: #767380;
+    }
+  }
+}
+
+.empty-state-container {
+  margin-top: -1px;
+  background: #fff;
+  border: 1px solid #eae9ed;
+  border-radius: 0 0 8px 8px;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tag {
+  color: var(--text-label-default, #171719);
+  text-align: center;
+  font-family: Lato;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 120%;
+  padding: 2px 8px;
+  border-radius: 1000px;
+  width: fit-content;
+  display: inline-flex;
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tag-ativo {
+  background: #cef2e5;
+  text-transform: uppercase;
+  color: #00422a;
+}
+
+.tag-expirado {
+  color: #694c00;
+  text-transform: uppercase;
+  background: #ffeab5;
+}
+
+.tag-esgotado {
+  background: #d3d2d9;
+  text-transform: uppercase;
+}
+
+.tag-aguardando {
+  color: #00145f;
+  text-transform: uppercase;
+
+  background: #c8e6fa;
+}
+
+.header-wrapper {
+  position: relative;
+  padding: 8px 0;
+}
+
+.header-content,
+.filter-content {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+  width: 100%;
+}
+
+.filter-content {
+  justify-content: center;
+}
+
+.sort-arrow {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 4px;
+}
+
+.column-active {
+  border-bottom: 2px solid #007bff !important;
+}
+
+.action-button-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+}
+
+.compact-action-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.promotional-code-table {
+  /* Ajustes específicos para a coluna de ações */
+  th:last-child {
+    text-align: center !important;
+    padding: 8px !important;
+  }
+
+  td:last-child {
+    text-align: center !important;
+    padding: 8px !important;
+  }
+
+  /* Ajustes globais para todas as células da tabela */
+  th,
+  td {
+    vertical-align: middle !important;
+  }
+
+  /* Ajustes específicos para a última coluna */
+
+  /* Ajuste para a coluna de status */
+  td .tag {
+    margin: 0 auto;
+  }
+}
+
+.new-table-data {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.promotional-code-skeleton td {
+  padding: 16px 8px !important;
+  border-bottom: 1px solid #eae9ed;
+  vertical-align: middle;
+}
+
+.promotional-code-skeleton td:first-child {
+  width: 35%;
+  padding-left: 40px !important;
+}
+
+.promotional-code-skeleton td:nth-child(2) {
+  width: 15%;
+}
+
+.promotional-code-skeleton td:nth-child(3) {
+  width: 20%;
+}
+
+.promotional-code-skeleton td:nth-child(4) {
+  width: 20%;
+}
+
+.promotional-code-skeleton td:last-child {
+  width: 10%;
+}
+
+.promotional-code-skeleton .react-loading-skeleton {
+  background-color: #eae9ed;
+
+  &::after {
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.6),
+      transparent
+    );
+  }
+}
+
+.promotional-code-empty-state {
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  border-radius: 8px;
+  margin-top: -1px;
+}
+
+.promotional-code-empty-state td {
+  height: 100%;
+  background: #ffffff;
+}
+
+.promotional-code-empty-state .empty-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 16px;
+}
+
+.promotional-code-empty-state .empty-data h3 {
+  color: #171719;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.promotional-code-empty-state .empty-data p {
+  color: #6c6b78;
+  font-size: 14px;
+  text-align: center;
+  margin: 0;
+  max-width: 280px;
+}
+
+.header-empty-state {
+  color: #6c6b78 !important;
+  font-weight: 400 !important;
+  border-bottom: 1px solid #eae9ed !important;
+}
+
+.header-empty-state:first-child {
+  padding-left: 40px !important;
+}

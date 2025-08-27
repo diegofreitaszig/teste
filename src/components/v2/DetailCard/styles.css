@@ -1,0 +1,88 @@
+.detail-card-wrapper {
+  flex: 1;
+  display: flex;
+  gap: 16px;
+  justify-content: left;
+  flex-direction: column;
+  padding: 16px 20px 16px 20px;
+  border-radius: 10px;
+  border: 1px solid #edf2f9;
+  background: #fff;
+  box-shadow: 0px 2px 4px 0px rgba(0, 0, 0, 0.08);
+
+  .detail-card-title {
+    color: var(--text-paragraph-default, #2f2e33);
+    font-family: Lato;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    svg {
+      width: 14px;
+      height: 14px;
+      path {
+        fill: #1c70e9;
+      }
+    }
+  }
+
+  .detail-card-tooltip {
+    max-width: 240px;
+
+    &:after {
+      left: 0;
+      transform: translateX(-220px);
+    }
+
+    span {
+      color: var(--primary-color-primary-lightest, #c8e6fa);
+      font-family: Roboto;
+      font-size: 11px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 16px;
+    }
+  }
+
+  .first-skeleton {
+    width: 50% !important;
+  }
+
+  .detail-card-content {
+    color: var(--text-action, #1c70e9);
+    font-family: Lato;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 100%;
+  }
+
+  .detail-card-subtitle {
+    color: var(--text-paragraph-lower-con, #525059);
+    font-family: Lato;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+
+    p {
+      color: var(--text-paragraph-lower-con, #525059);
+      font-family: Lato;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 150%; /* 21px */
+    }
+  }
+
+  @media (max-width: 768px) {
+    .first-skeleton {
+      width: 100% !important;
+    }
+  }
+}

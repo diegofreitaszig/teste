@@ -1,0 +1,9 @@
+.dateRangePickerWrapper {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+
+  > div {
+    width: 160px;
+  }
+}

@@ -1,0 +1,64 @@
+#register-establishment .btn-secondary{
+    width: 100%;
+}
+#register-establishment .input-group-text{
+    font-size: 0.75rem;
+}
+.type-cards button{
+    width: 100%;
+    text-align: left;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #495057;
+    background-color: #dae0e5;
+    margin-bottom: 0.5rem;
+}
+.type-cards button img{
+    max-width: 1.8rem;
+    max-height: 1rem;
+    margin-right: 0.5rem;
+}
+
+.btn-type{
+    width: 100%;
+    background: #F1F9F9;
+    border: 2px solid #F1F9F9;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    background: #F1F9F9;
+    color: #8FA5B2;
+    padding: 0 0.35rem !important;
+    height: 35px;
+}
+.btnGroup{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.btnClass{
+    width: 100%;
+}
+.btnClass img{
+    width: 25px;
+    filter: invert(60%) sepia(26%) saturate(208%) hue-rotate(158deg) brightness(101%) contrast(94%);
+}
+.btnClass.active .btn-type{
+    background-color: #22EE98;
+    border-color: #00D97E;
+    color: white;
+}
+.btnClass.active img{ 
+    filter: brightness(1000%) !important;
+}
+.btnGroup .payment-delete{
+    position: absolute;
+    color: #6e84a3;
+    right: 1.5rem;
+    cursor: pointer;
+}
+.btnClass.active .payment-delete{
+    color: white !important;
+}
+.btnGroup .payment-delete:hover{
+    color: #e63757;
+}

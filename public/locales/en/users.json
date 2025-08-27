@@ -1,0 +1,114 @@
+{
+  "header": {
+    "title": "Users",
+    "text": "Manage the users registered in the system.",
+    "btnText": "Create user"
+  },
+  "searchBar": {
+    "placeholder": "Search by Name, CPF, Phone, or Email",
+    "btnText": "Search"
+  },
+  "table": {
+    "name": "Name",
+    "email": "Email",
+    "status": "Status",
+    "actions": "Actions",
+    "active": "Active",
+    "deactivated": "Deactivated",
+    "user": "User",
+    "editButton": {
+      "tooltip": "Edit"
+    },
+    "userStatusUpdated": "User {{status}} successfully!",
+    "passReset": {
+      "tooltip": "Reset Password",
+      "confirmModal": {
+        "title": "Send password reset email?",
+        "text": "Upon confirmation, a link to reset the password will be sent to the email",
+        "confirm": "Send email",
+        "deny": "Cancel",
+        "success": "Password sent to the user's email!",
+        "error": "Error"
+      }
+    },
+    "emptyState": "We couldn't find any results for this search"
+  },
+  "pagination": {
+    "perPage": "Results per Page:",
+    "showing": "Showing {{perPage}} of {{total}}",
+    "page": "Page {{firstPage}} of {{lastPage}}"
+  },
+  "loading": "please wait...",
+  "modal": {
+    "edit": {
+      "title": "Edit User",
+      "buttonText": "Save"
+    },
+    "create": {
+      "title": "Register User",
+      "buttonText": "Register"
+    },
+    "firstStep": {
+      "title": "1. Required Fields",
+      "email": {
+        "label": "Email",
+        "placeholder": "example@youremail.com",
+        "tip": "An email with password creation instructions will be sent to the provided address."
+      },
+      "name": "Name",
+      "lastName": "Last Name",
+      "gender": "Gender",
+      "generateQrCode": "Generate QR Code",
+      "recovery": {
+        "mainText": "Send password reset",
+        "loadingText": "Sending..."
+      },
+      "genderSelector": {
+        "placeholder": "Select",
+        "feminine": "Female",
+        "masculine": "Male",
+        "nonBinary": "Non-Binary",
+        "notInform": "Not informed"
+      }
+    },
+    "secondStep": {
+      "title": "2. Optional Data",
+      "document": "CPF or CNPJ",
+      "phone": "Phone",
+      "zipcode": "ZIP Code",
+      "street": "Street",
+      "number": "Number",
+      "neighborhood": "Neighborhood",
+      "secondeAddressLine": "Additional Address Information",
+      "city": "City",
+      "state": "State"
+    },
+    "thirdStep": {
+      "title": "3. Risk Data",
+      "forceThreeDs": "Next purchase with 3DS"
+    },
+    "recovery": {
+      "title": "Send password reset to the new email provided?",
+      "text": "To send the password reset link to the new email address {{email}}, you first need to save the changes made on the page. What would you like to do?",
+      "confirmBtn": "Save changes and send",
+      "cancelBtn": "Cancel"
+    }
+  },
+  "container": {
+    "error": {
+      "requiredFields": "Fill in the required basic fields",
+      "invalid": "Invalid {{method}}!",
+      "generic": "An error occurred. Please try again.",
+      "internal": "An internal error occurred, please try again.",
+      "mailTaken": "Email already registered to another user",
+      "passwordConfirm": "Password fields must match!",
+      "register": "User not registered, please check the form",
+      "oops": "Oops!"
+    },
+    "success": {
+      "mailSent": "Password reset email sent successfully!",
+      "edit": "User successfully updated!",
+      "create": "User successfully registered!"
+    }
+  }
+}

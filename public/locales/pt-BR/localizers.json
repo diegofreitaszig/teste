@@ -1,0 +1,18 @@
+{
+  "localizers": "Localizadores",
+  "subtitle": "Detalhamento de dados e criação de localizadores.",
+  "selectYourSector": "Selecione o setor para criar os localizadores:",
+  "typeAmountLabel": "Digite a quantidade de localizadores a serem criados:",
+  "typeAmount": "Digite a quantidade",
+  "createLocalizers": "Criar localizadores",
+  "sector": "Setor",
+  "totalAmount": "Quantidade total",
+  "usedAmount": "Utilizados",
+  "exportLocalizers": "Exportar localizadores",
+  "notFound": "Nenhum Localizador encontrado",
+  "creationSuccess": "Localizadores criados com sucesso!",
+  "errorExporting": "Ocorreu um erro ao exportar os localizadores.",
+  "errorListing": "Ocorreu um erro ao listar os localizadores. Por favor, tente novamente",
+  "errorMissingSector": "Setor para criação de localizadores não informado.",
+  "errorInvalidQuantity": "A quantidade informada é nula ou superior a 10.000 localizadores."
+}

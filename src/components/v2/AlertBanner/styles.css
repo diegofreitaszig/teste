@@ -1,0 +1,85 @@
+.alert-banner {
+  width: 100%;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  gap: 8px;
+  justify-content: space-between;
+}
+
+.alert-banner.hidden {
+  display: none;
+}
+
+.warning-alert-banner {
+  background-color: #ffeab5;
+}
+
+.danger-alert-banner {
+  background-color: #ffe1d7;
+}
+
+.info-alert-banner {
+  background-color: #c8e6fa;
+}
+
+.success-alert-banner {
+  background-color: #cef2e5;
+}
+
+.info-purple-alert-banner {
+  background-color: #f3ecf8;
+}
+
+.alert-banner-message {
+  color: #525059;
+
+  /* base/paragraph/sm */
+  font-family: Lato;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 150%; /* 21px */
+}
+
+.alert-banner-title {
+  color: #171719;
+
+  /* base/label/sm */
+  font-family: Lato;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 150%; /* 21px */
+}
+
+.alert-banner-content {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.alert-banner-title-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.alert-banner-title-container h3 {
+  margin: 0px;
+}
+
+.alert-banner-close-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.alert-banner--info-purple {
+  path {
+    fill: #600ea3;
+  }
+}

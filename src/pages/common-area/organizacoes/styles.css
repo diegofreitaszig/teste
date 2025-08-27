@@ -1,0 +1,37 @@
+/* TABLE CONFIG */
+#page-organizations .ktMXMg {
+    display: block;
+}
+
+#page-organizations .borqHO,
+#page-organizations .cGTTMH {
+    min-width: 275px;
+}
+
+#page-organizations .event-img {
+    width: 40px;
+    height: 40px;
+    margin-left: 0px;
+}
+
+.category-filter .select__control.css-1pe47xm-control {
+    min-height: 48px;
+}
+
+@media screen and (max-width: 768px) {
+    #page-organizations .hCbDYs {
+        display: none;
+    }
+
+    .rdt_TableHeadRow #column-undefined {
+        display: none;
+    }
+
+    #page-organizations .cGTTMH {
+        display: none;
+    }
+
+    .category-filter {
+        width: 100% !important;
+    }
+}

@@ -1,0 +1,155 @@
+{
+  "login": {
+    "sessionExpired": "Your session has expired. Please log in again.",
+    "title": "Log into your account",
+    "text": "Connect to access the Tickets panel.",
+    "invalidToken": "The code is incorrect.", 
+    "expiredToken": "The code has expired. Resend and try again.",
+    "placeholder": {
+      "email": "Enter your email",
+      "password": "Type your password"
+    },
+    "resendToken": "Resend code",
+    "alert": {
+      "tooManyRequests": "Too many login attempts. Please try again later.",
+      "resendToken": "Code resent! If you can't find it, check the spam folder."
+      },
+    "notFound": "User or password not found",
+    "forgottenPassword": "I forgot my password",
+    "noAccount": "Don't have an account?",
+    "navLink": "Register",
+    "button": "Continue",
+    "enter": "Enter",
+    "twoFactorTitle": "We sent a code to your email",
+    "twoFactorText": "Enter the 6-digit code we sent to your email below",
+    "back": "Back",
+    "needHelp": "Need help?",
+    "talkToUs": "Talk to us",
+    "forgot": {
+      "title": "Reset your password",
+      "text": "We will send an email with instructions to change your password.",
+      "alert": {
+        "notFound": "User not found.",
+        "emailSent": "Email sent for access recovery."
+      },
+      "button": "Send",
+      "navLink": "Log into the platform"
+    },
+    "emailValidation": "Include an \"@\" in the email address. \"{{email}}\" is missing an \"@\"."
+  },
+  "register": {
+    "title": "Register",
+    "text": "Enter your data and create your account on the Tickets panel.",
+    "input": {
+      "label": {
+        "firstName": "Name",
+        "lastName": "Last Name",
+        "email": "E-mail",
+        "birthday": "Date of Birth",
+        "phone": "Phone",
+        "language": "Default Language",
+        "password": "Password",
+        "confirmPassword": "Confirm Password"
+      },
+      "placeholder": {
+        "firstName": "Enter your name",
+        "lastName": "Enter your last name",
+        "email": "Enter your email",
+        "birthday": "Date of Birth",
+        "phone": "Type the number",
+        "password": "Type the password",
+        "confirmPassword": "Type the password again"
+      }
+    },
+    "validationErrors": {
+      "email": {
+        "invalid": "The informed email must be valid.",
+        "required": "Email is required."
+      },
+      "birthdate": "The date is required.",
+      "phone": {
+        "invalid": "Please enter a valid number.",
+        "required": "The phone number is required."
+      },
+      "firstName": {
+        "required": "Name is required.",
+        "minLength": "Must contain at least one character",
+        "maxLength": "The name cannot contain more than 200 characters",
+        "pattern": "The name should not contain special characters"
+      },
+      "lastName": {
+        "required": "Last name is required.",
+        "pattern": "The last name should not contain special characters"
+      },
+      "password": {
+        "required": "Password is required.",
+        "minLength": "The password must have at least 6 characters",
+        "matches": "The password does not meet the requirements.",
+        "pattern": "No sequence of numbers e.g. 123 etc.."
+      },
+      "confirmPassword": {
+        "required": "Password confirmation is required",
+        "matches": "Passwords must match"
+      }
+    },
+    "requirements": {
+      "date": "The date cannot be greater than the current date.",
+      "title": "Your password must contain:",
+      "minLength": "At least 6 characters",
+      "upperCase": "Uppercase letters",
+      "lowerCase": "Lowercase letters",
+      "number": "At least one number",
+      "special": "At least one special character",
+      "sequence": "No sequence of numbers e.g. 123 etc.."
+    },
+    "toast": {
+      "success": "User created successfully!"
+    },
+    "button": {
+      "register": "Proceed"
+    }
+  },
+  "complete": {
+    "title": "Hello, {{username}}! Complete your registration",
+    "text": "You already have a registration on our platform! To enable you as an event organizer, we just ask you to provide us with a few more details to set up your account, it's quick :)",
+    "label": {
+      "document": "CPF (Brazilian ID)",
+      "address": "Address",
+      "number": "Number",
+      "complement": "Complement"
+    },
+    "placeholder": {
+      "document": "Enter your CPF",
+      "address": "Search address",
+      "number": "Number",
+      "complement": "Complement"
+    },
+    "terms": {
+      "textStart": "By registering, I agree with the",
+      "link": "Terms and Conditions and Privacy Policy",
+      "textFinish": "of the platform."
+    },
+    "document": {
+      "valid": "Valid CPF",
+      "invalid": "This CPF is incorrect or is already in use on the platform"
+    },
+    "error": {
+      "invalidNumber": "Please enter the number",
+      "uncheckedTerms": "You must agree before proceeding"
+    },
+    "toast": {
+      "loginSuccess": "User created successfully!",
+      "documentInvalid": "Enter a valid CPF",
+      "loginError": "The CPF needs to be unique and valid!"
+    },
+    "button": "Proceed"
+  },
+  "global": {
+    "errors": {
+      "somethingWentWrong": ""
+    }
+  },
+  "emailSent": "Email sent!",
+  "ifExists": "If an account exists with the provided email <strong>{{email}}</strong>, follow the password recovery instructions sent to it.",
+  "inCase": "If you don’t receive it within a few minutes, remember to check your spam folder."
+}

@@ -1,0 +1,54 @@
+{
+  "header": "Preferências",
+  "section": {
+    "panel": "Configurações do Painel",
+    "marketplace": "Configurações do Marketplace",
+    "communication": "Comunicações"
+  },
+  "card": {
+    "title": {
+      "language": "Idioma do painel",
+      "marketplaceLanguage": "Idioma do marketplace",
+      "currency": "Moeda padrão / Currency",
+      "timezone": "Fuso horário",
+      "news": "Receber comunicações de novidades de produto",
+      "general": "Receber comunicações gerais da Zig",
+      "newFeatures": "Participar de testes e receber contatos sobre novas features beta no produto"
+    },
+    "text": {
+      "language": "Ajusta o idioma padrão do painel para todos os perfis vinculados, mas cada usuário pode também alterar individualmente seu idioma.",
+      "marketplaceLanguage": "Ajusta o idioma padrão do marketplace para todos os perfis vinculados, mas cada usuário pode também alterar individualmente seu idioma.",
+      "currency": "Moeda que será usada nas vendas da página do evento.",
+      "timezone": "Fuso aplicado ações do evento, como abertura e fechamento de vendas."
+    },
+    "toggleStatus": {
+      "on": "Ativo",
+      "off": "Inativo"
+    }
+  },
+  "alert": {
+    "title": {
+      "backofficeLanguage": "Idioma do painel",
+      "currency": "Moeda padrão / Currency",
+      "timezone": "Fuso horário",
+      "marketplaceLanguage": "Idioma do marketplace"
+    },
+    "text": "As alterações feitas aqui afetarão todos os usuários do painel.",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar"
+  },
+  "toast": {
+    "success": {
+      "backofficeLanguage": "Idioma do painel alterado com sucesso",
+      "currency": "Moeda padrão alterada com sucesso",
+      "timezone": "Fuso horário alterado com sucesso",
+      "marketplaceLanguage": "Idioma do marketplace alterado com sucesso"
+    },
+    "error": {
+      "backofficeLanguage": "Erro ao alterar idioma do painel",
+      "currency": "Erro ao alterar moeda padrão",
+      "timezone": "Erro ao alterar fuso horário",
+      "marketplaceLanguage": "Erro ao alterar idioma do marketplace"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+.dropdown-events.event-drop {
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+  box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 12%);
+  border-radius: 0 0 7px 7px;
+  transition: all 0.2s;
+}
+.dropdown-events-items {
+  padding-top: 2px;
+}
+.dropdown-events-items:hover {
+  cursor: pointer;
+  background-color: #600ea3;
+  color: #fff;
+}
+
+.dropdown-events-items:last-child:hover {
+  border-radius: 0 0px 7px 7px;
+}
+.card-userFraud {
+  background-color: #fff;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.table-label {
+  background-color: #95aac9;
+  color: #fff;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+.button-expand {
+  background-color: transparent;
+  border: none;
+  color: #600ea3;
+}
+
+.td-button {
+  text-align: end;
+}

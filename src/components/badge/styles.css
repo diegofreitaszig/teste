@@ -1,0 +1,63 @@
+.custom-badge-success {
+  color: #008656;
+  background-color: #d6f6ea;
+}
+.custom-badge-danger {
+  color: #a62930;
+  background-color: #fde0e1;
+}
+.custom-badge-warning {
+  color: #a57700;
+  background-color: #fdf2d6;
+}
+
+.custom-badge-custom {
+  color: #525059;
+  background-color: #eae9ed;
+  font-size: 12px !important;
+  font-weight: 700 !important;
+  width: fit-content !important;
+  padding: 0.5em !important;
+}
+
+.custom-badge-marketing {
+  color: #004b78;
+  background-color: #d7faf0;
+  font-size: 12px !important;
+  width: fit-content !important;
+  padding: 0.5em !important;
+  font-weight: 700 !important;
+}
+
+.custom-badge-info {
+  color: #004b78;
+  background-color: #e6fcff;
+  font-size: 12px !important;
+  width: fit-content !important;
+  padding: 0.25em !important;
+  font-weight: 700 !important;
+}
+
+.transfer-badge {
+  font-family: "Lato";
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  line-height: 10px !important;
+}
+
+.transfer-badge-success {
+  background-color: #cef2e5;
+  color: #00422a;
+}
+.transfer-badge-warning {
+  background-color: #ffeab5;
+  color: #694c00;
+}
+.transfer-badge-danger {
+  background-color: #ffe1d7;
+  color: #730a46;
+}
+.transfer-badge-light {
+  background-color: #eae9ed;
+  color: #3a3940;
+}

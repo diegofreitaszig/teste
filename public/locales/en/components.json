@@ -1,0 +1,512 @@
+{
+  "upload-image": {
+    "description": "The recommended dimension is",
+    "placeholder": "Search...",
+    "search": "Search"
+  },
+  "advanced": {
+    "form": {
+      "header": {
+        "title": "3. Financial Negotiation.",
+        "text": "Administrative fees"
+      },
+      "card": {
+        "header": "Financial negotiation.",
+        "section": {
+          "ticket": "Ticket Negotiation",
+          "a-and-b": "F&B Negotiation",
+          "withdrawal": "Withdrawal Settings",
+          "generic": "Generic Costs - Technical, Services, and POS (card machine) Fees - costs applied for ticket and F&B in POS sales"
+        },
+        "field-label": {
+          "convenience-fee": "Convenience Fee (%)",
+          "minimum-convenience-fee": "Minimum Convenience Fee ({{symbol}})",
+          "credit-receiving-form": "Credit Receiving Form",
+          "print-cost": "Print Cost ({{symbol}})",
+          "cancellation-cost": "Cancellation Cost ({{symbol}})",
+          "withdrawal-possibility": "Withdrawal Possibility",
+          "enable-withdrawal": "Enable Withdrawal Before the Event",
+          "rebate-rate": "Rebate Rate (%)",
+          "withdrawal-cost": "Withdrawal Cost ({{symbol}})",
+          "select-payment-plan": "Select Payment Plan",
+          "daily-withdrawal-limit": "Daily Withdrawal Limit ({{symbol}})",
+          "courtesy-print-cost": "Courtesy Print Cost ({{symbol}})",
+          "monthly-machine-quota": "Monthly Machine Quota ({{symbol}})",
+          "standalone-smart-pos-cost": "Standalone SmartPOS Cost ({{symbol}})",
+          "smart-pos--monthly-fee": "SmartPOS Monthly Fee ({{symbol}})",
+          "bucket-rental-cost": "Bucket Rental Cost ({{symbol}})",
+          "backpack-rental-cost": "Backpack Rental Cost ({{symbol}})",
+          "debit-rate": "Debit Rate (%)",
+          "pdv-administration-fee": "POS Administration Fee (%)",
+          "credit-rate": "Credit Rate (%)",
+          "pix-rate": "PIX Rate (%)",
+          "credit-receiving-method": "Credit Receiving Method",
+          "anticipation-rate": "Anticipation Rate (%)",
+          "technician-daily-cost": "Technician Daily Cost ({{symbol}})",
+          "processingFee": "Processing Fee",
+          "cashWithdrawal": {
+            "label": "Release withheld amount",
+            "description": "Makes the withheld amount available for transfer",
+            "modalTitle": "Deleting will remove the batch from all sessions",
+            "modalDescription": "Activating the release of the withheld amount will make this setting permanent and it cannot be changed afterwards. Please confirm if you want to proceed.",
+            "confirm": "Confirm",
+            "helper": "Once disabled, this option cannot be enabled again."
+          }
+        },
+        "button": {
+          "save": "Save changes",
+          "next": "Proceed"
+        },
+        "tip": {
+          "anticipation-rate": "Anticipation rate for receiving sales in Credit Card or PicPay for POS (card machine) sales",
+          "ticket-anticipation-rate": "Anticipation rate for receiving sales in Credit Card or PicPay for online sales",
+          "withdrawal-possibility": "Permission to transfer values before the event occurs (by default will be 2 days after as long as at least half of the tickets are validated)",
+          "cashwithdrawal": "When enabled, the 'withheld amount' is reset to zero and fully transferred to the 'available for transfer' amount."
+        }
+      }
+    },
+    "validation-errors": {
+      "fintxadmon-required": "The minimum convenience fee is required.",
+      "fintxmincompra-required": "The minimum convenience fee is required.",
+      "fintipoCredito-required": "The form of credit receipt is required.",
+      "cusAntecipacao-required": "The anticipation cost is required.",
+      "fincustimpProd-required": "The cost per print is required.",
+      "fincustimpCanc-required": "The cancellation cost is required.",
+      "cusunitarioposavulso-required": "The standalone SmartPOS cost is required.",
+      "custmensalposavulso-required": "The SmartPOS monthly fee is required.",
+      "custunitariobalde-required": "The cost of bucket rental is required.",
+      "custunitariomochilas-required": "The cost of backpack rental is required.",
+      "fincustoDebito-required": "The debit rate is required.",
+      "fincustoCredito-required": "The credit rate is required.",
+      "custxpix-required": "The PIX rate is required.",
+      "finrecebimentocredito-required": "The form of credit receipt is required again.",
+      "fincustoAntec-required": "The anticipation cost is required again.",
+      "cusdiariatecnico-required": "The technician's daily cost is required.",
+      "fintxrebaite-required": "The rebate rate is required.",
+      "cusSaque-required": "The withdrawal cost is required.",
+      "finpossibilidadesaque-required": "The withdrawal possibility is required.",
+      "finlimitesaque-required": "The daily withdrawal limit is required.",
+      "fincustimpCort-required": "The courtesy print cost is required.",
+      "finfranquiamensalmaqingresso-required": "The monthly machine quota is required.",
+      "paymentPlan-required": "The payment plan is required.",
+      "fintxprocessamento-required": "The processing fee is required",
+      "fintxprocessamento-max": "The value must be less than or equal to {{max-value}}."
+    }
+  },
+  "subheader": {
+    "tickets": "Tickets",
+    "courtesies": "Courtesies",
+    "passport": "Passports / Groups",
+    "promo": "Promotional Codes",
+    "promoters": "Promoters / Distributors",
+    "sortSectors": "Sort Sectors",
+    "locators": "Locators"
+  },
+  "tickets": {
+    "modalPassportSector": {
+      "nameRequired": "Sector name is required!",
+      "alert": {
+        "success": {
+          "title": "Success!",
+          "text": "The group has been saved!"
+        },
+        "error": {
+          "title": "Oops!",
+          "text": "Unable to save the group, please try again."
+        }
+      },
+      "header": "{{type}} Passport / Group",
+      "label": {
+        "name": "Name",
+        "category": "Category"
+      },
+      "placeholder": "Categories",
+      "button": {
+        "seatsMap": "View Seats Map",
+        "save": "Save"
+      }
+    },
+    "sector-table": {
+      "alert": {
+        "remove": {
+          "title": "Do you want to remove sector {{sector}} from the event?",
+          "text": "By removing the sector, you will also be removing all lots and associated ticket types. This removal is only possible if there are no ticket sales for this sector!",
+          "confirm": "Remove",
+          "cancel": "Cancel",
+          "button-text": "Ok",
+          "success": {
+            "title": "Sector successfully removed!"
+          },
+          "error": {
+            "title": "Error removing Sector!",
+            "restriction": "Unable to remove the sector, as tickets have already been sold.",
+            "generic": "An internal error occurred, please try again."
+          }
+        }
+      },
+      "loading": "Please wait",
+      "add-lot-button": "Create lot and tickets",
+      "text-bar": {
+        "lot": "Lot",
+        "value": "Value",
+        "sold-plus-pending": "Sold + Pending",
+        "available": "Available",
+        "availability": "Availability",
+        "actions": "Actions",
+        "linkedSessions": "Linked Sessions"
+      },
+      "pending-lot": "No lot found"
+    },
+    "lot-table": {
+      "alert": {
+        "remove": {
+          "text": "Lot Deleted"
+        },
+        "button-text": "Ok",
+        "error": {
+          "title": "Failure",
+          "restriction": "Unable to remove the lot, as tickets have already been sold.",
+          "remove": "An error occurred while trying to delete the lot, please try again.",
+          "load": "Error loading lots, please try again!."
+        }
+      },
+      "toast": {
+        "update-lot": {
+          "success": "Changed",
+          "error": "There was a problem, please try again!"
+        },
+        "update-ticket": {
+          "success": "Ticket Changed!",
+          "error": "There was a problem, please try again!"
+        }
+      },
+      "visible": "visible",
+      "invisible": "invisible",
+      "noTicketFound": "No ticket found",
+      "deletion": {
+        "sessionAlertTitle": "When deleting, the lot will be deleted from all sessions",
+        "sessionAlertDescription": "By confirming, the lot and its tickets will be deleted from all sessions of the event. This action is irreversible. Do you want to continue?",
+        "confirmButton": "Delete lot"
+      }
+    },
+    "modal-sector": {
+      "editTitle": "Edit Sector",
+      "createTitle": "Create New Sector",
+      "validation-errors": {
+        "name-required": "The name is required!",
+        "name-unique": "This sector name already exists"
+      },
+      "alert": {
+        "button-text": "Ok",
+        "success": {
+          "title": "Success!",
+          "update-text": "The sector was edited!",
+          "add-text": "The sector was registered!"
+        },
+        "error": {
+          "edit": {
+            "title": "Error!",
+            "text": "An error occurred while editing the sector. Please, try again."
+          },
+          "add": {
+            "title": "Error {{error}}",
+            "text": "An error occurred while creating the sector. Please, try again."
+          }
+        }
+      },
+      "label": {
+        "name": "Name",
+        "category": "Category"
+      },
+      "placeholder": {
+        "category": "Categories",
+        "name": "Example: balcony"
+      },
+      "button": {
+        "seats-map": "Seats map",
+        "save": "Save",
+        "create": "Create sector",
+        "edit": "Edit sector"
+      }
+    },
+    "modal-lot": {
+      "operation": {
+        "label": {
+          "edit": "EDIT",
+          "create": "CREATE"
+        },
+        "alter": "Change",
+        "create": "Create"
+      },
+      "alert": {
+        "button-text": "Ok",
+        "text": "Changes made!",
+        "patch": "Lot updated successfully!",
+        "update": "Lot changed successfully!",
+        "operation": "Lot {{operation}} successfully!",
+        "error": {
+          "load-tickets": {
+            "title": "Error {{error}}!",
+            "text": "Unable to load tickets, please try again."
+          },
+          "load-channels": "Unable to load sales channels"
+        },
+        "createLot": {
+          "success": "Lot created successfully!",
+          "fail": "An error occurred while creating the lot, please try again!"
+        }
+      },
+      "error": {
+        "name-unique": "A lot with this name already exists",
+        "name-required": "Lot name is required!",
+        "valueRequired": "Lot value is required!",
+        "lotMinValue": "The lot value must be greater than or equal to 0",
+        "patch": "Error updating the lot!",
+        "lot-and-ticket": "Error changing Lot and Ticket!",
+        "lot": "Error changing Lot!",
+        "ticket": "Error changing Ticket!",
+        "min-tickets": "At least one ticket is necessary!",
+        "selected-fields": "Check the quantity and price fields of the selected tickets!",
+        "lot-operation": "Error {{operation}} the lot!",
+        "ticketQuantityRequired": "The ticket quantity is required!",
+        "ticketMinQuantity": "The ticket quantity must be a number greater than or equal to 0!",
+        "fillThisField": "Fill in this field."
+      },
+      "header": {
+        "edit": "EDIT LOT",
+        "passport": "{{operationLabel}} LOT"
+      },
+      "info-text": {
+        "lot": "Lot Information",
+        "tickets": "Related Tickets"
+      },
+      "label": {
+        "name": "Lot name",
+        "expire": "Expiration date",
+        "available": "Available quantity",
+        "sell-value": "Selling value",
+        "min-buy": "Minimum per purchase",
+        "max-buy": "Maximum per purchase",
+        "channels": "Sales channels",
+        "limit": "Limit by CPF?",
+        "limit-quantity": "Maximum per CPF",
+        "description": "Description",
+        "quantity": "Quantity",
+        "price": "Price"
+      },
+      "placeholder": {
+        "expiration": "Expiration date",
+        "channels": "Select the sales channels",
+        "tickets": "Select the lot's tickets"
+      },
+      "limited": "Limited",
+      "unlimited": "Unlimited",
+      "button": {
+        "remove": "Remove",
+        "save": "Save"
+      },
+      "createModal": {
+        "header": "Create New Lot",
+        "label": {
+          "name": "Name",
+          "quantityLot": "Quantity for Sale",
+          "valueLot": "Regular Ticket Price",
+          "lotExpiration": "Expiration Date"
+        },
+        "placeholder": {
+          "lotExpiration": "Expiration Date"
+        }
+      }
+    },
+    "modal-ticket-type": {
+      "validation-error": {
+        "name-required": "Enter a name for the ticket type!",
+        "quantity-required": "Enter the amount of tickets available for this type!",
+        "quantity-available": "The quantity of tickets must be less than or equal to the total available in the lot!",
+        "percentage-required": "Enter the discount value in percentage!",
+        "percentage-valid-value": "Enter a valid value for the discount!"
+      },
+      "alert": {
+        "button-text": "Ok",
+        "title": "Ticket created successfully!",
+        "error": "There was an error saving the ticket."
+      },
+      "header": "CREATE TICKET TYPE",
+      "info-text": "Ticket Type Information",
+      "label": {
+        "name": "Ticket type name",
+        "quantity": "Available quantity",
+        "percentage": "Discount percentage"
+      },
+      "placeholder": {
+        "name": "Enter the lot name",
+        "quantity": "Enter the amount of tickets"
+      },
+      "save-button": "Save"
+    },
+    "modal-link": {
+      "alert": {
+        "button-text": "Ok",
+        "update": {
+          "title": "Updated!",
+          "text": "Changes made!",
+          "error": {
+            "title": "ERROR! {{error}}",
+            "text": "ERROR, try again!"
+          }
+        },
+        "error": {
+          "title": "Error {{error}}!",
+          "text": "Unable to load commissioners, please try again."
+        }
+      },
+      "loading": "Loading Promoters / Distributors...",
+      "header": "Link Ticket to Promoter / Distributor",
+      "label": {
+        "name": "Name",
+        "limit": "Sales Limit"
+      },
+      "button": "Associate"
+    },
+    "modal-public": {
+      "header": "User Help",
+      "large-text": "Oops! It was not possible.",
+      "info-text": {
+        "gray": "It was not possible to link your ticket to a group of people or Promoter / Distributor. To link, first",
+        "blue": "make your ticket private."
+      },
+      "medium-text": "Do you want to make the ticket Private?",
+      "button": {
+        "confirm": "Yes",
+        "cancel": "No"
+      }
+    },
+    "ticketsTable": {
+      "alert": {
+        "text": "Activate the batch to be able to change tickets!"
+      },
+      "toast": {
+        "ticketUpdated": "Ticket Updated!",
+        "sectorLotUpdated": "Updated!",
+        "ticketTypeDeleted": "Ticket type deleted successfully.",
+        "ticketOverQnt": "The quantity of tickets exceeds the number of available tickets!",
+        "ticketUnderQnt": "The quantity of tickets is less than the number of tickets sold!",
+        "ticketInvalidQnt": "Invalid quantity of tickets!",
+        "ticketTypeDeleteError": "It is not possible to delete a ticket type with tickets sold"
+      },
+      "deletion": {
+        "sessionAlertTitle": "When deleting, the ticket will be deleted from all sessions",
+        "alertTitle": "Delete ticket",
+        "sessionAlertDescription": "By confirming, the ticket will be deleted from all sessions of the event. This action is irreversible. Do you want to continue?",
+        "alertDescription": "By confirming, the action cannot be undone. Do you really want to delete the ticket",
+        "confirmButton": "Delete ticket",
+        "error": "Error deleting ticket"
+      },
+      "available": "available",
+      "activeLot": "Activate the batch to be able to change tickets!",
+      "changedSuccessfully": "Changed!",
+      "deletedSuccessfully": "Ticket type successfully deleted.",
+      "errorDeletingTicket": "Cannot delete a ticket type with tickets sold",
+      "ticketChangedSuccessfully": "Ticket Changed!",
+      "ticketQtyExceedsAvailable": "Number of tickets exceeds the number of available tickets!",
+      "ticketQtyLessThanSold": "Number of tickets less than the number of tickets sold!",
+      "invalidTicketQty": "Invalid number of tickets!",
+      "closeAlert": "Close"
+    }
+  },
+  "pagination": {
+    "results": "Results per Page",
+    "displaying": "Displaying {{currentPageTotal}} of {{total}}",
+    "newDisplaying": "of {{total}}",
+    "newPage": "Page {{currentPage}}",
+    "newTotalPages": "of {{totalPages}}",
+    "page": "Page {{currentPage}} of {{totalPages}}"
+  },
+  "header": {
+    "hello": "Hello",
+    "modalOptions": {
+      "profile": "Profile",
+      "userQrcode": "User Qrcode",
+      "terms": "Terms of use",
+      "support": "Support",
+      "logout": "Logout"
+    },
+    "buttons": {
+      "myQrcodeText": "My Qrcode"
+    },
+    "qrcode": "Qrcode",
+    "modalQrcode": {
+      "text": "This is the Qrcode used for the operation of your event",
+      "noQrcodeText": "Your QRCode was not generated!",
+      "generateQrcode": "Generate Qrcode",
+      "loading": "Wait! generating QRCode...\n"
+    }
+  },
+  "breadcrumb": {
+    "auditActivities": "Activity Audit",
+    "talkWithSupport": "Talk with support",
+    "dashboard": "Dashboard",
+    "events": "Events",
+    "bar": "Events",
+    "menu": "Menu",
+    "stock": "General Stock",
+    "sectors": "Sectors",
+    "sales": "Sales",
+    "details": "Details",
+    "tickets": "Tickets",
+    "checkin": "Check-in",
+    "users": "Users",
+    "profile": "Profile",
+    "organizations": "Organizations",
+    "finacialDashboard": "Financial Dashboard",
+    "finacialTransfers": "Financial Transfers",
+    "finacialPlans": "Financial Plans",
+    "equipments": "Equipments",
+    "equipmentType": "Equipments > Categories",
+    "products": "Products",
+    "establishments": "Establishments",
+    "establishment": "Establishment",
+    "organization": "Organization",
+    "user": "User",
+    "faqs": "Faqs",
+    "configurations": "Configurations",
+    "eventCategories": "Event Categories",
+    "nomenclatures": "Nomenclatures",
+    "yourAccount": "Your account"
+  },
+  "buttonSpinner": {
+    "loading": "Loading..."
+  },
+  "imageInstructionsModal": {
+    "title": "Create attractive images for your events",
+    "clearInfoTitle": "Clear Information",
+    "clearInfoDesc": "Make sure the text (event name, date, location) is legible and visible in different sizes.",
+    "safeAreaTitle": "Safe Area",
+    "safeAreaDesc": "Avoid cutting off important information. Make sure the format is in accordance with the specified one.",
+    "multiUseTitle": "Use in Multiple Locations",
+    "multiUseDesc": "The image will be used in various formats in the marketplace. It must be impactful even in smaller sizes.",
+    "textAndImageTitle": "Text and Image",
+    "textAndImageDesc": "Less text, more visual impact. The image should represent the event well.",
+    "concludeButton": "Conclude"
+  },
+  "datepicker": {
+    "timeCaption": "Time",
+    "startDate": "Start Date",
+    "endDate": "End Date",
+    "startDateLabel": "Start Date",
+    "todayButton": "Today",
+    "selectDate": "Select the date",
+    "date": "Date",
+    "expirationDate": "Expiration date",
+    "startDate2": "Start Date",
+    "endDate2": "End Date",
+    "searchByDate": "Search by Date"
+  },
+  "dropzone": {
+    "title-completition": "or select files",
+    "file-type": "File type"
+  },
+  "dialogModal": {
+    "cancelButton": "Cancel"
+  }
+}

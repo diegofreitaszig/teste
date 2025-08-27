@@ -1,0 +1,185 @@
+.date-event {
+  text-align: left;
+  font: Regular 14px/42px Roboto;
+  letter-spacing: 0;
+  color: #95aac9;
+  opacity: 1;
+  text-align: center;
+}
+
+.icon-name {
+  color: #3f25a8 0% 0% no-repeat padding-box;
+  opacity: 1;
+}
+
+.borders-values {
+  border-top: 2px solid #95aac9;
+  border-bottom: 2px solid #95aac9;
+}
+
+.values-span {
+  /* font: Regular 22px/27px Rubik; */
+  font-family: "Rubik", sans-serif;
+  font-size: 22px;
+  letter-spacing: 0;
+  opacity: 1;
+}
+
+.values-subspan {
+  /* font: Regular 12px/42px Roboto; */
+  font-family: "Roboto", sans-serif;
+  text-transform: capitalize;
+  font-size: 12px;
+  letter-spacing: 0;
+  opacity: 1;
+  margin-top: -20px;
+}
+
+.value-div {
+  text-align: center;
+}
+.value-div p {
+  margin: 0;
+}
+
+.card-chart {
+  background: #ffffff 0% 0% no-repeat padding-box;
+  box-shadow: 0px 4px 12px #00000042;
+  border-radius: 8px;
+  opacity: 1;
+  padding: 5px;
+  min-height: 380px;
+  max-height: 630px;
+}
+
+@media screen and (max-width: 768px) {
+  .card-chart {
+    margin-top: 10px;
+  }
+}
+
+.card-chart-header {
+  border-bottom: 1px solid #98afbc6b;
+}
+.card-chart .chart-header-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0.2rem 0 0.5rem 0;
+}
+.card-chart .chart-header-content span {
+  margin: 0;
+}
+.card-chart .chart-header-content span svg {
+  margin: 0 0.5rem;
+}
+.card-chart .chart-header-content div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  flex-grow: 1;
+  justify-content: flex-end;
+}
+.card-chart-header button {
+  border: 2px solid !important;
+  border-color: #95aac1;
+  font-size: 0.8rem;
+}
+.card-chart-header button:hover {
+  border-color: #183153;
+  color: #183153;
+}
+.card-chart-header button.chartbtn-active {
+  color: #0050c3;
+  cursor: default !important;
+  border-color: #0050c3 !important;
+}
+
+.card-chart-body {
+  padding: 2px;
+  margin-top: 10px;
+}
+
+.btn-charts {
+  border: 1px solid #95aac9;
+  border-radius: 8px;
+  opacity: 1;
+  color: #95aac9;
+}
+
+.btn-charts:hover {
+  border: 1px solid #3f25a8;
+  border-radius: 8px;
+  opacity: 1;
+  color: #3f25a8;
+}
+
+.btn-charts:focus {
+  border: 1px solid #3f25a8;
+  border-radius: 8px;
+  opacity: 1;
+  color: #3f25a8;
+}
+#products .fdKgMy {
+  min-height: auto !important;
+}
+.img-product-dash {
+  border: 2px solid #3f25a8;
+  opacity: 1;
+  width: 45px;
+  height: 45px;
+  border-radius: 80px;
+}
+
+.menu-item-img {
+  padding: 0 !important;
+}
+
+#dashboard-chart-billing .chartjs-render-monitor {
+  max-width: 1100px !important;
+  height: auto !important;
+  margin: auto;
+}
+#dashboard-chart-payment .chartjs-render-monitor {
+  max-width: 550px !important;
+  height: auto !important;
+  margin: auto;
+}
+.adjustment-grafico {
+  max-height: 500px;
+}
+
+#event-report .card .rdt_TableBody .rdt_TableRow .rdt_TableCell:first-child {
+  border-left: none !important;
+}
+#event-report .subtitle {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#event-report td a {
+  color: #0050c3;
+  text-decoration: underline;
+}
+.type-nav {
+  border-bottom: 3px solid #95aac9;
+  text-align: center;
+  cursor: pointer;
+}
+.type-nav:hover,
+.type-nav.active {
+  border-color: #0050c3;
+}
+.type-nav button {
+  border: 0;
+  padding-bottom: 0.5rem;
+  font-weight: normal !important;
+  background-color: transparent;
+  color: #95aac9;
+  align-items: center !important;
+}
+.type-nav:hover button,
+.type-nav.active button {
+  color: #0050c3;
+}

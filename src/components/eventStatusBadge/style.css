@@ -1,0 +1,28 @@
+.event-status-badge {
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.event-status-badge .badge-success {
+  background-color: #cef2e5 !important;
+  color: #00422a !important;
+}
+
+.event-status-badge .badge-dark {
+    color: #171719 !important;
+    background-color: #D3D2D9 !important;
+}
+.event-status-badge .badge-warning {
+    color: #694C00 !important;
+    background-color: #FFEAB5 !important;
+}
+.event-status-badge .badge-secondary {
+    color: #23053B !important;
+    background-color: #F3ECF8 !important;
+}
+.event-status-badge .badge-danger {
+    color: #730A46 !important;
+    background-color: #FFE1D7 !important;
+}

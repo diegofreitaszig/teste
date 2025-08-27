@@ -1,0 +1,7 @@
+.zig-drawer {
+  width: 31.25rem !important;
+
+  @media screen and (max-width: 576px) {
+    width: 100% !important;
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "header": "Preferencias",
+  "section": {
+    "panel": "Configuraciones del Panel",
+    "marketplace": "Configuraciones del Marketplace",
+    "communication": "Comunicaciones"
+  },
+  "card": {
+    "title": {
+      "language": "Idioma del panel",
+			"marketplaceLanguage": "Idioma del marketplace",
+      "currency": "Moneda predeterminada / Currency",
+      "timezone": "Zona Horaria",
+      "news": "Recibir comunicaciones sobre nuevas funcionalidades del producto",
+      "general": "Recibir comunicaciones generales de Zig",
+      "newFeatures": "Participar en pruebas y recibir contactos sobre nuevas características beta en el producto"
+    },
+    "text": {
+      "language": "Establece el idioma predeterminado del panel para todos los perfiles vinculados, pero cada usuario también puede cambiar el idioma individualmente.",
+      "marketplaceLanguage": "Ajusta el idioma predeterminado del marketplace para todos los perfiles vinculados, pero cada usuario también puede cambiar su idioma individualmente.",
+      "currency": "Moneda que se utilizará en las ventas de la página del evento.",
+      "timezone": "Zona horaria aplicada a acciones del evento, como la apertura y cierre de ventas."
+    },
+    "toggleStatus": {
+      "on": "Activo",
+      "off": "Inactivo"
+    }
+  },
+  "alert": {
+    "title": {
+      "backofficeLanguage": "Idioma del panel",
+      "currency": "Moneda predeterminada",
+      "timezone": "Zona horaria",
+      "marketplaceLanguage": "Idioma del marketplace"
+    },
+    "text": "Los cambios realizados aquí afectarán a todos los usuarios del panel.",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar"
+  },
+  "toast": {
+    "success": {
+      "backofficeLanguage": "Idioma del panel cambiado con éxito",
+      "currency": "Moneda predeterminada cambiada con éxito",
+      "timezone": "Zona horaria cambiada con éxito",
+      "marketplaceLanguage": "Idioma del marketplace cambiado con éxito"
+    },
+    "error": {
+      "backofficeLanguage": "Error al cambiar el idioma del panel",
+      "currency": "Error al cambiar la moneda predeterminada",
+      "timezone": "Error al cambiar la zona horaria",
+      "marketplaceLanguage": "Error al cambiar el idioma del marketplace"
+    }
+  }
+}

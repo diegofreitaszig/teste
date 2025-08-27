@@ -1,0 +1,13 @@
+#table-caixa table .caixa-link{
+    color:#2075F4 !important;
+    cursor: pointer;
+    text-decoration: underline;
+}
+#table-caixa table .caixa-link:hover{
+    color:#0c25b6 !important;
+    cursor: pointer;
+    text-decoration: underline;
+}
+#table-caixa table .caixa-reversal{
+    color: red !important;
+}

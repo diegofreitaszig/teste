@@ -1,0 +1,153 @@
+.img-group-wl {
+    border-radius: 0.25rem;
+    border: 1px dashed #5B4299;
+}
+
+.img-group {
+    border-radius: 0.50rem;
+    border: 1px dashed #2075F4;
+    padding: 1.25rem;
+}
+
+.dropzone {
+    position: relative;
+    width: fit-content;
+    display: flex;
+}
+
+.dropzone-banner-wl {
+    display: flex;
+    width: 100%;
+    height: 21.875rem;
+    padding: 0.25rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.dropzone-banner {
+    display: flex;
+    width: 321px;
+    height: 400px;
+    padding: 0.25rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.dropzone-banner:hover {
+    cursor: pointer;
+    background-color: #C8E6FA33;
+}
+
+.dropzone-thumb {
+    display: flex;
+    width: 100%;
+    height: 16rem;
+    padding: 2rem;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
+    align-self: stretch;
+}
+
+.thumb {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
+    align-self: stretch;
+}
+
+.w-preview-group:hover .w-preview {
+    visibility: visible;
+}
+
+.w-preview:hover .img-preview {
+    opacity: 0.2;
+}
+
+.img-preview:hover {
+    opacity: 0.2;
+}
+
+.img-preview {
+    transition: 200ms;
+    border-radius: 0.25rem;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+
+.w-preview {
+    visibility: hidden;
+}
+
+.title-banner {
+    font-weight: 400;
+    color: #4F6C7C;
+    font-size: 18px;
+    line-height: 28px;
+    margin-top: 10px;
+}
+
+.trash {
+    cursor: pointer;
+    position: absolute;
+    top: 5px;
+    right: 0;
+    z-index: 10;
+    width: fit-content;
+}
+
+.file-info {
+    display: flex;
+    align-items: center;
+    font-size: 12px;
+    color: #4F6C7C;
+    padding-top: 1.25rem;
+    padding-bottom: 0.5rem;
+}
+
+.separator {
+    padding-left: 0.2rem;
+    padding-right: 0.2rem;
+}
+
+.accepted-formats {
+    padding-left: 0.3rem;
+}
+
+@media (max-width: 768px) {
+    .dropzone-banner {
+        height: 400px !important;
+    }
+
+    .dropzone-banner-wl {
+        height: 10rem;
+    }
+
+    .dropzone-thumb {
+        height: 0;
+        padding-bottom: 80%;
+        padding-top: 2rem;
+        padding-right: 2rem;
+        padding-left: 2rem;
+    }
+
+    .dropzone-thumb .img-preview {
+        margin-top: 70%;
+    }
+
+    .thumb {
+        padding-top: 100%;
+    }
+}

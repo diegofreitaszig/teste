@@ -1,0 +1,140 @@
+#vgprodutor .card-search{
+  position: relative;
+}
+#vgprod #vgprodutor img.imagem-link {
+  width: 30px;
+  padding-right: 10px;
+}
+#vgprod #vgprodutor input.pesquisa {
+  width: 96%;
+  height: 30px;
+  border-radius: 5px;
+  border-style: none;
+  box-shadow: none;
+  font-size: 14px;
+}
+#vgprod #vgprodutor .tituloprod {
+  margin: 2rem 0;
+  color: #4f6c7c;
+}
+
+#vgprod #vgprodutor div p.sinais img {
+  width: 30px;
+}
+#vgprod #vgprodutor #card div p.center {
+  text-align: center;
+}
+#vgprod #vgprodutor #card div p.primary {
+  color: #3f25a8;
+}
+
+#vgprod #vgprodutor #card .valorconta h5 {
+  color: #fff !important;
+}
+
+#vgprod #vgprodutor #card .card h5 {
+  color: #4f6c7c;
+}
+
+#vgprod #vgprodutor .row .valorconta p .imagem-info {
+  width: 25px;
+  padding-left: 10px;
+}
+
+#vgprod #vgprodutor .row div p.igual {
+  font-size: 22px;
+}
+.conteudovgprod {
+  background-color: #fff;
+  border-radius: 10px;
+  /* height: 100vh; */
+  padding-bottom: 30px;
+}
+#vgprod .financeiro-btn button{
+  width: 100%;
+}
+
+#vgprod #vgprodutor .conteudovgprod .intable {
+  display: flex;
+  flex-direction: row;
+  background-color: #e9f2f2;
+  margin-top: 20px;
+  justify-content: space-between;
+}
+#vgprod #vgprodutor .conteudovgprod .intable-values {
+  display: flex;
+  flex-direction: row;
+  margin-left: 15px;
+  margin-right: 15px;
+  margin-top: 20px;
+  justify-content: space-between;
+}
+
+#vgprod #vgprodutor .conteudovgprod .intable-values2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-left: 15px;
+  margin-right: 15px;
+}
+
+#vgprod #vgprodutor .conteudovgprod .intable-values p {
+  font-size: 12px;
+  width: 150px;
+  margin: 0;
+  white-space: nowrap;
+}
+#vgprod #vgprodutor .conteudovgprod .intable-values2 p {
+  font-size: 12px;
+  width: 150px;
+  margin: 0;
+  white-space: nowrap;
+}
+
+#vgprod #vgprodutor .conteudovgprod .intable h5,
+#vgprod #vgprodutor .conteudovgprod .intable h6 {
+  color: #4f6c7c;
+}
+#vgprod #vgprodutor .conteudovgprod .intable h6 {
+  padding-left: 15px;
+  padding-top: 10px;
+}
+#vgprod #vgprodutor .conteudovgprod .intable h5 {
+  padding-top: 10px;
+  padding-right: 15px;
+}
+#vgprod .card{
+  margin: 0;
+}
+.bermelho h5,
+.bermelho h6 {
+  color: #c01c1c !important;
+}
+
+.bermelho {
+  color: #c01c1c !important;
+  font-weight: bold;
+}
+
+.canetazul {
+  color: #489cb9;
+  font-weight: bold;
+}
+
+.azulcaneta {
+  color: #4f6c7c;
+  font-weight: bold;
+}
+
+.coluna11 {
+  margin-left: 15px;
+}
+
+.coluna2 {
+  text-align: center;
+}
+
+.coluna3 {
+  text-align: right;
+}

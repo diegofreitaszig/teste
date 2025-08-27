@@ -1,0 +1,23 @@
+.commissioned-drawer {
+  width: 550px !important;
+
+  @media screen and (max-width: 576px) {
+    width: 100% !important;
+  }
+}
+
+.side-modal--commissioned-drawer {
+  width: 100% !important;
+
+  .unlimited-checkbox {
+    align-self: flex-end;
+  }
+
+  .box-button {
+    margin-top: 36px;
+
+    button {
+      margin-right: 0 !important;
+    }
+  }
+}

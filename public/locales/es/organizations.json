@@ -1,0 +1,286 @@
+{
+  "header": {
+    "title": "Organizaciones",
+    "text": "Controla y crea organizaciones para gestionar los grupos de tus eventos.",
+    "button-text": "Crear organización"
+  },
+  "loading": {
+    "title": "por favor espera...",
+    "text": "estamos cargando la lista de organizaciones :)"
+  },
+  "search": {
+    "placeholder": "Busque por nombre, CPF, CNPJ o ID de organización",
+    "button-text": "Buscar",
+    "filter": {
+      "title": "Filtrar por categoría",
+      "all": "Todo",
+      "producer": "Productor Autónomo",
+      "company": "Empresa de eventos",
+      "establishment": "Establecimiento"
+    }
+  },
+  "toast": {
+    "success": {
+      "active": "Organización activada con éxito.",
+      "inactive": "Organización desactivada con éxito."
+    },
+    "error": {
+      "route": "Ruta no encontrada."
+    }
+  },
+  "table": {
+    "header": {
+      "name": "Nombre",
+      "slug": "Slug",
+      "category": "Categoría",
+      "logo": "Logo",
+      "actions": "Acciones"
+    },
+    "body": {
+      "inactive": "organización inactiva",
+      "active": "organización activa",
+      "tip": {
+        "edit": "Editar",
+        "list": "Lista de eventos"
+      }
+    }
+  },
+  "pagination": {
+    "results": "Resultados por Página:",
+    "displaying": "Mostrando {{currentPageTotal}} de {{total}}",
+    "page": "Página {{currentPage}} de {{totalPages}}"
+  },
+  "configuration": {
+    "header": {
+      "text": "Pantalla de configuración de organización"
+    },
+    "first-step": {
+      "info": "Información básica",
+      "toast": {
+        "error": {
+          "fillAllFields": "¡Por favor, rellene todos los campos para vincular al productor!",
+          "userAlreadyLinked": "Usuario ya vinculado a la organización!",
+          "userAlreadyLinkedProducer": "El usuario ya está vinculado como productor afiliado!",
+          "userAlreadyOwn": "Este usuario ya es el propietario de la organización."
+        }
+      },
+      "zipCode": "Código Postal",
+      "searchingZipCode": "Buscando Código Postal...",
+      "dontKnowMyZipCode": "No sé mi Código Postal",
+      "address": "Calle / Avenida / Dirección",
+      "number": "Número",
+      "neighborhood": "Barrio",
+      "city": "Ciudad",
+      "state": "Estado",
+      "complement": "Complemento (opcional)",
+      "navigation-text": "General",
+      "form": {
+        "header": {
+          "title": "1. Información básica.",
+          "text": "Información principal de la organización."
+        },
+        "categories": {
+          "autonomous-producer": "Productor autónomo",
+          "event-company": "Empresa de eventos",
+          "establishment": "Establecimiento",
+          "fixed-location": "Casa fija"
+        },
+        "upload-type": {
+          "banner": "banner",
+          "thumb": "miniatura"
+        },
+        "card": {
+          "header": {
+            "info": "Información",
+            "comercial-and-atendant": "Comercial y atención"
+          },
+          "section": {
+            "title": {
+              "owner-producer": "Productor responsable",
+              "linked-producer": "Productores vinculados"
+            },
+            "text": {
+              "owner-producer": "Información del propietario de la organización",
+              "linked-producer": "Lista de productores vinculados a esta organización."
+            }
+          },
+          "field-label": {
+            "name": "Nombre",
+            "slug": "Slug",
+            "category": "Categoría",
+            "owner-document": "CPF del responsable",
+            "social-name": "Razón Social",
+            "document": "CNPJ",
+            "email": "Email",
+            "last-name": "Apellido",
+            "seller-name": "Vendedor que cerró el contrato",
+            "attendant-name": "Atendente responsable",
+            "regional-name": "Regional responsable",
+            "event-frequency": "Frecuencia de los eventos (en días)",
+            "currency": "Moneda de venta",
+            "timezone": "Huso horario",
+            "trust-level": "Nivel de confianza de la organización"
+          },
+          "tip": {
+            "trust-level": "Esta clasificación cambia algunas condiciones en el límite de transferencia del organización."
+          },
+          "trust-level-options": {
+            "high": "Alto",
+            "medium": "Medio",
+            "low": "Bajo"
+          },
+          "placeholder": {
+            "name": "Nombre de la organización",
+            "owner-document": "CPF",
+            "email": "Nombre@ejemplo.com",
+            "social-name": "Razón social",
+            "seller-name": "Nombre del vendedor",
+            "attendant-name": "Nombre del atendente",
+            "regional-name": "Nombre del regional",
+            "event-frequency": "Cantidad de días",
+            "currency": "Moneda de venta",
+            "timezone": "Huso horario",
+            "category": "Seleccionar"
+          },
+          "button": {
+            "add-producer": "Añadir productor",
+            "save": "Guardar cambios",
+            "next": "Continuar"
+          },
+          "validation": {
+            "required": {
+              "name": "El nombre es obligatorio.",
+              "category": "La categoría es obligatoria.",
+              "email": "El correo electrónico es obligatorio.",
+              "lastName": "El apellido es obligatorio.",
+              "socialName": "La razón social es obligatoria.",
+              "document": "El CNPJ es obligatorio.",
+              "ownerDocument": "Se debe proporcionar un documento.",
+              "trust-level": "El nivel de confianza de la organización es obligatorio."
+            },
+            "valid": {
+              "document": "Por favor, introduce un documento válido."
+            },
+            "frequency": "La frecuencia de eventos debe ser de al menos 1 día."
+          }
+        }
+      }
+    },
+    "second-step": {
+      "info": "Cuentas bancarias",
+      "toast": {
+        "error": "¡Es necesario tener al menos 1 cuenta bancaria!"
+      },
+      "header": {
+        "title": "2. Cuentas bancarias.",
+        "text": "Lista de cuentas bancarias vinculadas a la organización."
+      },
+      "card": {
+        "empty": "No hay ninguna cuenta bancaria registrada",
+        "add-account": "Estás añadiendo una cuenta bancaria a la organización",
+        "safe-data": "Tus datos están seguros.",
+        "button": {
+          "add-account": "Añadir cuenta",
+          "next": "Continuar",
+          "save": "Guardar cambios"
+        }
+      }
+    },
+    "third-step": {
+      "info": "Tarifas"
+    },
+    "create": {
+      "title": "Crear organización",
+      "success": {
+        "title": "¡Creado!",
+        "text": "Organización creada con éxito!"
+      }
+    },
+    "edit": {
+      "title": "Edición de organización",
+      "success": {
+        "title": "¡Modificado!",
+        "text": "¡Cambios realizados con éxito!"
+      }
+    },
+    "bankAccount": {
+      "title": "Agregar una nueva cuenta",
+      "type": {
+        "checking": "Corriente",
+        "savings": "Ahorros"
+      },
+      "label": {
+        "holderName": "Nombre completo / Nombre comercial",
+        "holderDocument": "Documento (CPF/CNPJ)",
+        "transferBank": "Seleccione el banco",
+        "accountType": "Tipo de cuenta",
+        "agency": "Agencia",
+        "account": "Cuenta",
+        "digit": "Dígito",
+        "pixCheck": "¿Desea agregar una clave PIX para esta cuenta?",
+        "pixKeyType": "Tipo de clave",
+        "pixKey": "Clave PIX"
+      },
+      "placeholder": {
+        "holderName": "Ingrese su nombre completo",
+        "holderDocument": "Ingrese el documento",
+        "transferBank": "Banco",
+        "noDigit": "Sin dígito",
+        "pixKeyType": "Seleccione el tipo de clave",
+        "pixKey": "Ingrese su clave PIX"
+      },
+      "options": {
+        "phone": "Teléfono",
+        "document": "CPF/CNPJ",
+        "email": "Correo electrónico",
+        "random": "Aleatória"
+      },
+      "alert": {
+        "title": "¡Atención!",
+        "text": "Estás agregando una nueva cuenta a la organización"
+      },
+      "validation": {
+        "required": {
+          "holderName": "El nombre es obligatorio.",
+          "holderDocument": "El documento es obligatorio.",
+          "transferBank": "Es necesario seleccionar un banco.",
+          "accountType": "Es necesario seleccionar el tipo de cuenta.",
+          "agency": "La agencia es obligatoria.",
+          "account": "La cuenta es obligatoria.",
+          "digit": "El dígito es obligatorio.",
+          "pixKey": "Es necesario seleccionar el tipo de clave.",
+          "pixKeyType": {
+            "key": "La clave debe ser informada.",
+            "phone": "El teléfono debe ser informado.",
+            "email": "El correo electrónico debe ser informado.",
+            "document": "El documento debe ser informado.",
+            "random": "Debe proporcionarse una clave aleatoria válida.",
+            "default": "La clave PIX es obligatoria."
+          },
+          "bank": "Es necesario seleccionar un banco."
+        },
+        "bankAccountMinLength": "La longitud mínima de una cuenta bancaria es 2",
+        "bankAccountMaxLength": "La longitud máxima de una cuenta bancaria es 12",
+        "valid": {
+          "document": "Por favor, proporcione un documento válido.",
+          "pixKeyType": {
+            "phone": "Debe proporcionarse un número de teléfono válido.",
+            "randomLength": "La clave aleatoria debe tener entre 32 y 36 caracteres.",
+            "randomAlphanumeric": "La clave aleatoria debe estar compuesta por caracteres alfanuméricos y puede contener guiones.",
+            "email": "Debe proporcionarse un correo electrónico válido."
+          }
+        }
+      },
+      "toast": {
+        "success": {
+          "add": "¡Cuenta agregada!",
+          "update": "¡Datos de la cuenta actualizados!"
+        }
+      },
+      "button": {
+        "add": "Agregar cuenta",
+        "update": "Actualizar datos de la cuenta"
+      }
+    }
+  }
+}

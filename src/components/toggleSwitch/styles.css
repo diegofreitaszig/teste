@@ -1,0 +1,10 @@
+.react-switch-bg > div{
+    display: flex ;
+    justify-content: center ;
+}
+
+.switch-icon{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

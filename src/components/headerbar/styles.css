@@ -1,0 +1,172 @@
+.navbar {
+  background: #fff;
+  border: none;
+  border-radius: 0;
+  margin-bottom: 40px;
+}
+
+#nave .navbar {
+  padding: 0;
+}
+
+.account-header-div {
+  gap: 8px;
+}
+
+#nave #main-header {
+  padding-top: 1rem;
+  padding-bottom: 5px;
+  justify-content: center;
+  display: flex;
+  align-items: center;
+}
+
+#nave #main-header #header-breadcrumb {
+  padding-left: 0 !important;
+}
+
+#nave #main-header #header-breadcrumb {
+  display: flex;
+}
+
+#nave #menu-bt {
+  padding: 0;
+  font-size: 1.5rem;
+}
+
+#nave .dropdown-menu {
+  color: #6e84a3;
+  border: 1px solid rgba(18, 38, 63, 0.1);
+  border-radius: 0.375rem;
+}
+
+.background-breadcrumb {
+  background-color: #fff;
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  list-style: none;
+  padding: 0;
+  font-size: 15px;
+  color: #57a7e4;
+}
+
+.breadcrumb a:hover {
+  color: #600ea3;
+  transition: color 0.3s;
+}
+
+.toogle-side-a {
+  color: #600ea3 !important;
+  padding: 8px 15px;
+  text-align: left;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  margin-left: 0 !important;
+}
+
+.toogle-side-a:hover {
+  background-color: #600ea3;
+  color: #fff !important;
+  border-radius: 5px;
+}
+
+#nave #main-header #headerbarSupportedContent {
+  padding-left: 0 !important;
+}
+
+#headerbar-usercontent {
+  display: flex;
+  align-items: center;
+  flex-flow: row;
+}
+
+#nave #main-header #menu-close-bt {
+  padding-right: 0 !important;
+}
+
+@media screen and (max-width: 991px) {
+  #nave #main-header #header-userinfo {
+    display: none;
+  }
+}
+
+.img-user {
+  position: relative;
+  float: left;
+  width: 50px;
+  height: 50px;
+  background-size: cover;
+  border-radius: 50px;
+  border: 2px solid #fff;
+  background-color: #183153;
+}
+
+#header-userinfo {
+  color: #4f6c7c;
+  font-size: 13px;
+  margin: 0 0.5rem 0 2rem;
+  text-align: right;
+}
+
+#header-userinfo span {
+  display: block;
+  font-size: 0.75rem;
+}
+
+#header-username {
+  font-weight: bold;
+  color: #4f6c7c;
+}
+
+#usermenu {
+  position: relative;
+}
+
+#usermenu #header-userimg {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+#dropdown-usermenu {
+  width: 180px;
+  left: -110px;
+  margin-top: 0;
+  position: absolute !important;
+}
+
+#dropdown-usermenu .dropdown-item {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  color: #6e84a3;
+  cursor: pointer;
+}
+
+#dropdown-usermenu .dropdown-item:hover {
+  background: #edf2f9;
+}
+
+#dropdown-usermenu .dropdown-item svg {
+  margin-right: 0.5rem;
+  font-size: 0.88rem;
+  color: #6e84a3;
+}
+
+@media screen and (max-width: 768px) {
+  #nave #main-header {
+    padding: 0;
+  }
+}
+
+#nave .alert {
+  margin: -40px 5px 46px 5px;
+}
+
+.dotsHeader {
+  color: #6e84a3;
+  cursor: pointer;
+}

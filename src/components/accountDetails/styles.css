@@ -1,0 +1,108 @@
+#new-account-details {
+    padding: 4px 8px;
+    border: 1px solid #D3D2D9 ;
+    border-radius: 8px;
+    background-color: transparent;
+    gap: 8px;
+}
+
+#new-account-details:hover {
+    background-color: #F5F5F7;
+}
+
+.account-details-dropdown-name{
+    font-family: Lato;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 18px;
+    text-align: left;
+    color: #171719;
+}
+
+.account-details-dropdown-email{
+    font-family: Lato;
+    font-size: 12px;
+    max-width: 180px;
+    font-weight: 400;
+    line-height: 18px;
+    text-align: left;
+    color: #525059;
+}
+
+.account-details-show-qr-code {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    background-color: #C8E6FA80;
+    border: none;
+}
+
+.account-details-dropdown-header {
+    gap: 16px;
+    padding: 16px;
+    border-bottom: 1px solid #D3D2D9;
+}
+
+
+.account-details-option {
+    padding: 8px 16px;
+    background-color: transparent;
+    gap: 35px;
+    border: none;
+}
+
+.account-details-logout {
+    border-top: 1px solid #D3D2D9;
+}
+
+.account-details-logout-button{
+    background-color: transparent;
+    border: none;
+    width: 100%;
+    padding: 8px 16px;
+    gap: 35px;
+}
+
+.account-details-logout-info{
+    gap: 8px;
+}
+
+.account-details-option:hover, .account-details-logout-button:hover {
+    background-color: #EAE9ED;
+}
+
+.account-details-logout-button:hover {
+    border-radius: 0px 8px 0px 8px;
+}
+
+.avatar-name-details {
+    gap: 8px;
+}
+
+.hello-text-account {
+    font-family: Lato;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 18px;
+    text-align: left;
+    color: #171719;
+}
+
+#account-details-dropdown {
+    min-width: 239px;
+    min-height:265px;
+    max-width: 282px;
+    border-radius: 8px;
+    border: 1px solid #D3D2D9;
+    background-color: #FFFFFF;
+    position: absolute;
+    top: 44px;
+    right: 1px;
+    z-index: 10;
+}
+
+@media (max-width: 768px) {
+    #account-details-dropdown {
+        top: 39px;
+    }
+}

@@ -1,0 +1,518 @@
+{
+  "upload-image": {
+    "description": "La dimensión recomendada es",
+    "placeholder": "Buscar...",
+    "search": "Buscar"
+  },
+  "advanced": {
+    "form": {
+      "header": {
+        "title": "3. Negociación financiera.",
+        "text": "Tasas administrativas"
+      },
+      "card": {
+        "header": "Negociación financiera.",
+        "section": {
+          "ticket": "Negociación de Entradas",
+          "a-and-b": "Negociación A&B",
+          "withdrawal": "Configuraciones de Retiro",
+          "generic": "Costos Genéricos - Técnicos, Servicios y Tasas POS (máquina de tarjeta) - costos aplicados para entradas y A&B en ventas por POS"
+        },
+        "field-label": {
+          "convenience-fee": "Tasa de Conveniencia (%)",
+          "minimum-convenience-fee": "Tasa Mínima de Conveniencia ({{symbol}})",
+          "credit-receiving-form": "Forma de recepción de crédito",
+          "print-cost": "Costo por Impresión ({{symbol}})",
+          "cancellation-cost": "Costo por Cancelación ({{symbol}})",
+          "withdrawal-possibility": "Posibilidad de retiro de valores",
+          "enable-withdrawal": "Permitir retiro antes del evento",
+          "rebate-rate": "Rebaite (%)",
+          "withdrawal-cost": "Costo por retiro ({{symbol}})",
+          "select-payment-plan": "Seleccione el plan de Pago",
+          "daily-withdrawal-limit": "Límite de retiro diario ({{symbol}})",
+          "courtesy-print-cost": "Costo por cortesía impresa ({{symbol}})",
+          "monthly-machine-quota": "Cuota mensual mínima por máquina ({{symbol}})",
+          "standalone-smart-pos-cost": "Costo SmartPOS por unidad ({{symbol}})",
+          "smart-pos--monthly-fee": "Costo SmartPOS mensualidad ({{symbol}})",
+          "bucket-rental-cost": "Costo de alquiler de baldes ({{symbol}})",
+          "backpack-rental-cost": "Costo de alquiler de mochila caja móvil ({{symbol}})",
+          "debit-rate": "Tasa de Débito (%)",
+          "pdv-administration-fee": "Tasa Administrativa PDV (%)",
+          "credit-rate": "Tasa de Crédito (%)",
+          "pix-rate": "Tasa de PIX (%)",
+          "credit-receiving-method": "Método de recepción de crédito",
+          "anticipation-rate": "Costo de Anticipación (%)",
+          "technician-daily-cost": "Costo diario del técnico ({{symbol}})",
+          "processingFee": "Tasa de procesamiento",
+          "cashWithdrawal": {
+            "label": "Liberar monto retenido",
+            "description": "Hace disponible el monto retenido para transferir",
+            "modalTitle": "Al eliminar, el lote será borrado de todas las sesiones",
+            "modalDescription": "Al activar la liberación del monto retenido, esta configuración será permanente y no podrá modificarse después. Confirme si desea continuar.",
+            "confirm": "Confirmar",
+            "helper": "Una vez desactivado, esta opción no podrá ser activada nuevamente."
+          }
+        },
+        "button": {
+          "save": "Guardar cambios",
+          "next": "Continuar"
+        },
+        "tip": {
+          "anticipation-rate": "Tasa de anticipación para la recepción de ventas en Tarjeta de Crédito o PicPay para ventas en POS (máquina de tarjeta)",
+          "ticket-anticipation-rate": "Tasa de anticipación para la recepción de ventas en Tarjeta de Crédito o PicPay para ventas en línea",
+          "withdrawal-possibility": "Permiso para transferir valores antes de que ocurra el evento (por defecto serán 2 días después siempre que se haya validado al menos la mitad de las entradas)",
+          "cashwithdrawal": "Al habilitarlo, el 'monto retenido' se restablece a cero y se transfiere completamente al monto 'disponible para transferir'."
+        }
+      }
+    },
+    "validation-errors": {
+      "fintxadmon-required": "La tasa mínima de conveniencia es obligatoria.",
+      "fintxmincompra-required": "La tasa mínima de conveniencia es obligatoria.",
+      "fintipoCredito-required": "La forma de recepción de crédito es obligatoria.",
+      "cusAntecipacao-required": "El costo de anticipación es obligatorio.",
+      "fincustimpProd-required": "El costo por impresión es obligatorio.",
+      "fincustimpCanc-required": "El costo por cancelación es obligatorio.",
+      "cusunitarioposavulso-required": "El costo de SmartPOS por unidad es obligatorio.",
+      "custmensalposavulso-required": "El costo mensual de SmartPOS es obligatorio.",
+      "custunitariobalde-required": "El costo de alquiler de cubos es obligatorio.",
+      "custunitariomochilas-required": "El costo de alquiler de mochilas es obligatorio.",
+      "fincustoDebito-required": "La tasa de débito es obligatoria.",
+      "fincustoCredito-required": "La tasa de crédito es obligatoria.",
+      "custxpix-required": "La tasa de PIX es obligatoria.",
+      "finrecebimentocredito-required": "La forma de recepción de crédito es obligatoria nuevamente.",
+      "fincustoAntec-required": "El costo de anticipación es obligatorio nuevamente.",
+      "cusdiariatecnico-required": "El costo del día técnico es obligatorio.",
+      "fintxrebaite-required": "La tasa de rebaja es obligatoria.",
+      "cusSaque-required": "El costo por retiro es obligatorio.",
+      "finpossibilidadesaque-required": "La posibilidad de retirar valores es obligatoria.",
+      "finlimitesaque-required": "El límite diario de retiro es obligatorio.",
+      "fincustimpCort-required": "El costo por cortesía es obligatorio.",
+      "finfranquiamensalmaqingresso-required": "La franquicia mensual por máquina es obligatoria.",
+      "paymentPlan-required": "El plan de pago es obligatorio.",
+      "fintxprocessamento-required": "La tasa de procesamiento es obligatoria",
+      "fintxprocessamento-max": "El valor debe ser menor o igual a {{max-value}}."
+    }
+  },
+  "subheader": {
+    "tickets": "Entradas",
+    "courtesies": "Cortesías",
+    "passport": "Pasaportes / Grupos",
+    "promo": "Códigos promocionales",
+    "promoters": "Promotores / Distribuidores",
+    "sortSectors": "Ordenar Sectores",
+    "locators": "Localizadores"
+  },
+  "tickets": {
+    "modalPassportSector": {
+      "nameRequired": "¡Se requiere el nombre del sector!",
+      "alert": {
+        "success": {
+          "title": "¡Éxito!",
+          "text": "¡El grupo ha sido guardado!"
+        },
+        "error": {
+          "title": "¡Vaya!",
+          "text": "No se pudo guardar el grupo, por favor intenta de nuevo."
+        }
+      },
+      "header": "{{type}} Pasaporte / Grupo",
+      "label": {
+        "name": "Nombre",
+        "category": "Categoría"
+      },
+      "placeholder": "Categorías",
+      "button": {
+        "seatsMap": "Ver Mapa de Asientos",
+        "save": "Guardar"
+      }
+    },
+    "sector-table": {
+      "alert": {
+        "remove": {
+          "title": "¿Quieres eliminar el sector {{sector}} del evento?",
+          "text": "Al eliminar el sector, también se eliminarán todos los lotes y tipos de entradas asociados. ¡Esta eliminación solo es posible si no hay ventas de entradas para este sector!",
+          "confirm": "Eliminar",
+          "cancel": "Cancelar",
+          "button-text": "Ok",
+          "success": {
+            "title": "Sector eliminado con éxito!"
+          },
+          "error": {
+            "title": "Error al eliminar el Sector!",
+            "restriction": "No se pudo eliminar el sector, ya que hay entradas vendidas.",
+            "generic": "Ocurrió un error interno, por favor intenta nuevamente."
+          }
+        }
+      },
+      "loading": "Por favor espera",
+      "add-lot-button": "Crear lote y entradas",
+      "text-bar": {
+        "lot": "Lote",
+        "value": "Valor",
+        "sold-plus-pending": "Vendido + Pendiente",
+        "available": "Disponible",
+        "availability": "Disponibilidad",
+        "actions": "Acciones",
+        "linkedSessions": "Sessões vinculadas"
+      },
+      "pending-lot": "No se encontró ningún lote"
+    },
+    "lot-table": {
+      "alert": {
+        "remove": {
+          "text": "Lote Eliminado"
+        },
+        "button-text": "Ok",
+        "error": {
+          "title": "Fallo",
+          "restriction": "No se pudo eliminar el lote, ya que hay entradas vendidas.",
+          "remove": "Ocurrió un error al intentar eliminar el lote, por favor intenta nuevamente.",
+          "load": "Error al cargar lotes, ¡por favor intenta nuevamente!."
+        }
+      },
+      "toast": {
+        "update-lot": {
+          "success": "Modificado",
+          "error": "Hubo un problema, ¡por favor intenta nuevamente!"
+        },
+        "update-ticket": {
+          "success": "¡Entrada Modificada!",
+          "error": "Hubo un problema, ¡por favor intenta nuevamente!"
+        }
+      },
+      "visible": "visible",
+      "invisible": "invisible",
+      "noTicketFound": "No se encontraron entradas",
+      "deletion": {
+        "sessionAlertTitle": "Al eliminar, el lote será eliminado de todas las sesiones",
+        "sessionAlertDescription": "Al confirmar, el lote y sus entradas serán eliminados en todas las sesiones del evento. Esta acción es irreversible. ¿Desea continuar?",
+        "confirmButton": "Eliminar lote"
+      }
+    },
+    "modal-sector": {
+      "editTitle": "Editar Sector",
+      "createTitle": "Crear Nuevo Sector",
+      "validation-errors": {
+        "name-required": "¡El nombre es obligatorio!",
+        "name-unique": "Este nombre de sector ya existe"
+      },
+      "alert": {
+        "button-text": "Ok",
+        "success": {
+          "title": "¡Éxito!",
+          "update-text": "¡El sector fue editado!",
+          "add-text": "¡El sector fue registrado!"
+        },
+        "error": {
+          "edit": {
+            "title": "¡Error!",
+            "text": "Ocurrió un error al editar el sector. Por favor, intenta de nuevo."
+          },
+          "add": {
+            "title": "Error {{error}}",
+            "text": "Ocurrió un error al crear el sector. Por favor, intenta de nuevo."
+          }
+        }
+      },
+      "label": {
+        "name": "Nombre",
+        "category": "Categoría"
+      },
+      "placeholder": {
+        "category": "Categorías",
+        "name": "Ejemplo: balcon"
+      },
+      "button": {
+        "seats-map": "Mapa de asientos",
+        "save": "Guardar",
+        "create": "Crear setor",
+        "edit": "Editar setor"
+      }
+    },
+    "modal-lot": {
+      "operation": {
+        "label": {
+          "edit": "EDITAR",
+          "create": "CREAR"
+        },
+        "alter": "Modificar",
+        "create": "Crear"
+      },
+      "alert": {
+        "button-text": "Ok",
+        "text": "¡Cambios realizados!",
+        "patch": "¡Lote actualizado con éxito!",
+        "update": "¡Lote modificado con éxito!",
+        "operation": "¡Lote {{operation}} con éxito!",
+        "error": {
+          "load-tickets": {
+            "title": "Error {{error}}!",
+            "text": "No fue posible cargar las entradas, intenta nuevamente."
+          },
+          "load-channels": "No fue posible cargar los canales de venta"
+        },
+        "createLot": {
+          "success": "¡Lote creado con éxito!",
+          "fail": "¡Se produjo un error al crear el lote, intenta de nuevo!"
+        }
+      },
+      "error": {
+        "name-unique": "Ya existe un lote con ese nombre",
+        "name-required": "¡El nombre del lote es obligatorio!",
+        "valueRequired": "¡Se requiere el valor del lote!",
+        "lotMinValue": "El valor del lote debe ser mayor o igual a 0",
+        "patch": "¡Error al actualizar el lote!",
+        "lot-and-ticket": "¡Error al modificar Lote y Entrada!",
+        "lot": "¡Error al modificar Lote!",
+        "ticket": "¡Error al modificar Entrada!",
+        "min-tickets": "¡Se necesita al menos una entrada!",
+        "selected-fields": "¡Verifica los campos de cantidad y precio de las entradas seleccionadas!",
+        "lot-operation": "¡Error al {{operation}} el lote!",
+        "ticketQuantityRequired": "¡Se requiere la cantidad de entradas!",
+        "ticketMinQuantity": "La cantidad de entradas debe ser un número mayor o igual a 0!",
+        "fillThisField": "Rellene este campo."
+      },
+      "header": {
+        "edit": "EDITAR LOTE",
+        "passport": "{{operationLabel}} LOTE"
+      },
+      "info-text": {
+        "lot": "Información del Lote",
+        "tickets": "Entradas relacionadas"
+      },
+      "label": {
+        "name": "Nombre del lote",
+        "expire": "Fecha de expiración",
+        "available": "Cantidad disponible",
+        "sell-value": "Valor de venta",
+        "min-buy": "Mínimo por compra",
+        "max-buy": "Máximo por compra",
+        "channels": "Canales de venta",
+        "limit": "¿Limitar por CPF?",
+        "limit-quantity": "Máximo por CPF",
+        "description": "Descripción",
+        "quantity": "Cantidad",
+        "price": "Precio"
+      },
+      "placeholder": {
+        "expiration": "Fecha de expiración",
+        "channels": "Selecciona los canales de venta",
+        "tickets": "Selecciona las entradas del lote"
+      },
+      "limited": "Limitado",
+      "unlimited": "Ilimitado",
+      "button": {
+        "remove": "Eliminar",
+        "save": "Guardar"
+      },
+      "createModal": {
+        "header": "Crear Nuevo Lote",
+        "label": {
+          "name": "Nombre",
+          "quantityLot": "Cantidad para la Venta",
+          "valueLot": "Precio Normal del Boleto",
+          "lotExpiration": "Fecha de Vencimiento"
+        },
+        "placeholder": {
+          "lotExpiration": "Fecha de Expiración"
+        }
+      }
+    },
+    "modal-ticket-type": {
+      "validation-error": {
+        "name-required": "¡Introduce un nombre para el tipo de entrada!",
+        "quantity-required": "¡Introduce la cantidad de entradas disponibles para este tipo!",
+        "quantity-available": "¡La cantidad de entradas debe ser menor o igual al total disponible del lote!",
+        "percentage-required": "¡Introduce el valor del descuento en porcentaje!",
+        "percentage-valid-value": "¡Introduce un valor válido para el descuento!"
+      },
+      "alert": {
+        "button-text": "Ok",
+        "title": "¡Entrada creada con éxito!",
+        "error": "Ocurrió un error al guardar la entrada."
+      },
+      "header": "CREAR TIPO DE ENTRADA",
+      "info-text": "Información del Tipo de Entrada",
+      "label": {
+        "name": "Nombre del tipo de entrada",
+        "quantity": "Cantidad disponible",
+        "percentage": "Porcentaje de descuento"
+      },
+      "placeholder": {
+        "name": "Introduce el nombre del lote",
+        "quantity": "Introduce la cantidad de entradas"
+      },
+      "save-button": "Guardar"
+    },
+    "modal-link": {
+      "alert": {
+        "button-text": "Ok",
+        "update": {
+          "title": "¡Actualizado!",
+          "text": "¡Cambios realizados!",
+          "error": {
+            "title": "¡ERROR! {{error}}",
+            "text": "¡ERROR, intenta de nuevo!"
+          }
+        },
+        "error": {
+          "title": "Error {{error}}!",
+          "text": "No fue posible cargar comisionados, intenta de nuevo."
+        }
+      },
+      "loading": "Cargando Promotores / Divulgadores...",
+      "header": "Vincular Entrada al Promotor / Divulgador",
+      "label": {
+        "name": "Nombre",
+        "limit": "Límite de Venta"
+      },
+      "button": "Asociar"
+    },
+    "modal-public": {
+      "header": "Ayuda al Usuario",
+      "large-text": "¡Ops! No fue posible.",
+      "info-text": {
+        "gray": "No fue posible vincular tu entrada a un grupo de personas o Promotor / Divulgador. Para vincular, primero",
+        "blue": "haz tu entrada privada."
+      },
+      "medium-text": "¿Deseas hacer la entrada Privada?",
+      "button": {
+        "confirm": "Sí",
+        "cancel": "No"
+      }
+    },
+    "ticketsTable": {
+      "alert": {
+        "text": "¡Activa el lote para poder cambiar billetes!"
+      },
+      "toast": {
+        "ticketUpdated": "¡Entrada actualizada!",
+        "sectorLotUpdated": "¡Actualizado!",
+        "ticketTypeDeleted": "Tipo de entrada eliminado con éxito.",
+        "ticketOverQnt": "¡La cantidad de entradas supera el número de entradas disponibles!",
+        "ticketUnderQnt": "¡La cantidad de entradas es menor que el número de entradas vendidas!",
+        "ticketInvalidQnt": "Cantidad de entradas inválida!",
+        "ticketTypeDeleteError": "No es posible eliminar un tipo de entrada con entradas vendidas"
+      },
+      "deletion": {
+        "sessionAlertTitle": "Al eliminar, el ingreso será eliminado de todas las sesiones",
+        "alertTitle": "Eliminar ingreso",
+        "sessionAlertDescription": "Al confirmar, los ingresos serán eliminados en todas las sesiones del evento. Esta acción es irreversible. ¿Desea continuar?",
+        "alertDescription": "Al confirmar, la acción no podrá ser deshecha. ¿Desea realmente eliminar el ingreso",
+        "confirmButton": "Eliminar ingreso",
+        "error": "Error al eliminar el ingreso"
+      },
+      "available": "disponible",
+      "activeLot": "¡Activa el lote para poder cambiar billetes!",
+      "changedSuccessfully": "¡Cambió!",
+      "deletedSuccessfully": "Tipo de ticket eliminado exitosamente.",
+      "errorDeletingTicket": "No se puede eliminar un tipo de entrada con entradas vendidas",
+      "ticketChangedSuccessfully": "Boleto cambiado!",
+      "ticketQtyExceedsAvailable": "¡El número de entradas supera el número de entradas disponibles!",
+      "ticketQtyLessThanSold": "¡Número de entradas menor que el número de entradas vendidas!",
+      "invalidTicketQty": "¡Número de entradas no válido!",
+      "closeAlert": "Cerrar"
+    }
+  },
+  "pagination": {
+    "results": "Resultados por Página",
+    "displaying": "Mostrando {{currentPageTotal}} de {{total}}",
+    "newDisplaying": "de {{total}}",
+    "newPage": "Página {{currentPage}}",
+    "newTotalPages": "de {{totalPages}}",
+    "page": "Página {{currentPage}} de {{totalPages}}"
+  },
+  "components": {
+    "hello": "",
+    "header": {
+      "qrcode": "Qrcode"
+    }
+  },
+  "header": {
+    "hello": "Hola",
+    "modalOptions": {
+      "profile": "Perfil",
+      "userQrcode": "Código QR del usuario",
+      "terms": "Condiciones de uso",
+      "support": "Apoyo",
+      "logout": "Cerrar sesión"
+    },
+    "buttons": {
+      "myQrcodeText": "Mi Código QR"
+    },
+    "qrcode": "Qrcode",
+    "modalQrcode": {
+      "text": "Este es el Qrcode utilizado para la operación de su evento",
+      "noQrcodeText": "¡Su QRCode no ha sido generado!",
+      "generateQrcode": "Generar Qrcode",
+      "loading": "Espera! generando QRCode...\n"
+    }
+  },
+  "breadcrumb": {
+    "auditActivities": "Auditoría de actividad",
+    "talkWithSupport": "Habla con el soporte",
+    "dashboard": "Tablero",
+    "events": "Eventos",
+    "bar": "Eventos",
+    "menu": "Menú",
+    "stock": "Inventario General",
+    "sectors": "Sectores",
+    "sales": "Ventas",
+    "details": "Detalles",
+    "tickets": "Boletos",
+    "checkin": "Check-in",
+    "users": "Usuarios",
+    "profile": "Perfil",
+    "organizations": "Organizaciones",
+    "finacialDashboard": "Painel Financiero - Tablero",
+    "finacialTransfers": "Painel Financiero - Transferencias",
+    "finacialPlans": "Painel Financiero - Planes de Pago",
+    "equipments": "Equipamientos",
+    "equipmentType": "Equipamientos > Categorías",
+    "products": "Productos",
+    "establishments": "Establecimientos",
+    "establishment": "Establecimiento",
+    "organization": "Organización",
+    "user": "Usuario",
+    "faqs": "Preguntas Frecuentes",
+    "configurations": "Configuraciones",
+    "eventCategories": "Categorías de Eventos",
+    "nomenclatures": "Nomenclaturas",
+    "yourAccount": "Tu cuenta"
+  },
+  "buttonSpinner": {
+    "loading": "Cargando..."
+  },
+  "datepicker": {
+    "timeCaption": "Hora",
+    "startDate": "Fecha de Inicio",
+    "endDate": "Fecha de finalización",
+    "startDateLabel": "Fecha de inicio",
+    "todayButton": "Hoy",
+    "selectDate": "Selecciona la fecha",
+    "date": "Fecha",
+    "expirationDate": "Fecha de expiración",
+    "startDate2": "Fecha de inicio",
+    "endDate2": "Fecha final",
+    "searchByDate": "Buscar por fecha"
+  },
+  "imageInstructionsModal": {
+    "title": "Crea imágenes atractivas para tus eventos",
+    "clearInfoTitle": "Información Clara",
+    "clearInfoDesc": "Asegúrate de que el texto (nombre del evento, fecha, ubicación) sea legible y visible en diferentes tamaños.",
+    "safeAreaTitle": "Área Segura",
+    "safeAreaDesc": "Evita que se corten informaciones importantes. Asegúrate de que el formato esté de acuerdo con lo especificado.",
+    "multiUseTitle": "Uso en Varios Lugares",
+    "multiUseDesc": "La imagen se usará en diversos formatos en el marketplace. Debe ser impactante incluso en tamaños más pequeños.",
+    "textAndImageTitle": "Texto e Imagen",
+    "textAndImageDesc": "Menos texto, más impacto visual. La imagen debe representar bien el evento.",
+    "concludeButton": "Concluir"
+  },
+  "dropzone": {
+    "title-completition": "o seleccionar archivos",
+    "file-type": "tipo de archivo"
+  },
+  "dialogModal": {
+    "cancelButton": "Cancelar"
+  }
+}

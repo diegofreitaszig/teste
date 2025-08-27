@@ -1,0 +1,24 @@
+.details-user-1 h6{
+    font-size: 13px;
+}
+.details-user-2 {
+    margin: 0;
+    padding: 0;
+}
+.details-user-2 h6{
+    font-size: 13px;
+}
+.details-user-info{
+    border-bottom: 1px solid #edf2f9;
+    padding-bottom: 13px;
+}
+.details-user-table h6{
+    font-size: 13px;
+}
+.link-whatts{
+    color:#128c7e;
+    text-decoration: underline;
+}
+.link-whatts:hover{
+    color:#094740;
+}

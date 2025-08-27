@@ -1,0 +1,38 @@
+#toggle-switch {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10px;
+  align-items: flex-end;
+}
+#amount-tickets-label::before {
+  border-color: #600ea3 !important;
+  background-color: #600ea3 !important;
+}
+#customSwitchGraph:checked ~ .custom-control-label::before {
+  border-color: #0050c3 !important;
+  background-color: #0050c3 !important;
+}
+#customSwitchGraph:focus:not(:checked) ~ .custom-control-label::before {
+  border-color: #600ea3 !important;
+  background-color: #600ea3 !important;
+}
+
+/* #bar-chart{
+    width: 100% !important;
+} */
+#chart-content {
+  width: 100% !important;
+  overflow-x: auto;
+}
+
+#total-value-label {
+  margin-right: 45px;
+  color: #12263f;
+  font-size: 0.825rem;
+  font-weight: bold;
+}
+#amount-tickets-label {
+  color: #12263f;
+  font-size: 0.825rem;
+  font-weight: bold;
+}

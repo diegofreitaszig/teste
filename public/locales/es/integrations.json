@@ -1,0 +1,123 @@
+{
+  "header": {
+    "title": "Integraciones",
+    "subtitle": "Integre a través de API's según las necesidades de su evento",
+    "actionButton": "Crear integración",
+    "categoryFilter": "Filtrar por categoría"
+  },
+  "cards": {
+    "meta": {
+      "title": "Meta",
+      "description": "Configure el Pixel ID para capturar datos relevantes y mejorar su análisis de campañas."
+    },
+    "analytics": {
+      "title": "Google Analytics",
+      "description": "Optimice su análisis de campañas configurando su código de GA para capturar datos relevantes."
+    },
+    "ads": {
+      "title": "Google Ads",
+      "description": "Ingrese su código para capturar y analizar los datos de sus campañas usando los anuncios."
+    },
+    "publicApi": {
+      "title": "API de consulta",
+      "description": "Permite que usted o su socio acceda a la información de este evento en tiempo real a través de un Token.",
+      "updateToken": {
+        "title": "¿Desea actualizar el token de la API?",
+        "description": "Al actualizar, el token actual se desactivará y será necesario integrar el nuevo token nuevamente en su sistema. Esta acción no podrá deshacerse.",
+        "confirmButton": "Actualizar token",
+        "cancelButton": "Cancelar",
+        "successToken": "El token ha sido actualizado. ¡Reemplácelo en su sistema!"
+      },
+      "expiredToken": {
+        "text": "La integración 'API de Consulta' no está disponible porque el token ha expirado.",
+        "button": "Actualizar aquí"
+      }
+    },
+    "marketingAutomation": {
+      "title": "RD Station Marketing API",
+      "description": "Solución para apalancar el marketing y las ventas."
+    },
+    "custom": {
+      "description": "Esta integración permite aplicar cupones de descuento para sus acciones promocionales."
+    }
+  },
+  "common": {
+    "configureIntegration": "Configurar integración",
+    "close": "Cerrar",
+    "save": "Guardar",
+    "makeToken": "Generar token",
+    "integrate": "Integrar",
+    "edit": "Editar",
+    "makeNew": "Crear nuevo",
+    "integration": "integración",
+    "update": "Actualizar",
+    "wait": "Espere...",
+    "loadingText": "estamos cargando la lista de integraciones :)",
+    "disableIntegration": {
+      "title": "¿Realmente desea desactivar esta integración?",
+      "description": "Los datos ingresados para configurarla se eliminarán y su función se interrumpirá tras la confirmación.",
+      "descriptionCustom": "La función de esta integración no se aplicará a las compras realizadas a partir de ahora. Las compras anteriores no se ven afectadas.",
+      "confirmButton": "Desactivar",
+      "cancelButton": "Volver",
+      "success": "¡Integración desactivada con éxito!",
+      "error": "Error al desactivar la integración. ¡Intente nuevamente!"
+    },
+    "enableIntegration": {
+      "success": "¡Integración activada con éxito!",
+      "error": "Error al activar la integración. ¡Intente nuevamente!"
+    },
+    "editIntegration": {
+      "success": "¡Integración editada con éxito!",
+      "error": "Error al editar la integración. ¡Intente nuevamente!"
+    },
+    "createIntegration": {
+      "success": "¡Integración creada con éxito!",
+      "error": "Error al crear la integración. ¡Intente nuevamente!"
+    }
+  },
+  "filter": {
+    "options": {
+      "all": "Todos",
+      "marketing": "Marketing",
+      "general": "General",
+      "custom": "Personalizadas"
+    }
+  },
+  "badges": {
+    "marketing": "MARKETING",
+    "general": "GENERAL",
+    "custom": "PERSONALIZADA"
+  },
+  "modal": {
+    "publicApiDesc": "Esta integración permite que usted o su socio acceda a la información de este evento en tiempo real a través de un Token protegido, proporcionado por usted o su socio.",
+    "analytics": {
+      "analyticsCode": "Ingrese el código de Google Analytics",
+      "analyticsLabel": "Código de Google Analytics"
+    },
+    "meta": {
+      "codeVerifierLabel": "Código de verificación del dominio",
+      "pixelId": "Ingrese el Pixel ID",
+      "codeVerifier": "Ingrese el código de verificación del dominio"
+    },
+    "ads": {
+      "conversionId": "ID de conversión de Google Ads",
+      "conversionIdPlace": "Ingrese el ID de conversión",
+      "snippet": "Snippet de conversión de Google Ads",
+      "snippetPlace": "Ingrese el snippet de conversión"
+    },
+    "publicApi": {
+      "publicTokenLabel": "API's para integración",
+      "publicTokenText": "Utiliza el tipo de autenticación Bearer token para integrarte con la API. Es válido por 4 meses a partir de su creación.",
+      "tokenExpired": "EL TOKEN EXPIRÓ EL",
+      "needsUpdate": "NECESITA SER ACTUALIZADO.",
+      "valid": "VÁLIDO HASTA",
+      "buyersUrlLabel": "Dirección de consulta de compradores",
+      "urlTextDescription": "Use esta URL para integrar y consultar datos de nuestro sistema a través del método GET.",
+      "urlTextDescriptionPostCheckin": "Utilice esta URL para realizar el check-in del boleto por ID usando el método POST.",
+      "checkinUrlLabel": "Dirección de consulta de check-ins realizados",
+      "participantsUrlLabel": "Dirección de consulta de participantes",
+      "ticketsUrlLabel": "Dirección de consulta de entradas",
+      "burnTicket": "Ejecutar check-in del boleto por ID"
+    }
+  }
+}

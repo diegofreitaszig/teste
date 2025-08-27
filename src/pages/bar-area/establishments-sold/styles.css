@@ -1,0 +1,50 @@
+.caixaTop:not(:first-child):not(:last-child) {
+  margin-left: 20px;
+  margin-right: 20px;
+  display: flex;
+}
+.sale-action{
+  cursor: pointer;
+}
+.sale-action svg{
+  font-size: 18px;
+  margin-left: 15px;
+  margin-top: 3px;
+  color: #8fa5b2;
+}
+.sale-action:hover svg{
+  color: #2c7be5;
+}
+
+.card-header select, .card-header input{
+  height: 48px;
+}
+.card-header row{
+  display: flex;
+  justify-content: space-between;
+}
+.card-header .form-control{
+  border:none;
+  color: #4F6C7C;;
+}
+.card-header .form-control:hover {
+  border-color: none;
+}
+.card-header .col-sm{
+  border-left: 2px solid #edf2f9;
+}
+.card-header .col-sm:first-child{
+  border-left: none;
+}
+.btn-actions{
+  text-align: right;
+  display: flex;
+  align-items: center;
+  padding: 0.5rem 1rem !important;
+}
+#table-sales .badge{
+  min-width: 65px ;
+}
+#table-sales .payment-none{
+  color: #95aac9;
+}

@@ -1,0 +1,12 @@
+@media screen and (max-width: 768px){
+.card-event.card-cancel{
+    height: 95px !important;
+    overflow: hidden;
+}
+.card-cancel .mobile-buttons{
+    display: flex;
+    top: auto;
+    background: transparent;
+    box-shadow: none;
+}
+}

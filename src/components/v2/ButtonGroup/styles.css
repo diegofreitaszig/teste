@@ -1,0 +1,22 @@
+.button-group-gap-2 {
+    gap: 8px;
+}
+
+.button-group-item.active {
+    background-color: #C8E6FA;
+    border: 1px solid #0050C3;
+    color: #0050C3;
+    font-family: Lato;
+    font-weight: 700;
+    line-height: 150%;
+    letter-spacing: 0px;
+}
+
+.button-group-item {
+    border-radius: 8px;
+    gap: 8px;
+    padding: 8px 16px;
+    border: 1px solid #D3D2D9;
+    cursor: pointer;
+    background-color: #FFFFFF;
+}

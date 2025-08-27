@@ -1,0 +1,71 @@
+.transfer-transactions-table {
+  border-radius: 8px;
+  border: 1px solid #edf2f9;
+  background: #fff;
+  box-shadow: 0px 12px 24px 0px rgba(18, 38, 63, 0.03);
+
+  .card-table .thead-light th {
+    padding: 0 1rem 1rem 1rem !important;
+  }
+
+  .transfer-transactions-table-padding {
+    background: #f9fbfd;
+    padding-top: 1rem;
+    border-radius: 0 0 8px 8px;
+    width: 100%;
+    @media screen and (max-width: 925px) {
+      width: 891px;
+    }
+  }
+
+  .transfer-transactions-table-wrapper {
+    overflow: auto;
+    border-radius: 8px 8px 0 0;
+  }
+
+  .transfer-status-column,
+  .transfer-value-column {
+    min-width: 120px;
+  }
+}
+
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  align-items: center;
+  font-family: Lato;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 120%;
+  text-transform: uppercase;
+}
+
+.requested {
+  color: #600ea3;
+  background: #f3ecf8;
+}
+
+.review {
+  color: #694c00;
+  background: #ffeab5;
+}
+
+.denied {
+  color: #730a46;
+  background: #ffe1d7;
+}
+
+.approved {
+  color: #0050c3;
+  background: #c8e6fa;
+}
+
+.paid {
+  color: #00422a;
+  background: #cef2e5;
+}
+
+.canceled {
+  color: #3a3940;
+  background: #eae9ed;
+}

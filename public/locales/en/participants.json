@@ -1,0 +1,58 @@
+{
+  "tag": {
+    "mainTitle": "Tags",
+    "title": "Configure tag",
+    "description": "Customize the tag that will be affixed to the participant's identification badge.",
+    "size": "Size",
+    "width": "Width",
+    "height": "Height",
+    "widthPlaceholder": "Enter the width",
+    "heightPlaceholder": "Enter the height",
+    "chooseInfo": "Choose up to 3 pieces of information to display",
+    "selectInfo": "Select up to three pieces of information",
+    "preview": "Preview",
+    "printTest": "Print test",
+    "save": "Save",
+    "limitExceeded": "It's not possible to add more than three options",
+    "showQrCode": "QR Code for entry validation",
+    "saveSuccess": "Label settings saved successfully!",
+    "saveError": "Unable to save settings. Please try again"
+  },
+  "header": {
+    "title": "Participants",
+    "subtitle": "Detailed list of participants inserted in the purchases made.",
+    "exportList": "Export List"
+  },
+  "loading": {
+    "title": "wait...",
+    "text": "we are loading the list of participants :)"
+  },
+  "subheader": {
+    "participantsList": "Participants List",
+    "subscriptionForm": "Subscription Form",
+    "tag": "Tags"
+  },
+  "participantsTab": {
+    "qrCode": "QR Code Validation",
+    "resetCheckins": "Reset Check-ins",
+    "searchByCodeOrName": "Search by code or name",
+    "search": "Search",
+    "table": {
+      "code": "Ticket Code",
+      "name": "Name",
+      "ticketType": "Ticket Type",
+      "lot": "Lot",
+      "sector": "Sector",
+      "session": "Session",
+      "checkin": "Check-in",
+      "tag": "Tag",
+      "checkinUnavailable": "Check-in unavailable",
+      "checkinAvailable": "Perform Check-in",
+      "resultsPerPage": "Results per page:",
+      "displayingItems": "Showing {{count}} of {{total}}",
+      "page": "Page {{page}} of {{total}}"
+    },
+    "checkinUnavailable": "Check-in unavailable",
+    "checkinAvailable": "Perform Check-in"
+  }
+}

@@ -1,0 +1,107 @@
+.rounded-tag {
+    background-color: #95aac9;
+    border-radius: 25px;
+    font-weight: bolder;
+    color: #fff;
+    text-align: center;
+    transition: all 0.3s;
+    font-size: 12px;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.card-command {
+    min-height: 126px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.card-command:hover {
+    box-shadow: 0 .300rem .60rem rgba(0,0,0,.25)!important;
+}
+
+.tag-active {
+    background-color: #20c4f4 !important;
+    cursor: initial !important;
+}
+
+.card-create {
+    padding: 10px;
+    border: 2px dashed #95aac9;
+    color: #95aac9;
+    font-weight: bolder;
+    cursor: pointer;
+    border-radius: 15px;
+    min-height: 126px;
+    padding-top: 36px;
+}
+
+.card-create:hover {
+    border: 2px solid #95aac9 !important;
+}
+
+/* .event-progress-bar {
+    text-align: center;
+    color: #95aac9;
+    margin-top: 0.25rem;
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+} */
+
+.card .progress-bar.pago {
+    background-color: #19F775 !important;
+}
+
+.card .progress-bar.aberto {
+    background-color:  #575757 !important;
+}
+
+.card .progress-bar.faltando {
+    background-color: #A71F1C !important;
+}
+
+.card .event-progress-bar .progress-sm {
+    height: .5rem;
+    margin-top: 0.5rem;
+    border-radius: 20px;
+}
+
+.tag-sit {
+    color: #fff;
+    border-radius: 25px;
+    font-weight: bolder;
+    text-align: center;
+    width: 60px;
+    font-size: 12px;
+    padding: 2px;
+}
+
+.tag-sit.pago {
+    background-color: #19F775 !important;
+}
+
+.tag-sit.aberto {
+    background-color: #575757 !important;
+}
+
+.tag-sit.faltando {
+    background-color: #A71F1C !important;
+}
+
+.card-name {
+    color: #95aac9;
+    font-weight: bold;
+}
+
+.value-span {
+    color: #20c4f4;
+    font-size: 40px;
+}
+
+.payments-card {
+  background-color:  #506D7C;
+  color: #fff;
+  border-radius: 5px;
+  font-weight: bold;
+}
+

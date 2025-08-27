@@ -1,0 +1,42 @@
+.equipment-general {
+  margin: 0;
+}
+.equipment-general .card-title-event {
+  border-radius: 8px;
+}
+.equipment-general h1 {
+  font-size: 30px;
+  color: #600ea3;
+  font-weight: 100;
+}
+.equipment-general h2 {
+  font-size: 17px;
+  color: #95aac9;
+  font-weight: 100;
+  font-style: italic;
+}
+.licenses-infos {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+.card-item span {
+  font-size: 0.8rem;
+}
+.card-item .card-item-icon {
+  color: #95aac9;
+  font-size: 21px;
+  margin-top: -5px;
+}
+.CircularProgressbar {
+  height: 6rem;
+}
+.container-fluid .content-title span {
+  font-weight: 100;
+  font-size: 1.5rem;
+  color: #0050c3;
+}
+.modalCircularProg {
+  top: 50px;
+  left: 25px;
+}

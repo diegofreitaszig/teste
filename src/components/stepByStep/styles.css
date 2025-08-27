@@ -1,0 +1,116 @@
+.card-step {
+  margin-top: 10px;
+  background-color: #e6f0f6;
+  padding: 0.25rem;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+}
+.step-container {
+  display: flex;
+  padding: 0.5rem;
+  flex-direction: row;
+  width: 100%;
+}
+.step-content {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  text-align: center;
+}
+.step-button-container {
+  display: flex;
+  flex-direction: row;
+  margin-bottom: 0.25rem;
+  margin-top: 0.25rem;
+}
+.step-button-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  flex-grow: 1;
+}
+.step-button-row {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.bar-left-side-container {
+  display: flex;
+  flex-grow: 1;
+  height: 100%;
+  justify-content: center;
+  flex-direction: column;
+  width: 100%;
+}
+.bar-left-side {
+  height: 3px;
+  background-color: #d8e2e7;
+  width: 100%;
+}
+.bar-left-side-complete {
+  height: 3px;
+  background-color: #2075f4;
+  width: 100%;
+}
+.step-button {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  border: 3px solid #d8e2e7;
+  border-radius: 15px;
+}
+.step-button-complete {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  padding: 4px;
+  border: 3px solid #2075f4;
+  border-radius: 15px;
+}
+.step-bar {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-grow: 1;
+}
+.bar-right-side {
+  width: 100%;
+  background-color: #d8e2e7;
+  height: 3px;
+}
+.bar-right-side-complete {
+  width: 100%;
+  background-color: #2075f4;
+  height: 3px;
+}
+.step-button button {
+  padding: 11px;
+  background-color: #fff;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.step-button:hover button {
+  cursor: not-allowed;
+}
+.step-button-complete button {
+  padding: 7px;
+  background-color: #2075f4;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.step-info {
+  font-size: 0.75rem;
+  display: flex;
+  justify-content: center;
+  color: #4f6c7c;
+}
+.step-info-complete {
+  font-size: 0.75rem;
+  display: flex;
+  justify-content: center;
+  color: #2075f4;
+}

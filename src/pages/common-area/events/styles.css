@@ -1,0 +1,470 @@
+#list-events {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem 0rem;
+}
+
+#list-events .card-event {
+  width: 100%;
+  position: relative;
+}
+
+#list-events.card-list .card-grid {
+  width: 100% !important;
+  max-width: 100% !important;
+  flex: 0 0 100%;
+}
+
+#list-events.card-box .card-event .card-event-main {
+  flex-wrap: wrap;
+}
+
+#list-events .card-event .card-event-name {
+  width: calc(100% - 115px);
+  margin-left: 1rem;
+}
+
+#list-events .card-event .event-name {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* CARDS IN GRID */
+#list-events.card-box .card-event {
+  height: 290px;
+  float: left;
+}
+
+#list-events.card-box .card-event-infos,
+#list-events.card-box .event-progress-bar,
+#list-events.card-box .card-event .card-event-name {
+  width: 100%;
+  min-width: 100%;
+}
+
+#list-events.card-box .card-event-infos {
+  display: block;
+  position: absolute;
+  top: 0.75rem;
+}
+
+#list-events.card-box .card-event .card-date {
+  position: absolute;
+  top: 0.5rem;
+  left: 1.5rem;
+}
+
+#list-events.card-box .card-event .event-img {
+  width: 100%;
+  height: 150px;
+  border-radius: 0;
+  margin-left: 0;
+}
+
+#list-events.card-box .card-event .card-event-name {
+  margin-left: 0;
+  margin-top: 0.5rem;
+}
+
+#list-events.card-box .event-progress-bar {
+  margin-top: 200px;
+  text-align: left;
+}
+
+#list-events.card-box .dotsMobile {
+  position: absolute;
+  top: 200px;
+}
+
+.amount-menu {
+  background-color: #d8e2e7;
+  color: #183153;
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  border-radius: 15px;
+  margin-left: 10px;
+}
+
+.filter-amount {
+  background-color: #2075f4;
+  color: #fff;
+  padding-left: 7px;
+  padding-right: 7px;
+  padding-top: 3px;
+  padding-bottom: 3px;
+  border-radius: 15px;
+  margin-left: 10px;
+}
+
+.icon-menu {
+  transform: rotate(-40deg);
+}
+
+.btn-cards-event {
+  padding: 12px;
+}
+
+#btntableview-1 svg {
+  margin-left: 10px;
+  box-sizing: content-box;
+}
+
+#btntableview-2 svg {
+  margin-left: 10px;
+  box-sizing: content-box;
+}
+
+.btn-outline-primary-export {
+  border: 2px solid #8fa5b2;
+  color: #8fa5b2;
+}
+
+.btn-outline-primary-export:hover {
+  color: #fff;
+  background-color: #6e84a3;
+  border-color: #6e84a3;
+}
+
+.btn-outline-primary-events {
+  border: 2px solid #2075f4;
+  color: #2075f4;
+}
+
+.btn-outline-primary-events:hover {
+  background-color: #6495ed;
+  color: #fff;
+  border-color: #6495ed;
+}
+
+/* CORREÇÃO BOOTSTRAP */
+@media (min-width: 1400px) {
+  .col-xxl-3 {
+    flex: 0 0 25%;
+    max-width: 25%;
+  }
+}
+
+@media (max-width: 768px) {
+  #list-events .card-event {
+    flex-direction: column;
+  }
+
+  #list-events .card-event-infos,
+  #list-events .event-progress-bar {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  #list-events.card-box .event-progress-bar {
+    text-align: left;
+  }
+
+  /* AJUSTES RESPONSIVOS PARA LAYOUT EM LISTA */
+  #list-events.card-list .event-progress-bar .row {
+    flex-flow: column;
+    align-items: start;
+    flex-wrap: wrap;
+  }
+
+  #list-events.card-list .card-event .card-date {
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: center;
+    padding: 0 0.3rem;
+    background-color: #183153;
+  }
+
+  #list-events.card-list .card-event .card-date .date-day {
+    font-size: 0.7rem;
+  }
+
+  #list-events.card-list .card-event .card-date .date-month {
+    font-size: 0.7rem;
+    margin: 0;
+    font-weight: bold;
+    margin-left: 0.3rem;
+  }
+
+  #list-events.card-list .card-event .event-location,
+  #list-events.card-list .card-event .event-img {
+    display: none;
+  }
+
+  #list-events.card-list .dotsMobile {
+    position: absolute !important;
+    top: 30px !important;
+  }
+}
+
+.card-event-main {
+  margin-top: 0.25rem;
+}
+
+.card-event-main,
+.card-event .card-event-infos {
+  display: flex;
+  align-items: center;
+}
+
+.card-event .card-date {
+  width: 50px;
+  min-width: 50px;
+  height: 55px;
+  background: #95aac9;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.card-event-name {
+  margin-left: 1rem;
+}
+
+#events-date-filter,
+#events-total-value {
+  display: none;
+}
+
+.event-progress-bar {
+  text-align: center;
+  color: #95aac9;
+  margin-top: 0.25rem;
+  padding-top: 0.3rem;
+  padding-bottom: 0.3rem;
+}
+
+.card-event .progress-bar {
+  background-color: #0050c3;
+}
+
+.card-event .event-progress-bar .progress-sm {
+  height: 0.5rem;
+  margin-top: 0.5rem;
+  border-radius: 20px;
+}
+
+.card-recipes {
+  width: 100%;
+}
+
+.date-day {
+  font-family: "Roboto", sans-serif;
+  font-weight: bold;
+  font-size: 25px;
+  letter-spacing: 0;
+  color: #ffffff;
+  opacity: 1;
+}
+
+.date-month {
+  text-align: left;
+  font-family: "Roboto", sans-serif;
+  font-size: 15px;
+  letter-spacing: 0;
+  color: #ffffff;
+  opacity: 1;
+  text-align: center;
+  padding-top: -10px;
+  margin-top: -10px;
+}
+
+.event-img {
+  width: 55px;
+  height: 55px;
+  background-color: #e9ecef;
+  border-radius: 80px;
+  background-size: cover;
+  flex: none;
+  margin-left: 10px;
+}
+
+.event-name {
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  letter-spacing: 0;
+  color: #183153;
+  opacity: 1;
+  font-weight: bold;
+  margin: 0;
+}
+
+.toogle-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.toogle-button svg {
+  margin-right: 0.5rem;
+}
+
+.show-dropdown {
+  display: block !important;
+}
+
+.type-event-text {
+  color: #2c7be5;
+  font-family: Roboto;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 24px;
+}
+
+#list-events .dotsMobile {
+  /* position: absolute; */
+  padding: 10px;
+  top: 0;
+  position: relative;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  right: 1rem;
+
+  /* z-index: 9000; */
+
+  color: #95aac9;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+#list-events .dotsMobile svg {
+  position: absolute;
+  top: 1px;
+}
+
+#list-events .card-event .dropdown-buttons {
+  background-color: #fff;
+  border: 1px solid rgba(18, 38, 63, 0.1);
+  border-radius: 0.375rem;
+  display: none;
+  list-style: none;
+  padding: 0.5rem 0;
+  position: absolute;
+  top: 35px;
+  right: 35px;
+  z-index: 10000;
+  padding: 0.5rem 0;
+  margin-right: 10px;
+}
+
+#list-events .event-status {
+  color: #6e84a3;
+  font-size: 1rem;
+  margin-right: 0.5rem;
+}
+
+#list-events .event-online::after {
+  content: "vendas ativas";
+}
+
+#list-events .event-offline::after {
+  content: "evento offline";
+}
+
+#list-events .event-encerrado::after {
+  content: "evento encerrado";
+}
+
+#list-events .event-cancelado::after {
+  content: "evento cancelado";
+}
+
+#list-events .event-adiado::after {
+  content: "evento adiado";
+}
+
+#change-status-modal {
+  width: 350px;
+  max-width: 95%;
+}
+
+#change-status-modal .close {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  cursor: pointer;
+}
+
+.change-status-modal-container {
+  font-size: 0.75rem;
+  padding: 1rem;
+}
+
+.change-status-modal-container h4 {
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.event-organization {
+  color: #183153;
+}
+.event-organization:hover {
+  color: #0d67e2;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .dotsMobile {
+    top: 0.5rem;
+    right: 0.75rem;
+  }
+
+  .card-event-main {
+    display: block;
+  }
+
+  .card-event-main,
+  .card-event .card-event-infos {
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    top: 4px;
+  }
+
+  .card-event .event-name {
+    font-size: 0.8rem !important;
+  }
+
+  .custom-color {
+    visibility: hidden !important;
+  }
+
+  .card-event .event-progress-bar .progress {
+    min-width: 0px;
+  }
+
+  #list-events.card-box .card-event-name {
+    width: 120px;
+    margin-left: 0px !important;
+    height: 60px;
+    overflow: hidden;
+  }
+
+  #list-events.card-box .card-event-infos {
+    height: 100px;
+  }
+
+  .btn-cards-event {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  #btntableview-1::after {
+    content: "Visualizar em cards";
+  }
+
+  #btntableview-2::after {
+    content: "Visualizar em lista";
+  }
+}
